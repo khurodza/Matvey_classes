@@ -801,6 +801,21 @@
       else drawNotes(notes);
     });
 
+    // active time for the teacher's dashboard: 15-second steps while the page is visible and the student
+    // tapped, typed or scrolled in the last minute (or audio/video is playing) → students/<id>/time/<YYYY-MM-DD> (seconds)
+    let lastAct = Date.now(), pend = 0;
+    ['pointerdown', 'keydown', 'scroll', 'touchstart', 'input'].forEach(ev => addEventListener(ev, () => { lastAct = Date.now(); }, { passive: true, capture: true }));
+    const dayK = () => { const t = new Date(); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); };
+    const flushTime = () => { if (!pend) return; const sec = pend; pend = 0;
+      db.set(db.ref(d, `students/${STUDENT}/time/${dayK()}`), db.increment(sec)).catch(() => { pend += sec; }); };
+    setInterval(() => {
+      const playing = [...document.querySelectorAll('audio,video')].some(m => !m.paused);
+      if (document.visibilityState === 'visible' && (playing || Date.now() - lastAct < 60000)) pend += 15;
+      if (pend >= 60) flushTime();
+    }, 15000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushTime(); });
+    addEventListener('pagehide', flushTime);
+
     const pres = db.ref(d, `students/${STUDENT}/presence`);
     db.onDisconnect(pres).update({ online: false, at: db.serverTimestamp() });
     presence(document.visibilityState === 'visible');
