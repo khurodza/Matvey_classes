@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcards</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="flashcards.css">
+<style>
+.fc-unit{margin:0 0 12px}
+.fc-unit > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;background:var(--paper);border:2px solid var(--border);border-radius:var(--radius);padding:12px 18px;box-shadow:var(--shadow-sm)}
+.fc-unit > summary::-webkit-details-marker{display:none}
+.fc-unit > summary:hover{border-color:var(--blue)}
+.fc-unit .u-num{flex:none;display:grid;place-items:center;min-width:44px;height:44px;padding:0 8px;border-radius:14px;background:var(--blue-soft);color:var(--blue-dark);font-weight:800;font-size:16px}
+.fc-unit .u-text{flex:1;min-width:0}
+.fc-unit .u-text b{display:block;font-weight:800;font-size:18px;line-height:1.25}
+.fc-unit .u-text small{color:var(--muted);font-size:14px}
+.fc-unit .u-arrow{color:var(--blue);transition:transform .2s}
+.fc-unit[open] .u-arrow{transform:rotate(90deg)}
+.fc-unit .fc-decks{margin:12px 0 6px}
+.fc-unit.here > summary{border-color:var(--blue);background:var(--blue-soft)}
+.fc-group{font-weight:800;font-size:13px;line-height:1;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-dark);margin:26px 0 12px}
+#deckApp{scroll-margin-top:16px}
+.ru-hint{color:var(--muted);font-size:.92em}
+.back-home{display:inline-block;margin-bottom:10px;font-weight:700;text-decoration:none}
+.fc-zone{padding-top:26px}
+</style>
+<script src="assets/sync.js"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back-home" href="index.html">← All lessons</a>
+    <h1>Flashcards</h1>
+    <p>Every topic from <i>Own it! 1</i>. Flip the cards, then play Learn, Match and Test.</p>
+    <p class="ru-hint" lang="ru">Все темы учебника. Переворачивай карточки, потом играй в Learn, Match и Test.</p>
+  </div>
+</header>
+
+<div class="wrap fc-zone">
+  <div id="deckApp"></div>
+  <div class="fc-group">Own it! 1 · Student’s Book</div>
+  <div id="ownList"></div>
+</div>
+
+<script src="decks.js"></script>
+<script>
+  // ?deck=u1-family opens that deck (on top); otherwise the newest unit's first deck
+  const UNIT_NAMES = { Starter: 'Welcome!', 1: 'Friends and family', 2: 'That’s life!', 3: 'School days', 4: 'You are what you eat',
+    5: 'What’s your style?', 6: 'Sport for life', 7: 'Amazing animals', 8: 'Lost and found', 9: 'Outdoor life' };
+  const CURRENT_UNIT = 7;   // the unit Matvey is on now: its folder starts open
+  const want = new URLSearchParams(location.search).get('deck');
+  const current = (DECKS.find(d => d.id === want) || DECKS.find(d => d.unit === CURRENT_UNIT) || DECKS[0]);
+  const known = d => { try { const st = JSON.parse(localStorage.getItem('fc-' + d.id)) || {};
+    return d.cards.filter(c => (st.stage || {})[c.w] === 2 || (st.known || {})[c.w]).length; } catch (e) { return 0; } };
+  const card = d => {
+    const a = document.createElement('a');
+    a.className = 'fc-deck-card' + (d.id === current.id ? ' active' : '');
+    a.href = '?deck=' + d.id + '#deckApp';
+    a.innerHTML = '<b>' + d.name + '</b><small>' + d.cards.length + ' cards · ' + d.lesson + '</small>' +
+      '<div class="fc-deck-bar"><i style="width:' + (known(d) / d.cards.length * 100) + '%"></i></div>';
+    return a;
+  };
+  const folder = (num, title, sub, decks, open, here) => {
+    const f = document.createElement('details');
+    f.className = 'fc-unit' + (here ? ' here' : ''); f.open = open;
+    f.innerHTML = '<summary><span class="u-num">' + num + '</span><span class="u-text"><b>' + title + '</b><small>' + sub + '</small></span><span class="u-arrow">▸</span></summary>';
+    const list = document.createElement('div'); list.className = 'fc-decks';
+    decks.forEach(d => list.appendChild(card(d)));
+    f.appendChild(list);
+    return f;
+  };
+  const own = DECKS.filter(d => d.course === 'own');
+  [...new Set(own.map(d => d.unit))].forEach(u => {
+    const decks = own.filter(d => d.unit === u), words = decks.reduce((a, d) => a + d.cards.length, 0);
+    document.getElementById('ownList').appendChild(folder(u === 'Starter' ? 'S' : u, (u === 'Starter' ? 'Starter Unit' : 'Unit ' + u) + ' · ' + UNIT_NAMES[u],
+      decks.length + ' decks · ' + words + ' cards', decks, decks.includes(current) || u === CURRENT_UNIT, u === CURRENT_UNIT));
+  });
+  const app = document.createElement('div');
+  app.className = 'fc-app'; app.dataset.deck = current.id;
+  document.getElementById('deckApp').appendChild(app);
+</script>
+<script src="flashcards.js"></script>
+<script src="assets/dictionary.js"></script>
+</body>
+</html>

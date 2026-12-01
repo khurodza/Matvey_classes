@@ -34,6 +34,7 @@
      mark, comment on and reset answers (through window.__watch).
    ============================================================ */
 (function () {
+  const SCRIPT_SRC = document.currentScript && document.currentScript.src;   // …/assets/sync.js → the site root is one folder up
   const PAGE = location.pathname.split('/').pop().replace('.html', '') || 'index';
   /* ---- settings: only this block differs between the students' sites ---- */
   const STUDENT = 'matvey';
@@ -212,8 +213,10 @@
     }
     return part && { root: part, box: part };
   }
+  let lastMoves = {};
   function applyMoves(map) {
     map = map || {};
+    lastMoves = map;
     taskKeys();
     document.querySelectorAll('[data-task][data-moved]').forEach(el => {     // back to the lesson
       const k = el.dataset.task;
@@ -271,6 +274,76 @@
     });
     if (typeof updateScoreBar === 'function') try { updateScoreBar(); } catch (e) {}
   }
+  // flashcard decks the teacher set as homework: students/<id>/hwcards/<page> = { deck id: time }
+  // → a "🃏 Learn the new words" task at the top of the Homework, one button per deck (flashcards.html?deck=…)
+  const ROOT = (() => { try { return new URL('..', SCRIPT_SRC || location.href).href; } catch (e) { return '../'; } })();
+  let hwCards = {};
+  function loadDecks(fn) {
+    if (window.DECKS) return fn();
+    let s = document.getElementById('decks-js');
+    if (!s) { s = document.createElement('script'); s.id = 'decks-js'; s.src = ROOT + 'decks.js'; document.head.appendChild(s); }
+    s.addEventListener('load', fn);
+  }
+  function applyHwCards(map) {
+    hwCards = map || {};
+    const ids = Object.keys(hwCards).sort((a, b) => hwCards[a] - hwCards[b]);
+    if (!ids.length) {
+      const old = document.getElementById('hw-flashcards');
+      if (old) { old.remove(); applyMoves(lastMoves); }
+      if (WATCH) hwSelect();
+      return;
+    }
+    loadDecks(() => {
+      const decks = ids.map(id => (window.DECKS || []).find(d => d.id === id)).filter(Boolean);
+      const hw = homeworkBox(true);
+      if (!hw) return;
+      const lay = LAYOUT();
+      let box = document.getElementById('hw-flashcards');
+      if (!box) {
+        box = document.createElement(lay === 'steps' ? 'section' : 'div');
+        box.id = 'hw-flashcards'; box.dataset.moved = 'fc';
+        box.className = (lay === 'steps' ? 'step' : lay === 'tabs' ? 'exercise' : 'section') + ' fc-hw has-moved';
+        hw.box.prepend(box);
+      }
+      const known = d => { let k = {}; try { k = (JSON.parse(get('fc-' + d.id) || '{}') || {}).known || {}; } catch (e) {}
+        return d.cards.filter(c => k[c.w] === true).length; };
+      const deck = d => {
+        const n = d.cards.length, k = WATCH ? 0 : known(d);
+        return '<a class="fc-hw-deck" href="' + esc(ROOT + 'flashcards.html?deck=' + encodeURIComponent(d.id) + '#deckApp') + '">' +
+          '<b>🃏 ' + esc(d.name) + '</b><span>' + n + ' words' + (WATCH ? '' : ' · ✓ ' + k + ' / ' + n) + '</span>' +
+          (WATCH ? '' : '<div class="fc-hw-bar"><i style="width:' + Math.round(k / n * 100) + '%"></i></div>') +
+          (WATCH ? '<button type="button" class="fc-hw-x watch-tools" data-deck="' + esc(d.id) + '" title="Take it off the homework">✕</button>' : '') + '</a>';
+      };
+      const body = '<h3>Learn the new words with the flashcards. Try <b>Flashcards</b>, then <b>Learn</b>, <b>Match</b> and <b>Test</b>.</h3>' +
+        '<p class="ru-hint" lang="ru">Выучи новые слова с карточками. Начни с режима Flashcards, потом Learn, Match и Test.</p>' +
+        '<div class="fc-hw-list">' + decks.map(deck).join('') + '</div>';
+      box.innerHTML = lay === 'steps'
+        ? '<div class="step-head"><div class="step-num">1</div><div><div class="step-meta">Vocabulary · Flashcards</div><h2>Learn the new words</h2></div></div><div class="card">' + body + '</div>'
+        : '<h2>🃏 Learn the new words</h2>' + body;
+      box.querySelectorAll('.fc-hw-x').forEach(b => b.addEventListener('click', e => {
+        e.preventDefault(); e.stopPropagation();
+        let t = null; try { t = window.parent.__teacher; } catch (x) {}
+        if (t && t.setHwCards) t.setHwCards(b.dataset.deck, false);
+      }));
+      applyMoves(lastMoves);                              // renumber the homework steps
+      if (WATCH) hwSelect();
+    });
+  }
+  // teacher's menu in the live view: pick a deck to set it as homework (pick it again to take it off)
+  function hwSelect() {
+    const sel = document.querySelector('.fc-hw-sel');
+    if (!sel) return;
+    loadDecks(() => {
+      const units = [];
+      (window.DECKS || []).forEach(d => {
+        const u = d.course === 'early' ? 'Earlier lessons' : d.unit === 'Starter' ? 'Starter Unit' : 'Unit ' + d.unit;
+        let g = units.find(x => x.u === u); if (!g) units.push(g = { u, decks: [] });
+        g.decks.push(d);
+      });
+      sel.innerHTML = '<option value="">🃏 Flashcards for homework…</option>' + units.map(g => '<optgroup label="' + esc(g.u) + '">' +
+        g.decks.map(d => '<option value="' + esc(d.id) + '">' + (hwCards[d.id] ? '✓ ' : '') + esc(d.name) + ' (' + d.cards.length + ')</option>').join('') + '</optgroup>').join('');
+    });
+  }
   // styles for extras and moved tasks (here, so every site has them whatever its stylesheet)
   addCss(
     'html:not(.watching) [data-extra]:not(.unlocked):not(.has-moved){display:none!important}' +
@@ -292,7 +365,14 @@
     '.sent-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#FDF0E1;border:2px solid #E08A2E;font:700 14px/1.3 system-ui,sans-serif;color:#7A4510}' +
     '.sent-bar button{border:0;border-radius:99px;padding:6px 14px;background:#E08A2E;color:#fff;font:800 13px/1 system-ui;cursor:pointer}' +
     '.sent-badge{display:inline-block;margin-left:10px;padding:3px 10px;border-radius:99px;background:#FDF0E1;color:#9A5410;font:800 12px/1.4 system-ui,sans-serif;vertical-align:middle}' +
-    '.hw-block{margin:40px 0 20px;padding-top:12px;border-top:3px dashed #7B5CE6}.hw-block-title{color:#7B5CE6;margin:0 0 12px}');
+    '.hw-block{margin:40px 0 20px;padding-top:12px;border-top:3px dashed #7B5CE6}.hw-block-title{color:#7B5CE6;margin:0 0 12px}' +
+    '.fc-hw-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:14px}' +
+    '.fc-hw-deck{position:relative;display:block;padding:14px 16px;border-radius:16px;background:#F1ECFD;border:2px solid #9B7BE6;color:#3B2A7C;text-decoration:none;transition:transform .15s}' +
+    '.fc-hw-deck:hover{transform:translateY(-2px);background:#E9E1FC}.fc-hw-deck b{display:block;font-size:17px;margin:0 22px 4px 0}' +
+    '.fc-hw-deck span{display:block;font-size:14px;font-weight:700;color:#6A5AA8}' +
+    '.fc-hw-bar{height:8px;border-radius:99px;background:#fff;margin-top:10px;overflow:hidden}.fc-hw-bar i{display:block;height:100%;background:#12A374;border-radius:99px}' +
+    '.fc-hw-x{position:absolute;top:8px;right:8px;border:0;border-radius:99px;width:26px;height:26px;background:#fff;color:#8A3B2A;font:800 13px/1 system-ui;cursor:pointer}.fc-hw-x:hover{background:#8A3B2A;color:#fff}' +
+    '.fc-hw-sel{margin-left:12px;border:2px solid #1E2C4D;border-radius:99px;padding:4px 10px;background:#fff;color:#1E2C4D;font:800 13px/1 system-ui,sans-serif;cursor:pointer;max-width:260px}');
   const whenReady = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn) : fn();
 
   /* ================= tasks sent to another lesson ================= */
@@ -547,6 +627,7 @@
       setNotes(notes) { drawNotes(notes); },
       setExtras(map) { applyExtras(map); },
       setMoved(map) { applyMoves(map); },
+      setHwCards(map) { applyHwCards(map); },
       stats
     };
 
@@ -566,7 +647,17 @@
       const bar = document.createElement('div');
       bar.className = 'watch-bar watch-tools';
       bar.textContent = '👀 ' + name + '’s answers — read-only · point at an answer and click ✎ to mark or comment';
+      const fcSel = document.createElement('select');          // 🃏 set a flashcard deck as homework on this page
+      fcSel.className = 'fc-hw-sel';
+      fcSel.innerHTML = '<option value="">🃏 Flashcards for homework…</option>';
+      fcSel.addEventListener('change', () => {
+        const id = fcSel.value; fcSel.value = '';
+        const t = teacher(); if (!id) return;
+        if (t && t.setHwCards) t.setHwCards(id, !hwCards[id]); else fcSel.options[0].textContent = '⟳ Reload the teacher page first';
+      });
+      bar.appendChild(fcSel);
       document.body.prepend(bar);
+      hwSelect();
 
       // ✎ button: appears on the answer under the mouse
       const pen = document.createElement('button');
@@ -675,8 +766,10 @@
   }
   Storage.prototype.setItem = function (k, v) {
     const old = this === store && IS_ANSWERS(k) ? rawGet.call(this, k) : null;
+    const old2 = this === store && isFc(k) ? rawGet.call(this, k) : null;
     const r = rawSet.call(this, k, v);
     if (this === store && IS_ANSWERS(k)) { KEY = k; noteChange(old, v); set(metaKey(), String(Date.now())); queueUpload(); }
+    else if (this === store && isFc(k) && fcCore(rawGet.call(this, k)) !== fcCore(old2)) { set(fcMeta(k), String(Date.now())); queueFc(k); }
     return r;
   };
   Storage.prototype.removeItem = function (k) {             // "clear my answers" buttons
@@ -685,6 +778,19 @@
     if (this === store && IS_ANSWERS(k)) { KEY = k; noteChange(old, '{}'); set(metaKey(), String(Date.now())); queueUpload(); }
     return r;
   };
+
+  // flashcard progress (flashcards.js saves it as "fc-<deck>") → students/<id>/flashcards/<deck> for the teacher's dashboard
+  const isFc = k => /^fc-[a-z0-9-]+$/i.test(k), fcMeta = k => 'sync-at-' + k, fcTimers = {};
+  function fcCore(json) {               // only what the teacher sees: known / still learning, Learn stages, best Match time
+    let st = {}; try { st = JSON.parse(json || '{}') || {}; } catch (e) {}
+    return JSON.stringify({ known: st.known || {}, stage: st.stage || {}, best: st.best || null });
+  }
+  function queueFc(k) { clearTimeout(fcTimers[k]); fcTimers[k] = setTimeout(() => uploadFc(k), 800); }
+  function uploadFc(k) {
+    if (!fb) return;                    // not connected yet: start() uploads later
+    fb.db.set(fb.db.ref(fb.d, `students/${STUDENT}/flashcards/${k.slice(3)}`),
+      { json: fcCore(get(k)), at: +get(fcMeta(k)) || Date.now(), page: PAGE }).catch(() => {});
+  }
 
   let fb = null, timer = null;
   function queueUpload() { clearTimeout(timer); timer = setTimeout(upload, 500); }
@@ -731,6 +837,19 @@
     whenReady(() => {
       applyMoves(map);
       if (fresh.length && typeof toast === 'function') toast('📚 New homework task!');
+    });
+  }
+  const HWCARDS_KEY = 'hwcards-' + PAGE;
+  let hwStart = {}; try { hwStart = JSON.parse(get(HWCARDS_KEY) || '{}') || {}; } catch (e) {}
+  whenReady(() => applyHwCards(hwStart));
+  addEventListener('pageshow', e => { if (e.persisted) applyHwCards(hwCards); });   // back from the flashcards: fresh progress
+  function hwCardsChanged(map) {
+    map = map || {};
+    const fresh = Object.keys(map).filter(k => !hwCards[k]);
+    set(HWCARDS_KEY, JSON.stringify(map));
+    whenReady(() => {
+      applyHwCards(map);
+      if (fresh.length && typeof toast === 'function') toast('🃏 New flashcards for homework!');
     });
   }
   function extrasChanged(map) {
@@ -785,6 +904,16 @@
       first = false;
     });
 
+    // flashcard progress saved on this device that the teacher hasn't got yet (or older there)
+    for (let i = 0; i < store.length; i++) {
+      const k = store.key(i);
+      if (!isFc(k)) continue;
+      db.get(db.ref(d, `students/${STUDENT}/flashcards/${k.slice(3)}`)).then(s => {
+        const r = s.val(), localAt = +get(fcMeta(k)) || 0;
+        if (!r || localAt > (r.at || 0)) { if (!localAt) set(fcMeta(k), String(Date.now())); uploadFc(k); }
+      }).catch(() => {});
+    }
+
     db.onValue(db.ref(d, `students/${STUDENT}/extras/${PAGE}`), snap => extrasChanged(snap.val()));
     // tasks sent between lessons: if this page gains or loses one, reload with the new list
     db.onValue(db.ref(d, `students/${STUDENT}/sent`), snap => {
@@ -793,6 +922,7 @@
       if (changedHere) { sentMap = map; sessionStorage.setItem('sync-scroll-' + PAGE, String(scrollY)); location.reload(); }
     });
     db.onValue(db.ref(d, `students/${STUDENT}/moved/${PAGE}`), snap => movedChanged(snap.val()));
+    db.onValue(db.ref(d, `students/${STUDENT}/hwcards/${PAGE}`), snap => hwCardsChanged(snap.val()));
 
     // the teacher's marks and comments for this page
     db.onValue(db.ref(d, `students/${STUDENT}/notes/${PAGE}`), snap => {

@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 11 – Amazing Animals: Unit 7 Test</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* test-mode helpers */
+.pts{display:inline-block;margin-left:8px;font-size:12px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;border:2px solid var(--line);border-radius:999px;padding:1px 10px;background:var(--butter);vertical-align:middle}
+.wordbox{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;padding:10px 12px;border:3px dashed var(--line);border-radius:14px;background:#fff}
+.wordbox span{font-weight:800;padding:2px 10px;border-radius:999px;background:var(--mint);border:2px solid var(--line)}
+.vq{font-weight:800;margin:18px 0 2px}
+.prompt-words{font-weight:800;color:var(--muted);margin:16px 0 0}
+.rules{margin:8px 0 0 20px;line-height:1.8}
+/* Task 7: label the pictures */
+.pic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:6px}
+.pic-grid figure{margin:0;border:3px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm);position:relative;display:flex;flex-direction:column}
+.pic-grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;padding:6px}
+.pic-grid .pn{position:absolute;top:6px;left:6px;width:26px;height:26px;border-radius:50%;background:var(--yellow);border:2px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:14px}
+.pic-grid figcaption{padding:6px 8px 10px;border-top:2px solid #e5dccd}
+.pic-grid figcaption .blank,.pic-grid figcaption .given{width:100%;text-align:center}
+/* reading text */
+.read-text h4{margin:14px 0 4px;font-size:18px}
+/* results */
+.res-table{width:100%;border-collapse:separate;border-spacing:0;border:3px solid var(--line);border-radius:16px;overflow:hidden;font-size:17px;margin-top:8px}
+.res-table th{background:var(--teal);color:#fff;padding:8px 10px;text-align:left}
+.res-table td{padding:7px 10px;border-top:2px solid #e5dccd;background:#fff}
+.res-table td:last-child,.res-table th:last-child{text-align:right;white-space:nowrap;font-weight:800}
+.res-table tr.sec td{background:var(--mint);font-weight:900}
+.res-table tr.total td{background:var(--butter);font-weight:900;font-size:19px}
+.big-score{text-align:center;margin:10px 0 4px}
+.big-score .num{font-size:clamp(44px,9vw,72px);font-weight:900;line-height:1}
+.big-score .of{font-size:20px;font-weight:800;color:var(--muted)}
+.finish-box{text-align:center}
+.finish-box .btn-accent{font-size:20px;padding:14px 28px}
+.done-note{display:none;text-align:center;font-weight:800;color:var(--green);margin:8px 0 0}
+body.test-done .done-note{display:block}
+body.test-done .finish-box .btn-accent{display:none}
+body.test-done .lesson-part .mc-option,
+body.test-done .lesson-part .word-choice-btn{pointer-events:none}
+body.test-done .lesson-part input:disabled,
+body.test-done .lesson-part textarea:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back-home" href="../index.html">← All lessons</a>
+    <div class="hero-grid">
+      <div>
+        <h1>Amazing animals: Unit 7 test</h1>
+        <p>Show what you know! Animals and adjectives, <i>was / were</i>, <i>there was / there were</i>, the past simple and time expressions. There are five parts: <b>Language in action</b>, <b>Vocabulary</b>, <b>Listening</b>, <b>Reading</b> and <b>Writing</b>. 100 points in total.</p>
+        <div class="hero-badges">
+          <span class="badge">Lesson 11</span>
+          <span class="badge">Unit 7 · Amazing animals</span>
+          <span class="badge">Unit 7 Test · Standard</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="parts">
+  <div class="wrap">
+    <button class="part-tab" data-part="part-language" onclick="showPart('part-language')">Language in action</button>
+    <button class="part-tab" data-part="part-vocab" onclick="showPart('part-vocab')">Vocabulary</button>
+    <button class="part-tab" data-part="part-listening" onclick="showPart('part-listening')">Listening</button>
+    <button class="part-tab" data-part="part-reading" onclick="showPart('part-reading')">Reading</button>
+    <button class="part-tab" data-part="part-writing" onclick="showPart('part-writing')">Writing</button>
+    <button class="part-tab hw" data-part="part-results" onclick="showPart('part-results')">My results</button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 1 — LANGUAGE IN ACTION (Unit 7 Standard Test, tasks 1–6)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-language">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t0">Before you start</a>
+    <a href="#t1">1</a><a href="#t2">2</a><a href="#t3">3</a><a href="#t4">4</a><a href="#t5">5</a><a href="#t6">6</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <section class="step" id="t0">
+    <div class="step-head">
+      <div class="step-num">★</div>
+      <div>
+        <div class="step-meta">Unit 7 Test</div>
+        <h2>Before you start</h2>
+      </div>
+    </div>
+    <div class="card">
+      <ul class="rules">
+        <li>Work alone: no dictionary, no translator and no looking back at the lessons.</li>
+        <li>You have about <b>45 minutes</b>.</li>
+        <li>You can move between the five parts with the tabs at the top. Your answers save automatically.</li>
+        <li>When you finish everything, go to <b>Writing</b> and press <b>Finish the test</b>. After that, you <b>can't change</b> your answers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TASK 1 -->
+  <section class="step" id="t1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Language in action · was / were</div>
+        <h2>Write sentences with <i>wasn't</i> or <i>weren't</i> <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t1" data-points="5">
+      <h3>Use the words to write sentences. Include <b>wasn't</b> or <b>weren't</b>.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span>
+        <span>I / at the cinema / last night → <span class="given">I wasn't at the cinema last night.</span></span></div>
+
+      <p class="prompt-words">1. We / at home / yesterday</p>
+      <input class="blank line-write" id="t1a" data-answer="We weren't at home yesterday." placeholder="Write the sentence …">
+      <p class="prompt-words">2. Satoko / at school / today</p>
+      <input class="blank line-write" id="t1b" data-answer="Satoko wasn't at school today." placeholder="Write the sentence …">
+      <p class="prompt-words">3. It / cold / this morning</p>
+      <input class="blank line-write" id="t1c" data-answer="It wasn't cold this morning." placeholder="Write the sentence …">
+      <p class="prompt-words">4. Ibrahim / in my class / last term</p>
+      <input class="blank line-write" id="t1d" data-answer="Ibrahim wasn't in my class last term." placeholder="Write the sentence …">
+      <p class="prompt-words">5. You / at the zoo / on Saturday</p>
+      <input class="blank line-write" id="t1e" data-answer="You weren't at the zoo on Saturday." placeholder="Write the sentence …">
+    </div>
+  </section>
+
+  <!-- TASK 2 -->
+  <section class="step" id="t2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Language in action · questions</div>
+        <h2>Questions and short answers <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t2" data-points="5">
+      <h3>Complete the questions and short answers with <b>was / wasn't</b> or <b>were / weren't</b>.</h3>
+      <p class="gap-line"><span class="num">1.</span> <input class="blank" id="t2a1" data-answer="Was" placeholder="?" style="width:80px"> the weather good? — Yes, <input class="blank" id="t2a2" data-answer="it was" placeholder="?" style="width:120px">.</p>
+      <p class="gap-line"><span class="num">2.</span> <input class="blank" id="t2b1" data-answer="Were" placeholder="?" style="width:80px"> you at the basketball game? — No, <input class="blank" id="t2b2" data-answer="I wasn't" placeholder="?" style="width:120px">.</p>
+      <p class="gap-line"><span class="num">3.</span> <input class="blank" id="t2c1" data-answer="Were" placeholder="?" style="width:80px"> the people friendly? — No, <input class="blank" id="t2c2" data-answer="they weren't" placeholder="?" style="width:140px">.</p>
+      <p class="gap-line"><span class="num">4.</span> <input class="blank" id="t2d1" data-answer="Was" placeholder="?" style="width:80px"> the concert on TV? — No, <input class="blank" id="t2d2" data-answer="it wasn't" placeholder="?" style="width:120px">.</p>
+      <p class="gap-line"><span class="num">5.</span> <input class="blank" id="t2e1" data-answer="Were" placeholder="?" style="width:80px"> they late this morning? — Yes, <input class="blank" id="t2e2" data-answer="they were" placeholder="?" style="width:130px">.</p>
+    </div>
+  </section>
+
+  <!-- TASK 3 -->
+  <section class="step" id="t3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Language in action · there was / there were</div>
+        <h2>Choose the correct option <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t3" data-points="5">
+      <p class="vq">1. Six months ago … many people in the reading club, but now there are a lot.</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc1" value="a"><span class="mc-bullet">A</span> there were</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="b"><span class="mc-bullet">B</span> there wasn't</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="c"><span class="mc-bullet">C</span> there weren't</label>
+      </div>
+      <p class="vq">2. … a lot of animals at the zoo. My favourites were the lions!</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc2" value="a"><span class="mc-bullet">A</span> There was</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="b"><span class="mc-bullet">B</span> There were</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="c"><span class="mc-bullet">C</span> There wasn't</label>
+      </div>
+      <p class="vq">3. … you at the playing field with Kai?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc3" value="a"><span class="mc-bullet">A</span> Was</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="b"><span class="mc-bullet">B</span> Were</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="c"><span class="mc-bullet">C</span> Wasn't</label>
+      </div>
+      <p class="vq">4. The baby rabbits … so small and cute!</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc4" value="a"><span class="mc-bullet">A</span> were</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="b"><span class="mc-bullet">B</span> there were</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="c"><span class="mc-bullet">C</span> was</label>
+      </div>
+      <p class="vq">5. She … in my maths class last year.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc5" value="a"><span class="mc-bullet">A</span> wasn't</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="b"><span class="mc-bullet">B</span> weren't</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="c"><span class="mc-bullet">C</span> were</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASK 4 -->
+  <section class="step" id="t4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Language in action · past simple</div>
+        <h2>Past simple of the verbs <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t4" data-points="5">
+      <h3>Complete the sentences with the past simple of the verbs.</h3>
+      <p class="gap-line"><span class="num">1.</span> Sun Hye <span class="cue-input"><span class="cue-lab">come</span><input class="blank" id="t4a" data-answer="came" placeholder="?"></span> to my house yesterday.</p>
+      <p class="gap-line"><span class="num">2.</span> We <span class="cue-input"><span class="cue-lab">watch</span><input class="blank" id="t4b" data-answer="watched" placeholder="?"></span> a film together.</p>
+      <p class="gap-line"><span class="num">3.</span> Sun Hye <span class="cue-input"><span class="cue-lab">get</span><input class="blank" id="t4c" data-answer="got" placeholder="?"></span> bored.</p>
+      <p class="gap-line"><span class="num">4.</span> She <span class="cue-input"><span class="cue-lab">fall</span><input class="blank" id="t4d" data-answer="fell" placeholder="?"></span> asleep!</p>
+      <p class="gap-line"><span class="num">5.</span> I <span class="cue-input"><span class="cue-lab">enjoy</span><input class="blank" id="t4e" data-answer="enjoyed" placeholder="?"></span> it though.</p>
+    </div>
+  </section>
+
+  <!-- TASK 5 -->
+  <section class="step" id="t5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Language in action · past simple</div>
+        <h2>A day at the wildlife park <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t5" data-points="5">
+      <h3>Complete the text with the past simple form of the verbs in the box.</h3>
+      <div class="wordbox"><span>decide</span><span>come</span><span>hear</span><span>not have</span><span>see</span></div>
+      <p style="line-height:2.4">Last week I <input class="blank" id="t5a" data-answer="didn't have" placeholder="1 …" style="width:130px"> much to do, so I <input class="blank" id="t5b" data-answer="decided" placeholder="2 …" style="width:120px"> to go to the wildlife park. When I was there I <input class="blank" id="t5c" data-answer="saw" placeholder="3 …" style="width:100px"> some amazing animals. There were polar bears, yaks and wolves. I didn't see any wildcats, but I <input class="blank" id="t5d" data-answer="heard" placeholder="4 …" style="width:100px"> them in the trees. The best thing was when the tigers <input class="blank" id="t5e" data-answer="came" placeholder="5 …" style="width:100px"> out – they are very big, and they eat a lot of meat!</p>
+    </div>
+  </section>
+
+  <!-- TASK 6 -->
+  <section class="step" id="t6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Language in action · time expressions</div>
+        <h2>When was it? <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t6" data-points="5">
+      <h3>Complete the sentences with the words and phrases in the box.</h3>
+      <div class="wordbox"><span>ago</span><span>last</span><span>morning</span><span>summer</span><span>three months</span></div>
+      <p class="gap-line"><span class="num">1.</span> We were at home yesterday <input class="blank" id="t6a" data-answer="morning" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">2.</span> Where did you go <input class="blank" id="t6b" data-answer="last" placeholder="?"> weekend?</p>
+      <p class="gap-line"><span class="num">3.</span> Where's my phone? It was here five minutes <input class="blank" id="t6c" data-answer="ago" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> They were on holiday in Brazil last <input class="blank" id="t6d" data-answer="summer" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">5.</span> I was a new pupil at this school <input class="blank" id="t6e" data-answer="three months" placeholder="?" style="width:150px"> ago.</p>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-vocab');window.scrollTo(0,0)">Next part: Vocabulary →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-language -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 2 — VOCABULARY (tasks 7–8)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-vocab">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t7">7 · Animals</a>
+    <a href="#t8">8 · Adjectives</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- TASK 7 -->
+  <section class="step" id="t7">
+    <div class="step-head">
+      <div class="step-num">7</div>
+      <div>
+        <div class="step-meta">Vocabulary · Animals</div>
+        <h2>Label the pictures <span class="pts">10 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t7" data-points="10">
+      <div class="wordbox"><span>crocodile</span><span>duck</span><span>eagle</span><span>giraffe</span><span>hippo</span><span>horse</span><span>monkey</span><span>mouse</span><span>parrot</span><span>snake</span></div>
+      <div class="pic-grid">
+        <figure><span class="pn">1</span><img src="images/unit7-test-duck.jpg" alt="Picture 1: a duck"><figcaption><span class="given">duck</span></figcaption></figure>
+        <figure><span class="pn">2</span><img src="images/unit7-test-giraffe.jpg" alt="Picture 2"><figcaption><input class="blank" id="t7b" data-answer="giraffe" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">3</span><img src="images/unit7-test-parrot.jpg" alt="Picture 3"><figcaption><input class="blank" id="t7c" data-answer="parrot" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">4</span><img src="images/unit7-test-crocodile.jpg" alt="Picture 4"><figcaption><input class="blank" id="t7d" data-answer="crocodile" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">5</span><img src="images/unit7-test-eagle.jpg" alt="Picture 5"><figcaption><input class="blank" id="t7e" data-answer="eagle" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">6</span><img src="images/unit7-test-hippo.jpg" alt="Picture 6"><figcaption><input class="blank" id="t7f" data-answer="hippo" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">7</span><img src="images/unit7-test-horse.jpg" alt="Picture 7"><figcaption><input class="blank" id="t7g" data-answer="horse" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">8</span><img src="images/unit7-test-mouse.jpg" alt="Picture 8"><figcaption><input class="blank" id="t7h" data-answer="mouse" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">9</span><img src="images/unit7-test-monkey.jpg" alt="Picture 9"><figcaption><input class="blank" id="t7i" data-answer="monkey" placeholder="?"></figcaption></figure>
+        <figure><span class="pn">10</span><img src="images/unit7-test-snake.jpg" alt="Picture 10"><figcaption><input class="blank" id="t7j" data-answer="snake" placeholder="?"></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASK 8 -->
+  <section class="step" id="t8">
+    <div class="step-head">
+      <div class="step-num">8</div>
+      <div>
+        <div class="step-meta">Vocabulary · Adjectives</div>
+        <h2>Describe the animals <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t8" data-points="5">
+      <h3>Complete the sentences with an adjective in the box.</h3>
+      <div class="wordbox"><span>cute</span><span>large</span><span>lazy</span><span>long</span><span>noisy</span></div>
+      <p class="gap-line"><span class="num">1.</span> Eagles are <input class="blank" id="t8a" data-answer="large" placeholder="?"> birds.</p>
+      <p class="gap-line"><span class="num">2.</span> That python is <input class="blank" id="t8b" data-answer="long" placeholder="?">. It's almost three metres!</p>
+      <p class="gap-line"><span class="num">3.</span> My cat is <input class="blank" id="t8c" data-answer="lazy" placeholder="?"> – it sleeps all day.</p>
+      <p class="gap-line"><span class="num">4.</span> Look at this photo of my friend's dog! It's so tiny and <input class="blank" id="t8d" data-answer="cute" placeholder="?">!</p>
+      <p class="gap-line"><span class="num">5.</span> The monkeys at the zoo are so <input class="blank" id="t8e" data-answer="noisy" placeholder="?"> – they scream and shout a lot!</p>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-listening');window.scrollTo(0,0)">Next part: Listening →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-vocab -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 3 — LISTENING (tasks 9–10, audio UT7)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-listening">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t9">9 · Questions</a>
+    <a href="#t10">10 · One word</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- TASK 9 -->
+  <section class="step" id="t9">
+    <div class="step-head">
+      <div class="step-num">9</div>
+      <div>
+        <div class="step-meta">Listening · A podcast</div>
+        <h2>An amazing animal rescue <span class="pts">10 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t9" data-points="10">
+      <h3>Listen to the podcast. Choose the correct answer. You can listen <b>two times</b>.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit7-test.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+      <p class="vq">1. Where did the story happen?</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc6" value="a"><span class="mc-bullet">A</span> In China.</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="b"><span class="mc-bullet">B</span> In Russia.</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="c"><span class="mc-bullet">C</span> In Australia.</label>
+      </div>
+      <p class="vq">2. Was Yang Yun a good diver?</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc7" value="a"><span class="mc-bullet">A</span> Yes, she was.</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="b"><span class="mc-bullet">B</span> No, she wasn't.</label>
+      </div>
+      <p class="vq">3. Where was the free-diving competition?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc8" value="a"><span class="mc-bullet">A</span> In the sea near Harbin.</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="b"><span class="mc-bullet">B</span> In a pool in a city called Harbin.</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="c"><span class="mc-bullet">C</span> In a lake in the mountains.</label>
+      </div>
+      <p class="vq">4. How deep was the water?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc9" value="a"><span class="mc-bullet">A</span> Less than three metres.</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="b"><span class="mc-bullet">B</span> About four metres.</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="c"><span class="mc-bullet">C</span> More than six metres.</label>
+      </div>
+      <p class="vq">5. What kind of animal saved Yang Yun?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc10" value="a"><span class="mc-bullet">A</span> A dolphin.</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="b"><span class="mc-bullet">B</span> A shark.</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="c"><span class="mc-bullet">C</span> A Beluga whale.</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASK 10 -->
+  <section class="step" id="t10">
+    <div class="step-head">
+      <div class="step-num">10</div>
+      <div>
+        <div class="step-meta">Listening · Listen again</div>
+        <h2>Complete with one word <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t10" data-points="5">
+      <h3>Listen again. Complete the sentences with <b>one</b> word.</h3>
+      <p class="gap-line"><span class="num">1.</span> She <input class="blank" id="t10a" data-answer="entered" placeholder="?"> a free-diving competition.</p>
+      <p class="gap-line"><span class="num">2.</span> Yang Yun <input class="blank" id="t10b" data-answer="jumped" placeholder="?"> into the water and sank.</p>
+      <p class="gap-line"><span class="num">3.</span> Her legs <input class="blank" id="t10c" data-answer="felt" placeholder="?"> very cold and heavy.</p>
+      <p class="gap-line"><span class="num">4.</span> She tried to <input class="blank" id="t10d" data-answer="swim" placeholder="?">, but she couldn't.</p>
+      <p class="gap-line"><span class="num">5.</span> Yang Yun <input class="blank" id="t10e" data-answer="looked" placeholder="?"> down and saw a Beluga whale.</p>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-reading');window.scrollTo(0,0)">Next part: Reading →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-listening -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 4 — READING (tasks 11–13)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-reading">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t11">11 · Alba or Migaloo?</a>
+    <a href="#t12">12 · Choose</a>
+    <a href="#t13">13 · Definitions</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- TASK 11 -->
+  <section class="step" id="t11">
+    <div class="step-head">
+      <div class="step-num">11</div>
+      <div>
+        <div class="step-meta">Reading</div>
+        <h2>Two white animals <span class="pts">10 points</span></h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Read the text.</h3>
+      <div class="profile read-text" style="margin-top:10px">
+        <p>Many animals are colourful with beautiful feathers and fur. But some animals are completely white. Here are two amazing examples:</p>
+        <h4>Alba, the orangutan</h4>
+        <p>Alba was born in Indonesia in 2012. But she wasn't a normal orangutan – Alba was different because she was an albino. She was completely white! Unfortunately, hunters captured Alba when she was very young. They put her in a cage in their village. Then, in 2017, an animal charity rescued her. They had a competition to choose her name and ‘Alba’ won. In 2018, the charity moved Alba to a special reserve for her protection.</p>
+        <h4>Migaloo, the humpback whale</h4>
+        <p>Migaloo is a white whale. There aren't many white whales in the world. People saw Migaloo for the first time in Byron Bay, Australia, in 1991. ‘Migaloo’ means ‘white’ in the local Aboriginal language. Scientists think that he was born in 1986. Migaloo is a male. Scientists knew this because he sang! Male whales sing loud songs!</p>
+      </div>
+    </div>
+
+    <div class="card" id="ex-t11" data-points="10">
+      <h3>Answer the questions. Choose <b>Alba</b> or <b>Migaloo</b>.</h3>
+      <p class="gap-line"><span class="num">1.</span> Which animal lives in a protected place?
+        <span class="word-choice" id="t11a" data-answer="Alba"><button class="word-choice-btn" onclick="selectWord(this)">Alba</button><button class="word-choice-btn" onclick="selectWord(this)">Migaloo</button></span></p>
+      <p class="gap-line"><span class="num">2.</span> Which animal lives in the sea?
+        <span class="word-choice" id="t11b" data-answer="Migaloo"><button class="word-choice-btn" onclick="selectWord(this)">Alba</button><button class="word-choice-btn" onclick="selectWord(this)">Migaloo</button></span></p>
+      <p class="gap-line"><span class="num">3.</span> Which animal is the oldest?
+        <span class="word-choice" id="t11c" data-answer="Migaloo"><button class="word-choice-btn" onclick="selectWord(this)">Alba</button><button class="word-choice-btn" onclick="selectWord(this)">Migaloo</button></span></p>
+      <p class="gap-line"><span class="num">4.</span> Which animal got its name in a competition?
+        <span class="word-choice" id="t11d" data-answer="Alba"><button class="word-choice-btn" onclick="selectWord(this)">Alba</button><button class="word-choice-btn" onclick="selectWord(this)">Migaloo</button></span></p>
+      <p class="gap-line"><span class="num">5.</span> Which animal sings?
+        <span class="word-choice" id="t11e" data-answer="Migaloo"><button class="word-choice-btn" onclick="selectWord(this)">Alba</button><button class="word-choice-btn" onclick="selectWord(this)">Migaloo</button></span></p>
+    </div>
+  </section>
+
+  <!-- TASK 12 -->
+  <section class="step" id="t12">
+    <div class="step-head">
+      <div class="step-num">12</div>
+      <div>
+        <div class="step-meta">Reading · Read again</div>
+        <h2>Choose the correct answer <span class="pts">10 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t12" data-points="10">
+      <p class="vq">1. When she was young, Alba lived in … .</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc11" value="a"><span class="mc-bullet">A</span> a forest</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="b"><span class="mc-bullet">B</span> a village</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="c"><span class="mc-bullet">C</span> a zoo</label>
+      </div>
+      <p class="vq">2. Alba was rescued by … .</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc12" value="a"><span class="mc-bullet">A</span> a charity</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="b"><span class="mc-bullet">B</span> hunters</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="c"><span class="mc-bullet">C</span> the public</label>
+      </div>
+      <p class="vq">3. There aren't … white whales in the world.</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc13" value="a"><span class="mc-bullet">A</span> any more</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="b"><span class="mc-bullet">B</span> a lot of</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="c"><span class="mc-bullet">C</span> any</label>
+      </div>
+      <p class="vq">4. … is a local word for white.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc14" value="a"><span class="mc-bullet">A</span> Migaloo</label>
+        <label class="mc-option"><input type="radio" name="mc14" value="b"><span class="mc-bullet">B</span> Aboriginal</label>
+        <label class="mc-option"><input type="radio" name="mc14" value="c"><span class="mc-bullet">C</span> Language</label>
+      </div>
+      <p class="vq">5. Male whales are … animals.</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc15" value="a"><span class="mc-bullet">A</span> colourful</label>
+        <label class="mc-option"><input type="radio" name="mc15" value="b"><span class="mc-bullet">B</span> quiet</label>
+        <label class="mc-option"><input type="radio" name="mc15" value="c"><span class="mc-bullet">C</span> noisy</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASK 13 -->
+  <section class="step" id="t13">
+    <div class="step-head">
+      <div class="step-num">13</div>
+      <div>
+        <div class="step-meta">Reading · Words from the text</div>
+        <h2>Match the words with the definitions <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t13" data-points="5">
+      <div class="wordbox"><span>cage</span><span>feathers</span><span>fur</span><span>male</span><span>reserve</span></div>
+      <p class="gap-line"><span class="num">1.</span> soft, thick hair that covers the bodies of some animals → <input class="blank" id="t13a" data-answer="fur" placeholder="?"></p>
+      <p class="gap-line"><span class="num">2.</span> long, light objects that cover a bird's body → <input class="blank" id="t13b" data-answer="feathers" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> a container made of metal for keeping pets and animals → <input class="blank" id="t13c" data-answer="cage" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> a protected place → <input class="blank" id="t13d" data-answer="reserve" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> the opposite of female → <input class="blank" id="t13e" data-answer="male" placeholder="?"></p>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-writing');window.scrollTo(0,0)">Next part: Writing →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-reading -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 5 — WRITING (tasks 14–15) + FINISH
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-writing">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t14">14 · Pal the dog</a>
+    <a href="#t15">15 · A biography</a>
+    <a href="#tfin">Finish</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- TASK 14 -->
+  <section class="step" id="t14">
+    <div class="step-head">
+      <div class="step-num">14</div>
+      <div>
+        <div class="step-meta">Writing · Time expressions</div>
+        <h2>Pal, the Lassie dog <span class="pts">5 points</span></h2>
+      </div>
+    </div>
+    <div class="card" id="ex-t14" data-points="5">
+      <h3>Complete the sentences with the words in the box.</h3>
+      <div class="wordbox"><span>In</span><span>old</span><span>Then</span><span>Today</span><span>When</span></div>
+      <p class="gap-line"><span class="num">1.</span> Pal was the dog in the <i>Lassie</i> films. He was born in 1940. <input class="blank" id="t14a" data-answer="When" placeholder="?"> he was eight months old, he lived with an animal trainer.</p>
+      <p class="gap-line"><span class="num">2.</span> When Pal was a few years <input class="blank" id="t14b" data-answer="old" placeholder="?">, he was very noisy.</p>
+      <p class="gap-line"><span class="num">3.</span> <input class="blank" id="t14c" data-answer="In" placeholder="?"> 1943, Pal auditioned for a new film.</p>
+      <p class="gap-line"><span class="num">4.</span> The film studio liked him. <input class="blank" id="t14d" data-answer="Then" placeholder="?">, Pal became a superstar!</p>
+      <p class="gap-line"><span class="num">5.</span> <input class="blank" id="t14e" data-answer="Today" placeholder="?">, the <i>Lassie</i> films are famous all over the world.</p>
+    </div>
+  </section>
+
+  <!-- TASK 15 -->
+  <section class="step" id="t15">
+    <div class="step-head">
+      <div class="step-num">15</div>
+      <div>
+        <div class="step-meta">Writing · Your teacher marks this task</div>
+        <h2>A biography of a famous animal <span class="pts">10 points</span></h2>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Write a short biography of a famous animal (60–80 words). It can be a real animal or an animal from a film or a book.</h3>
+      <ul class="rules">
+        <li>Who is the animal? Where and when was it born?</li>
+        <li>What did it do? Why is it famous?</li>
+        <li>Where is it now? / What do people think about it today?</li>
+      </ul>
+      <p class="char-count" style="text-align:left">Use the past simple and time expressions: <i>In 2015 … · When it was … years old … · Then … · … years ago · Today …</i></p>
+      <textarea class="free-write" id="fw-bio" placeholder="… was born in … in … . When he/she was … , …" rows="9"></textarea>
+      <div class="char-count" id="cc-fw-bio">0 characters</div>
+    </div>
+  </section>
+
+  <!-- FINISH -->
+  <section class="step" id="tfin">
+    <div class="step-head">
+      <div class="step-num">✓</div>
+      <div>
+        <div class="step-meta">Finish</div>
+        <h2>Ready?</h2>
+      </div>
+    </div>
+    <div class="card finish-box">
+      <h3>Check every part again: did you answer all the questions? When you're ready, press the button. After that, you <b>can't change</b> your answers.</h3>
+      <p id="emptyNote" class="char-count"></p>
+      <div class="btn-row" style="justify-content:center">
+        <button class="btn-accent" onclick="finishTest()">Finish the test ✓</button>
+      </div>
+      <p class="done-note">The test is finished. Open <b>My results</b> to see your score.</p>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-writing -->
+
+<!-- ════════════════════════════════════════════════════════════
+     RESULTS
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-results">
+<div class="wrap">
+  <section class="step" id="res">
+    <div class="step-head">
+      <div class="step-num">★</div>
+      <div>
+        <div class="step-meta">Unit 7 Test</div>
+        <h2>My results</h2>
+      </div>
+    </div>
+    <div class="card" id="resultsCard">
+      <p id="resNotYet" style="font-weight:700">You haven't finished the test yet. Go to <b>Writing</b> and press <b>Finish the test</b>.</p>
+      <div id="resBody" style="display:none">
+        <div class="big-score"><span class="num" id="resScore">0</span> <span class="of">/ 90</span></div>
+        <p style="text-align:center;margin:0 0 10px;font-weight:700">+ task 15 (writing): your teacher gives you up to <b>10 points</b> → total out of 100.</p>
+        <table class="res-table" id="resTable"></table>
+        <p class="char-count" style="text-align:left;margin-top:12px">Now go back through the parts: <b style="color:var(--green)">green</b> = correct, <b style="color:#c0392b">red</b> = wrong. Look at your mistakes with your teacher.</p>
+      </div>
+    </div>
+  </section>
+</div>
+</div><!-- /part-results -->
+
+<script src="../assets/sync.js"></script>
+<script src="../assets/lessons.js"></script>
+<script src="../assets/dictionary.js"></script>
+<script>
+/* ============================================================
+   TEST MODE — no score bar, no per-task checking.
+   1) Accept the usual variants of each answer (final full stop,
+      ’ vs ', contracted / full forms).
+   2) "Finish the test" marks everything, scores each task by its
+      data-points, shows the results and locks the answers.
+   ============================================================ */
+(function(){
+  var SWAP = [["wasn't","was not"],["weren't","were not"],["didn't","did not"]];
+  function variants(a){
+    var out = {}, base = a.trim().toLowerCase();
+    var list = [base, base.replace(/[.!?]+$/, '')];
+    SWAP.forEach(function(p){
+      list.slice().forEach(function(s){
+        if (s.indexOf(p[0]) > -1) list.push(s.split(p[0]).join(p[1]));
+        if (s.indexOf(p[1]) > -1) list.push(s.split(p[1]).join(p[0]));
+      });
+    });
+    list.slice().forEach(function(s){ list.push(s.replace(/[.!?]+$/, '')); list.push(s.replace(/[.!?]+$/, '') + '.'); });
+    list.slice().forEach(function(s){ list.push(s.replace(/'/g, '’')); });
+    list.forEach(function(s){ out[s.replace(/\s+/g, ' ')] = 1; });
+    return Object.keys(out);
+  }
+  document.querySelectorAll('.blank[data-answer]').forEach(function(inp){
+    var all = [];
+    inp.dataset.answer.split('|').forEach(function(a){ all = all.concat(variants(a)); });
+    inp.dataset.answer = all.join('|');
+  });
+})();
+
+var TEST_FLAG = 'test-finished-' + location.pathname.split('/').pop().replace('.html', '');
+
+function taskScore(card){
+  var right = 0, total = 0;
+  card.querySelectorAll('.blank[data-answer]').forEach(function(inp){
+    total++;
+    var v = inp.value.trim().toLowerCase().replace(/\s+/g, ' ');
+    if (v && inp.dataset.answer.toLowerCase().split('|').indexOf(v) > -1) right++;
+  });
+  card.querySelectorAll('.mc-options[data-correct]').forEach(function(g){
+    total++;
+    var sel = g.querySelector('input:checked') || (g.querySelector('.mc-option.selected input'));
+    if (sel && sel.value === g.dataset.correct) right++;
+  });
+  card.querySelectorAll('.word-choice[data-answer]').forEach(function(w){
+    total++;
+    var sel = w.querySelector('.word-choice-btn.selected');
+    if (sel && sel.textContent.trim().toLowerCase() === w.dataset.answer.toLowerCase()) right++;
+  });
+  var pts = Number(card.dataset.points);
+  return { right: right, total: total, pts: pts, got: Math.round(pts * right / total * 2) / 2 };
+}
+
+var SECTIONS = [
+  ['Language in action', ['ex-t1','ex-t2','ex-t3','ex-t4','ex-t5','ex-t6']],
+  ['Vocabulary', ['ex-t7','ex-t8']],
+  ['Listening', ['ex-t9','ex-t10']],
+  ['Reading', ['ex-t11','ex-t12','ex-t13']],
+  ['Writing', ['ex-t14']]
+];
+
+function showResults(){
+  var rows = '<tr><th>Task</th><th>Correct</th><th>Points</th></tr>', sum = 0;
+  SECTIONS.forEach(function(sec){
+    var secGot = 0, secMax = 0, inner = '';
+    sec[1].forEach(function(id){
+      var s = taskScore(document.getElementById(id));
+      secGot += s.got; secMax += s.pts;
+      inner += '<tr><td>Task ' + id.replace('ex-t', '') + '</td><td>' + s.right + ' / ' + s.total + '</td><td>' + s.got + ' / ' + s.pts + '</td></tr>';
+    });
+    if (sec[0] === 'Writing') { secMax += 10; inner += '<tr><td>Task 15 · biography</td><td>—</td><td>teacher / 10</td></tr>'; }
+    sum += secGot;
+    rows += '<tr class="sec"><td colspan="2">' + sec[0] + '</td><td>' + secGot + ' / ' + secMax + '</td></tr>' + inner;
+  });
+  rows += '<tr class="total"><td colspan="2">Total (without task 15)</td><td>' + sum + ' / 90</td></tr>';
+  document.getElementById('resTable').innerHTML = rows;
+  document.getElementById('resScore').textContent = sum;
+  document.getElementById('resNotYet').style.display = 'none';
+  document.getElementById('resBody').style.display = 'block';
+}
+
+function lockTest(){
+  document.body.classList.add('test-done');
+  checkBlanks(); checkMC(); checkWords();
+  document.querySelectorAll('.lesson-part input, .lesson-part textarea').forEach(function(el){ el.disabled = true; });
+  showResults();
+}
+
+function finishTest(){
+  var empty = 0;
+  document.querySelectorAll('.blank[data-answer]').forEach(function(i){ if (!i.value.trim()) empty++; });
+  document.querySelectorAll('.mc-options[data-correct]').forEach(function(g){ if (!g.querySelector('.mc-option.selected') && !g.querySelector('input:checked')) empty++; });
+  document.querySelectorAll('.word-choice[data-answer]').forEach(function(w){ if (!w.querySelector('.selected')) empty++; });
+  var msg = empty ? 'You have ' + empty + ' empty answer' + (empty > 1 ? 's' : '') + '. Finish anyway? You can\'t change your answers after this.'
+                  : 'Finish the test? You can\'t change your answers after this.';
+  if (!confirm(msg)) return;
+  localStorage.setItem(TEST_FLAG, '1');
+  lockTest();
+  showPart('part-results'); window.scrollTo(0, 0);
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  if (localStorage.getItem(TEST_FLAG)) lockTest();
+});
+</script>
+</body>
+</html>

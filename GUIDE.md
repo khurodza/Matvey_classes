@@ -394,3 +394,26 @@ teacher page (https://khurodza.github.io/Timofey_classes/teacher.html) shows
 them live. New pages made from the templates already include it. Settings
 (student id, which saved key holds the answers) are at the top of `sync.js`;
 everything else is identical on all four sites.
+
+---
+
+## Flashcards
+
+`flashcards.html` (linked from the home page) has a deck for every topic of *Own it! 1*:
+the same decks as Timofey's site, with four modes (Flashcards, Learn, Match, Test).
+
+- **Words:** `decks.js`. To add a word, copy one card line; to add a deck, copy one block and give it a new `id`.
+- **Engine:** `flashcards.js` + `flashcards.css` (the same engine on every student's site).
+- **Sound:** `lessons/audio/words/<word>.m4a` (Kokoro af_bella).
+- **New unit:** change `CURRENT_UNIT` in `flashcards.html`, so that unit's folder opens first.
+- **Progress:** synced by `assets/sync.js` to `students/matvey/flashcards/<deck>`; the teacher's dashboard shows it.
+- **My Dictionary** shows the same decks under "Words from my lessons" (a folder per unit, 🔊, Hide Russian
+  test, link to the flashcards). Keep `CURRENT_UNIT` in `dictionary.html` the same as in `flashcards.html`.
+
+### Flashcards as homework
+
+In the teacher's live view, the pink bar at the top of a lesson has a **🃏 Flashcards for homework…** menu
+(decks from `decks.js`, by unit). Pick a deck → a "Learn the new words" task appears first in that lesson's
+Homework tab (a Homework tab is made if the lesson has none), one button per deck → `flashcards.html?deck=<id>`,
+with Matvey's ✓ known / total and a progress bar. Pick it again (✓ in the menu) or ✕ on the deck to take it off.
+Stored at `students/matvey/hwcards/<page>`; code in `assets/sync.js` (the same as on Timofey's site).

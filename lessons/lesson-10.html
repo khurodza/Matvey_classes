@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 10 – Amazing Animals: The Girl and the Golden Eagle</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* article: The girl and the golden eagle */
+.eagle-title{font-family:Georgia,"Times New Roman",serif;text-align:center;line-height:1.05;margin:4px 0 14px;color:#B4532A}
+.eagle-title .sm{display:block;font-size:clamp(22px,4vw,30px);font-weight:400}
+.eagle-title .bg{font-size:clamp(30px,6vw,46px);font-weight:900}
+.eagle-photo{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:18px;align-items:start}
+.eagle-photo img{width:100%;border:3px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm)}
+@media (max-width:640px){.eagle-photo{grid-template-columns:1fr}.eagle-photo img{max-width:240px;margin:0 auto;display:block}}
+/* Useful language / Learn to learn boxes */
+.ul-box{margin:14px 0 6px;border:3px solid var(--line);border-radius:16px;background:var(--mint);padding:12px 16px;box-shadow:var(--shadow-sm)}
+.ul-box .ul-title{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
+.ul-box.ltl{background:var(--lav)}
+.ul-box p{margin:6px 0}
+.ends{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ends span{border:2px solid var(--line);border-radius:999px;padding:3px 12px;background:#fff;font-weight:900}
+/* word-family table */
+.wf-table{width:100%;border-collapse:separate;border-spacing:0;border:3px solid var(--line);border-radius:16px;overflow:hidden;margin-top:12px;font-size:17px}
+.wf-table th{background:var(--teal);color:#fff;padding:9px 8px;font-weight:900;text-align:center}
+.wf-table td{padding:8px;text-align:center;border-top:2px solid #e5dccd;background:#fff}
+.wf-table td+td,.wf-table th+th{border-left:2px solid #e5dccd}
+.wf-table .blank{width:100%;max-width:170px;text-align:center}
+.wf-table .given{font-size:16px}
+/* speaking: 30-second timer */
+.timer-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.timer-face{min-width:76px;text-align:center;font-size:26px;font-weight:900;border:3px solid var(--line);border-radius:14px;padding:4px 10px;background:#fff;font-variant-numeric:tabular-nums}
+.timer-face.done{background:var(--okgreen);color:var(--green)}
+.frame{margin:10px 0 4px;padding:10px 16px;background:var(--peach);border-radius:12px;line-height:1.8}
+.vq{font-weight:800;margin:20px 0 2px}
+/* "What kind of answer?" labels */
+.kind{display:inline-block;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;border:2px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle;background:#fff}
+.kind.num{background:var(--butter)} .kind.place{background:var(--mint)} .kind.person{background:var(--lav)}
+/* mind map notes (homework) */
+.mm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:14px}
+.mm-idea{border:3px solid var(--line);border-radius:16px;padding:12px 14px;background:#fff;box-shadow:var(--shadow-sm)}
+.mm-idea:nth-child(1){background:var(--butter)} .mm-idea:nth-child(2){background:var(--mint)} .mm-idea:nth-child(3){background:var(--peach)}
+.mm-idea .plan-label{margin-top:8px;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.mm-centre{text-align:center;margin:8px auto 0;max-width:340px}
+.mm-centre .blank{text-align:center;font-weight:900;font-size:20px;border-radius:999px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back-home" href="../index.html">← All lessons</a>
+    <div class="hero-grid">
+      <div>
+        <h1>Amazing animals: the girl and the golden eagle</h1>
+        <p><b>Watch:</b> learn why camels were so important to people. <b>Read:</b> an article about Aisholpan, a girl from Mongolia who hunts with a golden eagle. <b>Learn to learn:</b> make nouns from verbs — <i>compete → competitor, competition</i> — and play a guessing game with them.</p>
+        <div class="hero-badges">
+          <span class="badge">Lesson 10</span>
+          <span class="badge">Unit 7 · Amazing animals</span>
+          <span class="badge">Student's Book p.90–91 · Around the world</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="parts">
+  <div class="wrap">
+    <button class="part-tab" data-part="part-warmup" onclick="showPart('part-warmup')">Warm-up</button>
+    <button class="part-tab" data-part="part-reading" onclick="showPart('part-reading')">The golden eagle</button>
+    <button class="part-tab" data-part="part-words" onclick="showPart('part-words')">Word families</button>
+    <button class="part-tab" data-part="part-explore" onclick="showPart('part-explore')">Explore it!</button>
+    <button class="part-tab hw" data-part="part-homework" onclick="showPart('part-homework')">Homework</button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 1 — WARM-UP (TB p.94 Warmer: Video 7.5 Globetrotters)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-warmup">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#w1">1 · Four-legged friends</a>
+    <a href="#w2">2 · Animals and people</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       WARM-UP 1 — SB p.90 Globetrotters, Video 7.5
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="w1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Globetrotters · Video 7.5</div>
+        <h2>Four-legged friends</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-video-camels">
+      <div class="exercise-label">Watch</div>
+      <h3>Watch the video about camels. Then answer the questions.</h3>
+      <div class="video-wrap">
+        <video controls>
+          <source src="video/unit7-page90-globetrotters.mp4" type="video/mp4">
+          <track kind="captions" src="video/unit7-page90-globetrotters.vtt" srclang="en" label="English" default>
+          Your browser does not support video.
+        </video>
+      </div>
+
+      <p class="vq">1. Where can you find camels?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc1" value="a"><span class="mc-bullet">A</span> In South America and Australia.</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="b"><span class="mc-bullet">B</span> In Africa and Asia.</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="c"><span class="mc-bullet">C</span> In Europe and North America.</label>
+      </div>
+      <p class="vq">2. How much water can camels drink in ten minutes?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc2" value="a"><span class="mc-bullet">A</span> 15 litres</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="b"><span class="mc-bullet">B</span> 50 litres</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="c"><span class="mc-bullet">C</span> 150 litres</label>
+      </div>
+      <p class="vq">3. What temperatures can camels survive in?</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc3" value="a"><span class="mc-bullet">A</span> From –50 °C to +40 °C</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="b"><span class="mc-bullet">B</span> From 0 °C to +40 °C</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="c"><span class="mc-bullet">C</span> From –10 °C to +60 °C</label>
+      </div>
+      <p class="vq">4. When did people and camels start to work together?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc4" value="a"><span class="mc-bullet">A</span> 300 years ago</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="b"><span class="mc-bullet">B</span> 3,000 years ago</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="c"><span class="mc-bullet">C</span> 30,000 years ago</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-video-camels')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-video-camels')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-camel-gaps">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Watch again. Complete the sentences from the video with one word.</h3>
+      <p class="gap-line"><span class="num">1.</span> People used horses for trade and for <input class="blank" id="cv1" data-answer="transport" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">2.</span> People needed camels for food, for <input class="blank" id="cv2" data-answer="clothes" placeholder="?"> and for transport.</p>
+      <p class="gap-line"><span class="num">3.</span> For many years, camels travelled along the Silk <input class="blank" id="cv3" data-answer="road" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> They were the trains and the <input class="blank" id="cv4" data-answer="ships" placeholder="?"> of the land.</p>
+      <p class="gap-line"><span class="num">5.</span> Camels can survive without water for several <input class="blank" id="cv5" data-answer="weeks" placeholder="?">.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-camel-gaps')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-camel-gaps')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>survive</b> = выжить · <b>trade</b> = торговля · <b>transport</b> = транспорт, перевозка · <b>the Silk Road</b> = Великий шёлковый путь · <b>carry heavy loads</b> = носить тяжёлые грузы
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       WARM-UP 2 — TB p.94 Warmer questions
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="w2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Warm-up · Speaking</div>
+        <h2>Animals and people</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Speaking</div>
+      <h3>Talk to your teacher. Use the past simple for the past!</h3>
+      <p class="gap-line"><span class="num">1.</span> What other animals were important to people in the past? What did people use them for?</p>
+      <input type="text" class="blank line-write" id="wq1" placeholder="Horses / Dogs / Cows … were important. People used them for …">
+      <p class="gap-line"><span class="num">2.</span> Are they still important today? Why? / Why not?</p>
+      <input type="text" class="blank line-write" id="wq2" placeholder="Today people … / Now we use cars, so …">
+      <div class="frame">Ideas: <b>dogs</b> – hunting, protecting the house · <b>horses</b> – transport, farms · <b>cows</b> – milk, food · <b>cats</b> – catching mice · <b>pigeons</b> – carrying letters</div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Your homework from Lesson 9</div>
+        <p class="sp-q">You found an interesting fact about <b>eagle hunters</b>. Tell your teacher! Keep it — you need it again at the end of this lesson.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-reading');window.scrollTo(0,0)">Next part: The golden eagle →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-warmup -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 2 — READING (SB p.90, tasks 1–3, Audio 7.11, Class challenge)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-reading">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#r1">1 · Look and guess</a>
+    <a href="#r2">2 · Read and listen</a>
+    <a href="#r3">3 · Questions</a>
+    <a href="#r4">4 · Guess the meaning</a>
+    <a href="#r5">5 · Past simple</a>
+    <a href="#r6">6 · Voice it!</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — SB p.90, task 1 (predict) + key words (TB note 1)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Reading · Before you read</div>
+        <h2>Look at the photo</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-predict">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>Look at the photo. Describe it to your teacher. Then guess: where is the girl from? Why is she special? You'll check your answers in the article.</h3>
+
+      <img class="media-img" src="images/unit7-p91-eagle-huntress.jpg" alt="A girl in a fur hat and a black and gold coat stands on a rock in the mountains. A huge golden eagle with open wings is landing on her arm." style="max-width:340px;display:block;margin:6px auto 16px">
+
+      <p class="vq">1. Where do you think the girl is from?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc5" value="a"><span class="mc-bullet">A</span> Canada</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="b"><span class="mc-bullet">B</span> Norway</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="c"><span class="mc-bullet">C</span> Mongolia</label>
+      </div>
+      <p class="vq">2. Why is she special?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc6" value="a"><span class="mc-bullet">A</span> She's a famous climber.</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="b"><span class="mc-bullet">B</span> She's an eagle hunter.</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="c"><span class="mc-bullet">C</span> She's a doctor for birds.</label>
+      </div>
+      <p class="char-count" style="text-align:left">Check your answers after you read the article (step 2).</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-predict')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-predict')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-match-keywords">
+      <div class="exercise-label">Matching</div>
+      <h3>You'll need these words in the article. Match them with their meanings.</h3>
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-keywords')">temperature</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-keywords')">freezing</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-keywords')">hunt</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-keywords')">train</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-keywords')">nest</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-keywords')">to catch and kill wild animals</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-keywords')">a bird's home for its eggs and babies</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-keywords')">how hot or cold something is (°C)</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-keywords')">to teach a person or an animal to do something</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-keywords')">very, very cold</div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-keywords')">Reset</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-challenge">
+      <div class="exercise-label">Class challenge 🏆</div>
+      <h3>Guess! How wide are the world's largest eagles (from the end of one wing to the end of the other)?</h3>
+      <p class="gap-line">The world's largest eagles are
+        <span class="word-choice" id="cc1" data-answer="250">
+          <button class="word-choice-btn" onclick="selectWord(this)">50</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">150</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">250</button>
+        </span> cm wide.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-challenge')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-challenge')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>temperature</b> = температура · <b>freezing</b> = морозный, ледяной · <b>hunt</b> = охотиться · <b>train</b> = тренировать, обучать · <b>nest</b> = гнездо · <b>golden eagle</b> = беркут
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — SB p.90 article, Audio 7.11
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Reading · Audio 7.11</div>
+        <h2>Read and listen</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Read and listen</div>
+      <h3>Read and listen to the article. Were your guesses in step 1 correct? Go back and check!</h3>
+
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit7-page90-track11.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+
+      <div class="profile" style="margin-top:16px">
+        <div class="eagle-title"><span class="sm">The <b>girl</b></span><span class="bg">and the golden eagle</span></div>
+        <div class="profile-para"><span class="pnum">1</span><p>Can you imagine riding a horse in temperatures of –50 °C with a huge eagle on your arm?</p></div>
+        <div class="profile-para"><span class="pnum">2</span><p>The ancient tradition of eagle hunting started thousands of years ago in Mongolia. The people from the Bayan-Ulgii region use eagles because they can fly up to 320 kph and can see animals from more than four kilometres away.</p></div>
+        <div class="profile-para"><span class="pnum">3</span><p>Men and women hunted together in the past, but now it's more common to see male eagle hunters. A lot of them do it as a sport now, not because they have to hunt for food.</p></div>
+        <div class="profile-para"><span class="pnum">4</span><p>Today, there are about 250 eagle hunters. And only a few of them are girls.</p></div>
+        <div class="profile-para"><span class="pnum">5</span><p>One of them is Aisholpan Nurgaiv. When she was young, Aisholpan took care of her father's eagle but she really wanted to be an eagle hunter like her father. So she went to the high Altai Mountains with her father to find a baby eagle to train. It wasn't easy. The climb to the eagle nest was difficult and dangerous. But Aisholpan did it. She found her baby eagle! Aisholpan's father became her trainer. But was Aisholpan strong enough to hunt with the huge bird in freezing temperatures? Yes, because she was determined to succeed.</p></div>
+        <div class="profile-para"><span class="pnum">6</span><p>In 2016, Aisholpan competed in the Golden Eagle Festival in Ölgii. She was the only girl – and the youngest person – to enter the competition there. There were 70 competitors. And guess what? Her eagle won. What an amazing achievement!</p></div>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>kph</b> = kilometres per hour (км/ч) · <b>male</b> = мужского пола (≠ <b>female</b> = женского пола) · <b>took care of</b> = заботилась о · <b>the Altai Mountains</b> = горы Алтай
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — SB p.90, task 2 (+ TB note 2: place / person / number)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Reading · Task 2</div>
+        <h2>Answer the questions</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-questions">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Read the article again and answer the questions. Short answers are OK! Look at the labels: do you need a <b>number</b>, a <b>place</b> or a <b>person</b>?</h3>
+
+      <p class="gap-line"><span class="num">1.</span> How cold is it in the Bayan-Ulgii region in winter? <span class="kind num">number</span></p>
+      <input class="blank line-write" id="rq1" data-answer="-50°C|-50 °C|-50|–50 °C|–50°C|–50|minus 50|minus fifty|-50 c|-50c|-50 degrees|minus 50 degrees|minus fifty degrees|it's -50°C|it's -50 °C|it is -50°C" placeholder="It's …">
+      <p class="gap-line"><span class="num">2.</span> How fast can eagles fly? <span class="kind num">number</span></p>
+      <input class="blank line-write" id="rq2" data-answer="320 kph|320kph|320|320 km/h|320 kilometres per hour|320 kilometers per hour|up to 320 kph|up to 320 km/h|up to 320 kilometres per hour|they can fly up to 320 kph" placeholder="Up to …">
+      <p class="gap-line"><span class="num">3.</span> Where was Aisholpan's baby eagle when she found it? <span class="kind place">place</span></p>
+      <input class="blank line-write" id="rq3" data-answer="in a nest|in a nest.|in the nest|in the nest.|in its nest|a nest|nest|in the altai mountains|in a nest in the altai mountains|in a nest in the mountains|in the mountains" placeholder="In …">
+      <p class="gap-line"><span class="num">4.</span> Who was Aisholpan's trainer? <span class="kind person">person</span></p>
+      <input class="blank line-write" id="rq4" data-answer="her father|her father.|her dad|her dad.|father|her father was her trainer|her father was her trainer." placeholder="Her …">
+      <p class="gap-line"><span class="num">5.</span> Who was the youngest person in the 2016 Golden Eagle Festival competition in Ölgii? <span class="kind person">person</span></p>
+      <input class="blank line-write" id="rq5" data-answer="aisholpan|aisholpan.|aisholpan nurgaiv|aisholpan nurgaiv.|aisholpan was|aisholpan was the youngest person|aisholpan was the youngest person.|she was|aisholpan was the youngest|aisholpan was the youngest." placeholder="…">
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-questions')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-questions')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-tf">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>True or false?</h3>
+      <p class="vq">1. Eagle hunting is a new sport in Mongolia.</p>
+      <div class="mc-options" data-correct="f">
+        <label class="mc-option"><input type="radio" name="mc7" value="t"><span class="mc-bullet">T</span> True</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="f"><span class="mc-bullet">F</span> False</label>
+      </div>
+      <p class="vq">2. Eagles can see animals from more than four kilometres away.</p>
+      <div class="mc-options" data-correct="t">
+        <label class="mc-option"><input type="radio" name="mc8" value="t"><span class="mc-bullet">T</span> True</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="f"><span class="mc-bullet">F</span> False</label>
+      </div>
+      <p class="vq">3. Today, most eagle hunters hunt because they need food.</p>
+      <div class="mc-options" data-correct="f">
+        <label class="mc-option"><input type="radio" name="mc9" value="t"><span class="mc-bullet">T</span> True</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="f"><span class="mc-bullet">F</span> False</label>
+      </div>
+      <p class="vq">4. The climb to the eagle nest was easy for Aisholpan.</p>
+      <div class="mc-options" data-correct="f">
+        <label class="mc-option"><input type="radio" name="mc10" value="t"><span class="mc-bullet">T</span> True</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="f"><span class="mc-bullet">F</span> False</label>
+      </div>
+      <p class="vq">5. There were 70 people in the competition, and Aisholpan's eagle won.</p>
+      <div class="mc-options" data-correct="t">
+        <label class="mc-option"><input type="radio" name="mc11" value="t"><span class="mc-bullet">T</span> True</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="f"><span class="mc-bullet">F</span> False</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-tf')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-tf')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      A film about Aisholpan came out in 2016: <i>The Eagle Huntress</i> («Охотница с беркутом»).
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 4 — TB p.95 Extend it!: guess unknown words from context
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Extend it! · New words</div>
+        <h2>Guess the meaning</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-context">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>Don't use a dictionary yet! Read the sentence from the article and guess what the <span class="cue">yellow</span> word means. Use the words around it to help you.</h3>
+
+      <p class="vq">1. The <span class="cue">ancient</span> tradition of eagle hunting started thousands of years ago.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc12" value="a"><span class="mc-bullet">A</span> very old</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="b"><span class="mc-bullet">B</span> very new</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="c"><span class="mc-bullet">C</span> very dangerous</label>
+      </div>
+      <p class="vq">2. … now it's more <span class="cue">common</span> to see male eagle hunters.</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc13" value="a"><span class="mc-bullet">A</span> difficult</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="b"><span class="mc-bullet">B</span> usual — you see it a lot</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="c"><span class="mc-bullet">C</span> boring</label>
+      </div>
+      <p class="vq">3. Aisholpan <span class="cue">took care of</span> her father's eagle.</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc14" value="a"><span class="mc-bullet">A</span> was scared of it</label>
+        <label class="mc-option"><input type="radio" name="mc14" value="b"><span class="mc-bullet">B</span> took photos of it</label>
+        <label class="mc-option"><input type="radio" name="mc14" value="c"><span class="mc-bullet">C</span> gave it food and helped it</label>
+      </div>
+      <p class="vq">4. Yes, because she was <span class="cue">determined</span> to succeed.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc15" value="a"><span class="mc-bullet">A</span> she really wanted to do it and didn't stop</label>
+        <label class="mc-option"><input type="radio" name="mc15" value="b"><span class="mc-bullet">B</span> she was tired and wanted to go home</label>
+        <label class="mc-option"><input type="radio" name="mc15" value="c"><span class="mc-bullet">C</span> she was very young</label>
+      </div>
+      <p class="vq">5. Her eagle won. What an amazing <span class="cue">achievement</span>!</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc16" value="a"><span class="mc-bullet">A</span> a big problem</label>
+        <label class="mc-option"><input type="radio" name="mc16" value="b"><span class="mc-bullet">B</span> something great that you did after working hard</label>
+        <label class="mc-option"><input type="radio" name="mc16" value="c"><span class="mc-bullet">C</span> a kind of bird</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-context')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-context')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Now check: <b>ancient</b> = древний · <b>common</b> = обычный, распространённый · <b>take care of</b> = заботиться о · <b>determined</b> = полный решимости · <b>succeed</b> = добиться успеха · <b>achievement</b> = достижение. Like a word? Select it and add it to your dictionary 📖
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Guess my word</div>
+        <p class="sp-q">Make a sentence with one of the new words, but say <b>“mmm”</b> instead of the word: <i>“My grandma has a very mmm house — it's 300 years old!”</i> Your teacher guesses the word. Then swap!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 5 — past simple in the article (Unit 7 grammar)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Grammar in the text · Past simple</div>
+        <h2>Aisholpan's story in the past</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-past">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Find the past simple of these verbs in paragraphs 5 and 6. Which are irregular?</h3>
+      <div class="verb-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 22px">
+        <p class="gap-line"><span class="num">1.</span> take <span class="cue">→</span> <input class="blank" id="pv1" data-answer="took" placeholder="?"></p>
+        <p class="gap-line"><span class="num">2.</span> want <span class="cue">→</span> <input class="blank" id="pv2" data-answer="wanted" placeholder="?"></p>
+        <p class="gap-line"><span class="num">3.</span> go <span class="cue">→</span> <input class="blank" id="pv3" data-answer="went" placeholder="?"></p>
+        <p class="gap-line"><span class="num">4.</span> do <span class="cue">→</span> <input class="blank" id="pv4" data-answer="did" placeholder="?"></p>
+        <p class="gap-line"><span class="num">5.</span> find <span class="cue">→</span> <input class="blank" id="pv5" data-answer="found" placeholder="?"></p>
+        <p class="gap-line"><span class="num">6.</span> become <span class="cue">→</span> <input class="blank" id="pv6" data-answer="became" placeholder="?"></p>
+        <p class="gap-line"><span class="num">7.</span> compete <span class="cue">→</span> <input class="blank" id="pv7" data-answer="competed" placeholder="?"></p>
+        <p class="gap-line"><span class="num">8.</span> win <span class="cue">→</span> <input class="blank" id="pv8" data-answer="won" placeholder="?"></p>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-past')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-past')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-retell">
+      <div class="exercise-label">Word Choice</div>
+      <h3>Tell Aisholpan's story. Choose the correct words.</h3>
+      <p class="gap-line"><span class="num">1.</span> When Aisholpan
+        <span class="word-choice" id="rt1" data-answer="was">
+          <button class="word-choice-btn" onclick="selectWord(this)">is</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">was</button>
+        </span> young, she
+        <span class="word-choice" id="rt2" data-answer="wanted">
+          <button class="word-choice-btn" onclick="selectWord(this)">wanted</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">wants</button>
+        </span> to be an eagle hunter.</p>
+      <p class="gap-line"><span class="num">2.</span> The climb to the nest
+        <span class="word-choice" id="rt3" data-answer="wasn't">
+          <button class="word-choice-btn" onclick="selectWord(this)">didn't</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">wasn't</button>
+        </span> easy.</p>
+      <p class="gap-line"><span class="num">3.</span> She
+        <span class="word-choice" id="rt4" data-answer="didn't stop">
+          <button class="word-choice-btn" onclick="selectWord(this)">didn't stop</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">didn't stopped</button>
+        </span> — she found her baby eagle!</p>
+      <p class="gap-line"><span class="num">4.</span>
+        <span class="word-choice" id="rt5" data-answer="Did">
+          <button class="word-choice-btn" onclick="selectWord(this)">Was</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">Did</button>
+        </span> her eagle win the competition? — Yes, it did!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-retell')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-retell')">Try again</button>
+      </div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Retell the story</div>
+        <p class="sp-q">Close the article. Tell your teacher Aisholpan's story in 5–6 sentences. Use the verbs from the list above: <i>When she was young, she took care of …</i></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 6 — SB p.90, task 3 Voice it! (TB note 3: 30 seconds each)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Voice it! · Speaking</div>
+        <h2>What do you think?</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Speaking</div>
+      <h3>Discuss the questions with your teacher. Challenge: speak for <b>30 seconds</b> for each question! Press the timer when you start.</h3>
+
+      <div class="timer-row">
+        <button class="btn-warm" onclick="startTimer()">⏱ Start 30 seconds</button>
+        <span class="timer-face" id="timerFace">0:30</span>
+      </div>
+
+      <p class="gap-line" style="margin-top:16px"><span class="num">1.</span> Why do you think mainly boys and men hunt with eagles today?</p>
+      <div class="frame">I think … because eagles are very <b>heavy</b> / it's <b>dangerous</b> / it's a <b>tradition</b> …</div>
+      <p class="gap-line"><span class="num">2.</span> Why do you think Aisholpan won the competition?</p>
+      <div class="frame">I think she won because she was <b>determined</b> / she <b>trained</b> a lot / her father was …</div>
+      <p class="gap-line"><span class="num">3.</span> Do you want to learn to hunt with eagles? Why / Why not?</p>
+      <div class="frame">Yes, I do, because … / No, I don't, because I'm scared of … / it's too cold …</div>
+      <p class="gap-line"><span class="num">4.</span> Do you have any competitions like this in your country?</p>
+      <div class="frame">Yes, we do. In … people … / No, we don't, but we have … (dog sled races? horse races?)</div>
+
+      <p class="plan-label" style="font-weight:800;margin:16px 0 0">Write your answer to question 3 here:</p>
+      <textarea class="free-write" id="fw-voice" placeholder="I want / don't want to learn to hunt with eagles because …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-voice">0 characters</div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-words');window.scrollTo(0,0)">Next part: Word families →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-reading -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 3 — WORD FAMILIES (SB p.91 Learn to learn, tasks 4–5)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-words">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#l1">1 · Noun and verb forms</a>
+    <a href="#l2">2 · Which word?</a>
+    <a href="#l3">3 · Guess my word</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — SB p.91 Learn to learn + task 4 (table)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="l1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Learn to learn · Task 4</div>
+        <h2>Noun and verb forms</h2>
+      </div>
+    </div>
+
+    <div class="ul-box ltl">
+      <div class="ul-title">Learn to learn</div>
+      <p>When you learn a new word, try to learn some <b>other forms</b> of the word. This will help you to understand reading texts.</p>
+      <p>We can add different endings to verbs to make nouns:</p>
+      <div class="ends"><span>-er</span><span>-ing</span><span>-or</span><span>-tion</span></div>
+    </div>
+
+    <div class="card" id="ex-table">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the table with words from the article. Try first without looking — then check in the text!</h3>
+      <table class="wf-table">
+        <tr><th>Verb</th><th>Noun (person)</th><th>Noun (thing)</th></tr>
+        <tr><td><span class="given">compete</span></td><td>competitor</td><td><input class="blank" id="wf1" data-answer="competition" placeholder="2 …"></td></tr>
+        <tr><td>hunt</td><td><input class="blank" id="wf2" data-answer="hunter" placeholder="3 …"></td><td><input class="blank" id="wf3" data-answer="hunting|hunt" placeholder="4 …"></td></tr>
+        <tr><td>train</td><td><input class="blank" id="wf4" data-answer="trainer|trainee" placeholder="5 …"></td><td>training</td></tr>
+        <tr><td><input class="blank" id="wf5" data-answer="climb" placeholder="6 …"></td><td>climber</td><td>climbing</td></tr>
+      </table>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-table')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-table')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>trainer</b> = the person who teaches (тренер) · <b>trainee</b> = the person who learns (ученик, стажёр). Aisholpan's father was her <b>trainer</b>. Careful: in <b>climb</b> and <b>climber</b> we don't say the <b>b</b> — /klaɪm/, /ˈklaɪmə/.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — use the forms in sentences
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="l2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Learn to learn · Practice</div>
+        <h2>Verb, person or thing?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-forms">
+      <div class="exercise-label">Word Choice</div>
+      <h3>Choose the correct form. Is it a verb, a person or a thing?</h3>
+      <p class="gap-line"><span class="num">1.</span> Aisholpan's father is a famous eagle
+        <span class="word-choice" id="fm1" data-answer="hunter">
+          <button class="word-choice-btn" onclick="selectWord(this)">hunt</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">hunter</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">hunting</button>
+        </span>.</p>
+      <p class="gap-line"><span class="num">2.</span> There were 70
+        <span class="word-choice" id="fm2" data-answer="competitors">
+          <button class="word-choice-btn" onclick="selectWord(this)">competitors</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">competitions</button>
+        </span> at the festival.</p>
+      <p class="gap-line"><span class="num">3.</span> My brother wants to
+        <span class="word-choice" id="fm3" data-answer="compete">
+          <button class="word-choice-btn" onclick="selectWord(this)">compete</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">competition</button>
+        </span> in a chess tournament.</p>
+      <p class="gap-line"><span class="num">4.</span> Football
+        <span class="word-choice" id="fm4" data-answer="training">
+          <button class="word-choice-btn" onclick="selectWord(this)">trainer</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">training</button>
+        </span> is on Tuesdays and Thursdays.</p>
+      <p class="gap-line"><span class="num">5.</span>
+        <span class="word-choice" id="fm5" data-answer="Climbing">
+          <button class="word-choice-btn" onclick="selectWord(this)">Climber</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">Climbing</button>
+        </span> is my favourite sport.</p>
+      <p class="gap-line"><span class="num">6.</span> Our
+        <span class="word-choice" id="fm6" data-answer="trainer">
+          <button class="word-choice-btn" onclick="selectWord(this)">trainer</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">train</button>
+        </span> is very strict — we run ten laps every lesson!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-forms')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-forms')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-more-forms">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>You know these verbs! Make the person with <i>-er</i> or <i>-or</i>.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span>
+        <span><span class="cue">teach</span> → <span class="given">teacher</span></span></div>
+      <p class="gap-line"><span class="num">1.</span> <span class="cue">play</span> → <input class="blank" id="mf1" data-answer="player" placeholder="?"></p>
+      <p class="gap-line"><span class="num">2.</span> <span class="cue">visit</span> → <input class="blank" id="mf2" data-answer="visitor" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> <span class="cue">run</span> → <input class="blank" id="mf3" data-answer="runner" placeholder="?"> <span class="char-count" style="display:inline">(double letter!)</span></p>
+      <p class="gap-line"><span class="num">4.</span> <span class="cue">act</span> → <input class="blank" id="mf4" data-answer="actor" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> <span class="cue">win</span> → <input class="blank" id="mf5" data-answer="winner" placeholder="?"> <span class="char-count" style="display:inline">(double letter!)</span></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-more-forms')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-more-forms')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — SB p.91, task 5 (guessing game) + TB note 5 (flipped)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="l3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Learn to learn · Task 5 · Game</div>
+        <h2>Guess my word</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing · Speaking</div>
+      <h3>Write sentences with words from the table. Then say your sentence to your teacher, but do <b>NOT</b> say your word — say <b>“mmm”</b>. Can your teacher guess the word?</h3>
+
+      <div class="dialogue" style="margin-top:12px">
+        <span class="dl-name">Matvey</span>
+        <p class="dl-text">They <b>mmm</b> a mountain every year.</p>
+        <span class="dl-name two">Teacher</span>
+        <p class="dl-text">Is the word ‘climb’?</p>
+      </div>
+
+      <p class="gap-line"><span class="num">1.</span></p>
+      <input type="text" class="blank line-write" id="gs1" placeholder="My uncle is a … (word: …)">
+      <p class="gap-line"><span class="num">2.</span></p>
+      <input type="text" class="blank line-write" id="gs2" placeholder="…">
+      <p class="gap-line"><span class="num">3.</span></p>
+      <input type="text" class="blank line-write" id="gs3" placeholder="…">
+      <p class="gap-line"><span class="num">4.</span></p>
+      <input type="text" class="blank line-write" id="gs4" placeholder="…">
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Flip it! · 3 minutes</div>
+        <p class="sp-q">Now your teacher says a word from the table — you make a sentence with it as fast as you can. How many sentences can you make in three minutes?</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-explore');window.scrollTo(0,0)">Next part: Explore it! →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-words -->
+
+<!-- ════════════════════════════════════════════════════════════
+     PART 4 — EXPLORE IT! (SB p.91) + FINISH
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-explore">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#e1">1 · Male or female?</a>
+    <a href="#e2">2 · Quiz your teacher</a>
+    <a href="#e3">3 · Finish</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — SB p.91 Explore it!: guess the correct answer
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="e1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Explore it!</div>
+        <h2>Male or female?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-explore">
+      <div class="exercise-label">Word Choice</div>
+      <h3>Guess the correct answer.</h3>
+      <p class="gap-line">Eagle hunters use
+        <span class="word-choice" id="ex1" data-answer="female">
+          <button class="word-choice-btn" onclick="selectWord(this)">male</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">female</button>
+        </span> eagles because they grow bigger and are more powerful.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-explore')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-explore')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>powerful</b> = сильный, мощный. Female golden eagles can weigh 6–7 kg — that's very heavy to hold on one arm!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — SB p.91 Explore it! + TB note: question for your partner
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="e2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Explore it! · Your research</div>
+        <h2>Quiz your teacher</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Look at the fact you found about eagle hunters for homework (Lesson 9). Write <b>three</b> interesting facts. Then choose your favourite and make a <b>question</b> for your teacher.</h3>
+      <p class="plan-label" style="font-weight:800;margin:14px 0 0">Fact 1</p>
+      <input type="text" class="blank line-write" id="ef1" placeholder="Eagle hunters live in …">
+      <p class="plan-label" style="font-weight:800;margin:14px 0 0">Fact 2</p>
+      <input type="text" class="blank line-write" id="ef2" placeholder="Golden eagles can …">
+      <p class="plan-label" style="font-weight:800;margin:14px 0 0">Fact 3</p>
+      <input type="text" class="blank line-write" id="ef3" placeholder="Every year, there is …">
+      <p class="plan-label" style="font-weight:800;margin:14px 0 0">My question for my teacher</p>
+      <input type="text" class="blank line-write" id="ef4" placeholder="How many … ? / When did … ? / What do eagle hunters … ?">
+      <div class="frame">Question words: <b>How many / How much / How old / How fast / When / Where / What / Who / Why</b> … ?<br>Past: <i>When <b>did</b> the festival start?</i> · Present: <i>What <b>do</b> eagles eat?</i> · <i>How fast <b>can</b> they fly?</i></div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Quiz time</div>
+        <p class="sp-q">Ask your teacher your question. Can they answer it? Give a clue if it's too difficult! Then answer your teacher's question.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — Finish
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="e3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Finish</div>
+        <h2>Nice work</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Now I...</h3>
+      <div class="reflect-list">
+        <label class="reflect-item">
+          <input type="checkbox" id="rf1">
+          <span class="check-box"></span>
+          <span class="reflect-text">know why camels were important to people in the past</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf2">
+          <span class="check-box"></span>
+          <span class="reflect-text">can understand an article about Aisholpan and the golden eagle</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf3">
+          <span class="check-box"></span>
+          <span class="reflect-text">can guess the meaning of a new word from the words around it</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf4">
+          <span class="check-box"></span>
+          <span class="reflect-text">can make nouns from verbs: <i>hunt → hunter, hunting</i></span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf5">
+          <span class="check-box"></span>
+          <span class="reflect-text">can give my opinion for 30 seconds</span>
+        </label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-accent" onclick="showPart('part-homework');window.scrollTo(0,0)">Go to homework →</button>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-explore -->
+
+<!-- ════════════════════════════════════════════════════════════
+     HOMEWORK — word families, camels text (past simple), opinion,
+     Flipped class (TB p.95): Learn to learn mind map (SB p.92) → Review (SB p.93)
+════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-homework">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#h1">1 · Word families</a>
+    <a href="#h2">2 · Ships of the desert</a>
+    <a href="#h3">3 · Your opinion</a>
+    <a href="#h4">4 · Mind map</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 1 — word families (Learn to learn practice)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Homework · Learn to learn</div>
+        <h2>Word families</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-forms">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the sentences with the correct form of the word.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span>
+        <span>Aisholpan won the <span class="cue-input"><span class="cue-lab">compete</span><span class="given">competition</span></span> in 2016.</span></div>
+
+      <p class="gap-line"><span class="num">1.</span> My cousin is a very good rock
+        <span class="cue-input"><span class="cue-lab">climb</span><input class="blank" id="hf1" data-answer="climber" placeholder="?"></span>.</p>
+      <p class="gap-line"><span class="num">2.</span> Eagle
+        <span class="cue-input"><span class="cue-lab">hunt</span><input class="blank" id="hf2" data-answer="hunting" placeholder="?"></span> is an ancient tradition in Mongolia.</p>
+      <p class="gap-line"><span class="num">3.</span> Our football
+        <span class="cue-input"><span class="cue-lab">train</span><input class="blank" id="hf3" data-answer="trainer" placeholder="?"></span> shouts a lot, but he's really nice.</p>
+      <p class="gap-line"><span class="num">4.</span> Every
+        <span class="cue-input"><span class="cue-lab">compete</span><input class="blank" id="hf4" data-answer="competitor" placeholder="?"></span> got a medal and a T-shirt.</p>
+      <p class="gap-line"><span class="num">5.</span> Did you go to swimming
+        <span class="cue-input"><span class="cue-lab">train</span><input class="blank" id="hf5" data-answer="training" placeholder="?"></span> yesterday?</p>
+      <p class="gap-line"><span class="num">6.</span> The museum had 2,000
+        <span class="cue-input"><span class="cue-lab">visit</span><input class="blank" id="hf6" data-answer="visitors" placeholder="?"></span> last Sunday.</p>
+      <p class="gap-line"><span class="num">7.</span> And the
+        <span class="cue-input"><span class="cue-lab">win</span><input class="blank" id="hf7" data-answer="winner" placeholder="?"></span> is … Aisholpan!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-forms')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-forms')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 2 — camels text from Video 7.5 (past simple review)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Homework · Past simple</div>
+        <h2>The ships of the desert</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-camels">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the text about camels with the past simple of the verbs. Watch the video in the warm-up again if you need help!</h3>
+
+      <div class="profile" style="margin-top:10px">
+        <div class="profile-head"><div class="profile-title">The ships of the desert 🐪</div></div>
+        <div class="profile-para"><span class="pnum">1</span><p>People and camels
+          <span class="cue-input"><span class="cue-lab">start</span><input class="blank" id="hc1" data-answer="started" placeholder="?"></span>
+          to work together 3,000 years ago in the Arabian Peninsula. People
+          <span class="cue-input"><span class="cue-lab">need</span><input class="blank" id="hc2" data-answer="needed" placeholder="?"></span>
+          camels for food, clothes and transport.</p></div>
+        <div class="profile-para"><span class="pnum">2</span><p>For many years, camels
+          <span class="cue-input"><span class="cue-lab">travel</span><input class="blank" id="hc3" data-answer="travelled|traveled" placeholder="?"></span>
+          along the Silk Road. They
+          <span class="cue-input"><span class="cue-lab">walk</span><input class="blank" id="hc4" data-answer="walked" placeholder="?"></span>
+          long distances and
+          <span class="cue-input"><span class="cue-lab">carry</span><input class="blank" id="hc5" data-answer="carried" placeholder="?"></span>
+          lots of things. People
+          <span class="cue-input"><span class="cue-lab">buy</span><input class="blank" id="hc6" data-answer="bought" placeholder="?"></span>
+          and
+          <span class="cue-input"><span class="cue-lab">sell</span><input class="blank" id="hc7" data-answer="sold" placeholder="?"></span>
+          goods with the help of their camels.</p></div>
+        <div class="profile-para"><span class="pnum">3</span><p>Camels
+          <span class="cue-input"><span class="cue-lab">be</span><input class="blank" id="hc8" data-answer="were" placeholder="?"></span>
+          the trains and the ships of the land. Life
+          <span class="cue-input"><span class="cue-lab">not be</span><input class="blank" id="hc9" data-answer="wasn't|was not" placeholder="?"></span>
+          easy without them!</p></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-camels')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-camels')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Spelling: <b>travel → travelled</b> (double <b>l</b> in British English) · <b>carry → carried</b> (y → i) · <b>buy → bought</b>, <b>sell → sold</b> are irregular.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 3 — Voice it! in writing
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Homework · Writing</div>
+        <h2>Your opinion</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Free Writing</div>
+      <h3>Choose <b>one</b> question and write 4–5 sentences.</h3>
+      <p class="gap-line"><span class="num">A.</span> Why do you think Aisholpan won the competition?</p>
+      <p class="gap-line"><span class="num">B.</span> Which animal is the most important to people today? Why?</p>
+      <p class="gap-line"><span class="num">C.</span> Is there a competition with animals in your country? What happens there?</p>
+      <textarea class="free-write" id="fw-opinion" placeholder="I chose question … . I think … because … . Also, … . In my opinion, …" rows="6" style="margin-top:12px"></textarea>
+      <div class="char-count" id="cc-fw-opinion">0 characters</div>
+      <div class="frame">Useful words: <i>I think … · In my opinion … · because … · Also, … · so … · determined · train · competition · winner · ancient tradition</i></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 4 — Flipped class (TB p.95): SB p.92 mind map
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Homework · Get ready for the next lesson</div>
+        <h2>A mind map about your favourite animal</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Learn to learn · Mind map</div>
+      <h3>A mind map helps you think of ideas and organise them. Make one about your <b>favourite animal</b>. Next lesson you'll use it to talk about the animal — and then we'll review all of Unit 7!</h3>
+      <ol style="margin:10px 0 0 20px;line-height:1.7">
+        <li>Write the topic in the middle.</li>
+        <li>Add three main ideas about the topic (for example: <i>Where it lives · What it looks like · What it can do</i>).</li>
+        <li>Write one or two questions about each idea (<i>Where? What? How big?</i>).</li>
+        <li>Write short notes with your answers.</li>
+      </ol>
+
+      <div class="mm-centre">
+        <p class="plan-label" style="font-weight:800;margin:16px 0 4px">In the middle</p>
+        <input type="text" class="blank" id="mm0" placeholder="My favourite animal: …" style="width:100%">
+      </div>
+      <div class="mm">
+        <div class="mm-idea">
+          <p class="plan-label">Main idea 1</p>
+          <input type="text" class="blank line-write" id="mm1" placeholder="Where it lives">
+          <p class="plan-label">Question</p>
+          <input type="text" class="blank line-write" id="mm1q" placeholder="Where? Which countries?">
+          <p class="plan-label">Notes</p>
+          <input type="text" class="blank line-write" id="mm1n" placeholder="Africa, savannah …">
+        </div>
+        <div class="mm-idea">
+          <p class="plan-label">Main idea 2</p>
+          <input type="text" class="blank line-write" id="mm2" placeholder="What it looks like">
+          <p class="plan-label">Question</p>
+          <input type="text" class="blank line-write" id="mm2q" placeholder="How big? What colour?">
+          <p class="plan-label">Notes</p>
+          <input type="text" class="blank line-write" id="mm2n" placeholder="huge, grey, long trunk …">
+        </div>
+        <div class="mm-idea">
+          <p class="plan-label">Main idea 3</p>
+          <input type="text" class="blank line-write" id="mm3" placeholder="What it can do">
+          <p class="plan-label">Question</p>
+          <input type="text" class="blank line-write" id="mm3q" placeholder="What can it do? How fast?">
+          <p class="plan-label">Notes</p>
+          <input type="text" class="blank line-write" id="mm3n" placeholder="can swim, can carry …">
+        </div>
+      </div>
+    </div>
+
+    <div class="tip">
+      Want to draw it? Make your mind map on paper or in a free online mind-map tool and show it to your teacher next lesson. Also look again at the animal words, adjectives, <i>was / were</i> and the past simple from Unit 7 — the <b>Unit 7 Review</b> is coming!
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-start;margin:10px 0 30px">
+    <button class="btn-ghost" onclick="showPart('part-explore');window.scrollTo(0,0)">← Back to the lesson</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-homework -->
+
+<div class="scorebar" id="scoreBar" style="display:none">
+  <div class="wrap">
+    <span>Score: <span id="scoreCorrect">0</span> correct · <span id="scoreDone">0</span>/<span id="scoreTotal">0</span> answered</span>
+    <div class="meter"><i id="scoreMeter"></i></div>
+    <button class="btn-primary" onclick="checkAll()">Check my answers ✓</button>
+  </div>
+</div>
+
+<script src="../assets/sync.js"></script>
+<script src="../assets/lessons.js"></script>
+<script src="../assets/dictionary.js"></script>
+<script>
+/* Voice it!: 30-second speaking timer */
+var _timer = null;
+function startTimer(){
+  var face = document.getElementById('timerFace'), left = 30;
+  clearInterval(_timer);
+  face.classList.remove('done');
+  face.textContent = '0:30';
+  _timer = setInterval(function(){
+    left--;
+    face.textContent = '0:' + (left < 10 ? '0' : '') + left;
+    if (left <= 0){ clearInterval(_timer); face.textContent = '✓ 30!'; face.classList.add('done'); }
+  }, 1000);
+}
+</script>
+</body>
+</html>
