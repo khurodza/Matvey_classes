@@ -371,8 +371,13 @@
     '.fc-hw-deck:hover{transform:translateY(-2px);background:#E9E1FC}.fc-hw-deck b{display:block;font-size:17px;margin:0 22px 4px 0}' +
     '.fc-hw-deck span{display:block;font-size:14px;font-weight:700;color:#6A5AA8}' +
     '.fc-hw-bar{height:8px;border-radius:99px;background:#fff;margin-top:10px;overflow:hidden}.fc-hw-bar i{display:block;height:100%;background:#12A374;border-radius:99px}' +
-    '.fc-hw-x{position:absolute;top:8px;right:8px;border:0;border-radius:99px;width:26px;height:26px;background:#fff;color:#8A3B2A;font:800 13px/1 system-ui;cursor:pointer}.fc-hw-x:hover{background:#8A3B2A;color:#fff}' +
-    '.fc-hw-sel{margin-left:12px;border:2px solid #1E2C4D;border-radius:99px;padding:4px 10px;background:#fff;color:#1E2C4D;font:800 13px/1 system-ui,sans-serif;cursor:pointer;max-width:260px}');
+    '.fc-hw-x{position:absolute;top:10px;right:10px;display:grid;place-items:center;box-sizing:border-box;width:24px!important;height:24px!important;min-width:0!important;padding:0!important;margin:0!important;' +
+    'border:1.5px solid #C9B8F2!important;border-radius:50%!important;background:#fff!important;color:#8A3B2A!important;font:800 12px/1 system-ui!important;box-shadow:none!important;transform:none!important;cursor:pointer}' +
+    '.fc-hw-x:hover{background:#8A3B2A!important;border-color:#8A3B2A!important;color:#fff!important}' +
+    '.fc-hw-sel{-webkit-appearance:none;appearance:none;vertical-align:middle;margin:-4px 0 -4px 12px;height:24px;border:1.5px solid #1E2C4D;border-radius:99px;padding:0 24px 0 10px;' +
+    'background:rgba(255,255,255,.45) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%276%27%3E%3Cpath d=%27M1 1l4 4 4-4%27 fill=%27none%27 stroke=%27%231E2C4D%27 stroke-width=%271.6%27/%3E%3C/svg%3E") no-repeat right 9px center;' +
+    'color:#1E2C4D;font:700 13px/22px system-ui,sans-serif;cursor:pointer;max-width:230px;outline:none;box-shadow:none}' +
+    '.fc-hw-sel:hover,.fc-hw-sel:focus{background-color:rgba(255,255,255,.8)}');
   const whenReady = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn) : fn();
 
   /* ================= tasks sent to another lesson ================= */
