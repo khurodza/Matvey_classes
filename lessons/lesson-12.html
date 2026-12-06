@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 12 – Lost and Found: Places in Town and Reading</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* Learn to learn box */
+.ul-box{margin:14px 0 6px;border:3px solid var(--line);border-radius:16px;background:var(--lav);padding:12px 16px;box-shadow:var(--shadow-sm)}
+.ul-box .ul-title{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
+.ul-box p{margin:6px 0}
+.cn-sum{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:18px}
+.cn-sum span{border:2px solid var(--line);border-radius:999px;padding:3px 12px;background:#fff;font-weight:900}
+.cn-sum span.res{background:var(--butter)}
+/* article: Lost treasures */
+.lt-article{margin-top:16px;border:3px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow-sm)}
+.lt-head{background:#1F3F6B;color:#fff;padding:18px 22px 14px;font-family:Georgia,"Times New Roman",serif}
+.lt-head h4{margin:0;font-size:clamp(32px,6vw,46px);line-height:1;font-weight:900;color:#fff}
+.lt-head .lt-sub{margin-top:6px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-family:inherit}
+.lt-body{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;padding:18px 22px}
+.lt-body p{margin:0 0 12px;font-size:18px;line-height:1.7}
+.lt-body b{background:var(--butter);padding:0 3px;border-radius:4px}
+.lt-pics figure{margin:0 0 14px}
+.lt-pics img{width:100%;border:3px solid #1F3F6B;border-radius:14px;display:block}
+.lt-pics figcaption{font-size:14px;font-weight:900;text-align:center;color:#1F3F6B;margin-top:4px}
+.lt-qa{border-top:3px solid #1F3F6B;margin:0 22px 18px;padding-top:12px}
+.lt-qa h5{margin:0 0 8px;font-size:18px;color:#1F3F6B}
+.lt-qa p{margin:6px 0 10px;font-size:17px;line-height:1.65}
+.lt-qa .q{font-weight:800}
+.lt-qa .q::before,.lt-qa .a::before{display:inline-block;width:26px;font-weight:900;color:#1F3F6B}
+.lt-qa .q::before{content:"Q:"} .lt-qa .a::before{content:"A:"}
+@media (max-width:640px){.lt-body{grid-template-columns:1fr}.lt-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+/* workbook article: ordering events */
+.order-line{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px dashed #d9cfc0}
+.order-line:last-child{border-bottom:none}
+.order-line .blank,.order-line .given{width:52px;min-width:52px;text-align:center}
+.order-line .lt{font-weight:900;min-width:20px;color:var(--muted)}
+.frame{margin:10px 0 4px;padding:10px 16px;background:var(--peach);border-radius:12px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back-home" href="../index.html">← All lessons</a>
+    <div class="hero-grid">
+      <div>
+        <h1>Lost and found: places in town &amp; a lost city</h1>
+        <p><b>Start it!</b> a boy is lost in a city, and a video about archaeologists and treasure. <b>Vocabulary:</b> eleven places in town and compound nouns: <i>car + park = car park</i>. <b>Read it:</b> an online travel article about Ocomtún, a lost Maya city in the jungle.</p>
+        <div class="hero-badges">
+          <span class="badge">Lesson 12</span>
+          <span class="badge">Unit 8 · Lost and found</span>
+          <span class="badge">Student's Book p.94–96 · Workbook p.64–65</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="parts">
+  <div class="wrap">
+    <button class="part-tab" data-part="part-start" onclick="showPart('part-start')">Start it!</button>
+    <button class="part-tab" data-part="part-vocab" onclick="showPart('part-vocab')">Vocabulary</button>
+    <button class="part-tab" data-part="part-read" onclick="showPart('part-read')">Read it</button>
+    <button class="part-tab hw" data-part="part-homework" onclick="showPart('part-homework')">Homework</button>
+  </div>
+</nav>
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 1 — START IT!  (Student's Book p.94, Video 8.1)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-start">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#s1">1 · The photo</a>
+    <a href="#s2">2 · Lost things</a>
+    <a href="#s3">3 · Video</a>
+    <a href="#s4">4 · Treasures</a>
+    <a href="#s5">5 · My treasure</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — Student's Book p.94, Start it!, question 1
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="s1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Start it!</div>
+        <h2>Describe the photo</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-photo">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>Look at the photo. Where do you think this is? What's the problem?</h3>
+
+      <img class="media-img" src="images/unit8-p94-lost.jpg" alt="A teenage boy in a green T-shirt with a backpack holds a big city map and puts his hand on his head. Behind him are a café umbrella, plants and motorbikes." style="max-width:520px;display:block;margin-left:auto;margin-right:auto">
+
+      <p style="font-weight:700;margin:14px 0 4px">1. Where is the boy?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc1" value="a"><span class="mc-bullet">A</span> on a beach</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="b"><span class="mc-bullet">B</span> in a street in a city</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="c"><span class="mc-bullet">C</span> in a forest</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">2. What's his problem?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc2" value="a"><span class="mc-bullet">A</span> He's hungry.</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="b"><span class="mc-bullet">B</span> His phone is broken.</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="c"><span class="mc-bullet">C</span> He's lost. He can't find the way.</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-photo')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-photo')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Describe the photo in two or three sentences.</h3>
+      <textarea class="free-write" id="fw-photo" placeholder="The boy is … He's holding … I think he's in …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-photo">0 characters</div>
+    </div>
+
+    <div class="tip">
+      <b>lost</b> = you don't know where you are, or you can't find something. <b>found</b> is the past of <b>find</b>. The unit is called <i>Lost and found</i>: it's about lost places and lost things. Look at the river on his map: maybe he's in Rome!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — Student's Book p.94, Start it!, question 2 (before you watch)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="s2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Start it! · Before you watch</div>
+        <h2>Where do you look?</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Before you watch: where do <b>you</b> look when you lose something? Write three places.</h3>
+
+      <div class="word-bank-ref">
+        <span onclick="this.classList.toggle('crossed')">under my bed</span><span onclick="this.classList.toggle('crossed')">in my backpack</span><span onclick="this.classList.toggle('crossed')">in my pockets</span><span onclick="this.classList.toggle('crossed')">on my desk</span><span onclick="this.classList.toggle('crossed')">in the kitchen</span><span onclick="this.classList.toggle('crossed')">outside</span><span onclick="this.classList.toggle('crossed')">behind the sofa</span>
+      </div>
+      <p class="char-count" style="text-align:left;margin-top:0">Ideas. You can use your own words, too.</p>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span>When I lose my keys, I look <b>in my pockets</b>.</span></div>
+
+      <p class="gap-line" style="margin-top:14px"><span class="num">1.</span></p>
+      <input type="text" class="blank line-write" id="lk1" placeholder="When I lose my …, I look …">
+      <p class="gap-line" style="margin-top:14px"><span class="num">2.</span></p>
+      <input type="text" class="blank line-write" id="lk2" placeholder="I look …">
+      <p class="gap-line" style="margin-top:14px"><span class="num">3.</span></p>
+      <input type="text" class="blank line-write" id="lk3" placeholder="I look …">
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Talk to your teacher</div>
+        <p class="sp-q">What did you lose last time? Where did you find it?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — Student's Book p.94, Start it!, question 3, Video 8.1
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="s3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Start it! · Video 8.1</div>
+        <h2>Watch and check</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-video-look">
+      <div class="exercise-label">Watch</div>
+      <h3>Watch the video. Where do people look for lost things in the video? Tap the <b>three</b> places.</h3>
+      <div class="video-wrap">
+        <video controls>
+          <source src="video/unit8-page94-start-it.mp4" type="video/mp4">
+          <track kind="captions" src="video/unit8-page94-start-it.vtt" srclang="en" label="English" default>
+          Your browser does not support video.
+        </video>
+      </div>
+
+      <div class="tap-chips" style="margin-top:14px">
+        <span class="tap" onclick="toggleTap(this)">in the kitchen</span>
+        <span class="tap" data-key onclick="toggleTap(this)">under your bed</span>
+        <span class="tap" onclick="toggleTap(this)">in the car</span>
+        <span class="tap" data-key onclick="toggleTap(this)">outside</span>
+        <span class="tap" onclick="toggleTap(this)">in your pockets</span>
+        <span class="tap" data-key onclick="toggleTap(this)">in your backpack</span>
+        <span class="tap" onclick="toggleTap(this)">on your desk</span>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkTap('ex-video-look')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetTap('ex-video-look')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-archaeo">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>What do archaeologists want to know?</h3>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc3" value="a"><span class="mc-bullet">A</span> how people lived a long time ago</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="b"><span class="mc-bullet">B</span> how to make gold</label>
+        <label class="mc-option"><input type="radio" name="mc3" value="c"><span class="mc-bullet">C</span> where people lose their phones</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-archaeo')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-archaeo')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      An <b>archaeologist</b> /ˌɑːkiˈɒlədʒɪst/ finds and studies very old things to learn about people from the past. They love looking for lost things. It's their job!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 4 — Video 8.1, comprehension (Teacher's Book: extra video questions)
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="s4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Start it! · Video 8.1</div>
+        <h2>What is a treasure?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-match-video">
+      <div class="exercise-label">Matching</div>
+      <h3>Match the words from the video with their meanings.</h3>
+
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-video')">treasure</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-video')">valuable</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-video')">gold</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-video')">rubbish</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-video')">leather</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-video')">things people throw away</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-video')">a yellow metal that costs a lot of money</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-video')">animal skin: we make shoes and bags from it</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-video')">something really valuable</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-video')">it costs a lot of money, or it's very important</div>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-video')">Reset</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-video-facts">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Watch again and complete the facts.</h3>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span>Some people think looking for lost things is <b>fun</b> and exciting.</span></div>
+
+      <p class="gap-line" style="margin-top:14px"><span class="num">1.</span> The oldest gold treasure is
+        <input class="blank" id="vf1" data-answer="6,500|6500|6 500|six thousand five hundred" placeholder="?"> years old.</p>
+      <p class="gap-line"><span class="num">2.</span> Archaeologists found it in Varna, in
+        <input class="blank" id="vf2" data-answer="bulgaria" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">3.</span> These people made beautiful things from gold before the ancient
+        <input class="blank" id="vf3" data-answer="egyptians" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> Leather shoes were popular more than
+        <input class="blank" id="vf4" data-answer="5,000|5000|5 000|five thousand" placeholder="?"> years ago.</p>
+      <p class="gap-line"><span class="num">5.</span> Archaeologists found a very old toy car in
+        <input class="blank" id="vf5" data-answer="turkey" placeholder="?">.</p>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-video-facts')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-video-facts')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Numbers: <b>6,500</b> = six thousand five hundred · <b>5,000</b> = five thousand. In English we write a comma, not a space: <i>5,000</i>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 5 — Student's Book p.94, Start it!, question 4
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="s5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Start it!</div>
+        <h2>My favourite treasure</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>What is your favourite treasure? Why? It can be very expensive, or just very important to you.</h3>
+      <p class="frame">My <b>…</b> is very valuable to me because <b>…</b></p>
+      <textarea class="free-write" id="fw-treasure" placeholder="My … is very valuable to me because …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-treasure">0 characters</div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Talk to your teacher</div>
+        <p class="sp-q">The video says: <i>"Real treasures can be right next to you!"</i> What does it mean? Do you agree?</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-vocab');window.scrollTo(0,0)">Next part: Vocabulary →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-start -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 2 — VOCABULARY: PLACES IN TOWN  (Student's Book p.95)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-vocab">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#t1">1 · Places</a>
+    <a href="#t2">2 · My town</a>
+    <a href="#t3">3 · Compound nouns</a>
+    <a href="#t4">4 · Use it!</a>
+    <a href="#t5">5 · Explore it!</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — Student's Book p.95, Vocabulary, task 1, Audio 8.01
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="t1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Vocabulary · Places in town · Audio 8.01</div>
+        <h2>Match the places with the photos</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-places">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Match the places in the box with photos a–k. Then listen, check and repeat.</h3>
+
+      <div class="word-bank-ref">
+        <span onclick="this.classList.toggle('crossed')">aquarium</span><span class="crossed" onclick="this.classList.toggle('crossed')">bowling alley</span><span onclick="this.classList.toggle('crossed')">car park</span><span onclick="this.classList.toggle('crossed')">cinema</span><span onclick="this.classList.toggle('crossed')">hospital</span><span onclick="this.classList.toggle('crossed')">ice rink</span><span onclick="this.classList.toggle('crossed')">post office</span><span onclick="this.classList.toggle('crossed')">shopping centre</span><span onclick="this.classList.toggle('crossed')">skate park</span><span onclick="this.classList.toggle('crossed')">sports centre</span><span onclick="this.classList.toggle('crossed')">swimming pool</span>
+      </div>
+      <p class="char-count" style="text-align:left;margin-top:0">Tap a word to cross it out when you use it.</p>
+
+      <img class="media-img" src="images/unit8-p95-places.jpg" alt="Eleven photos labelled a to k: a bowling alley, a small post office with a red post box, a sports hall with a basketball hoop, a girl at a big fish tank, a big white ice rink, a cinema with red seats, a hospital room with beds, an outdoor swimming pool, a shopping centre with escalators, a car park full of cars, and boys skateboarding">
+
+      <div class="letter-gaps">
+        <label><span class="lg-letter">a</span><span class="given">bowling alley</span></label>
+        <label><span class="lg-letter">b</span><input class="blank" id="pl-b" data-answer="post office" placeholder="?"></label>
+        <label><span class="lg-letter">c</span><input class="blank" id="pl-c" data-answer="sports centre|sports center" placeholder="?"></label>
+        <label><span class="lg-letter">d</span><input class="blank" id="pl-d" data-answer="aquarium" placeholder="?"></label>
+        <label><span class="lg-letter">e</span><input class="blank" id="pl-e" data-answer="ice rink" placeholder="?"></label>
+        <label><span class="lg-letter">f</span><input class="blank" id="pl-f" data-answer="cinema" placeholder="?"></label>
+        <label><span class="lg-letter">g</span><input class="blank" id="pl-g" data-answer="hospital" placeholder="?"></label>
+        <label><span class="lg-letter">h</span><input class="blank" id="pl-h" data-answer="swimming pool" placeholder="?"></label>
+        <label><span class="lg-letter">i</span><input class="blank" id="pl-i" data-answer="shopping centre|shopping center" placeholder="?"></label>
+        <label><span class="lg-letter">j</span><input class="blank" id="pl-j" data-answer="car park" placeholder="?"></label>
+        <label><span class="lg-letter">k</span><input class="blank" id="pl-k" data-answer="skate park" placeholder="?"></label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-places')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-places')">Try again</button>
+      </div>
+
+      <h3 style="margin-top:22px">Listen, check and repeat.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit8-page95-track1.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+    </div>
+
+    <div class="tip">
+      Challenge: cover the box with your hand and try to name the places from memory first. Then look at the box and check.
+      British and American English: <b>centre</b> (UK) = <b>center</b> (US), <b>car park</b> (UK) = <b>parking lot</b> (US), <b>cinema</b> (UK) = <b>movie theater</b> (US).
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — Student's Book p.95, Vocabulary, task 2
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="t2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Vocabulary · Speaking</div>
+        <h2>Places in my town</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Which places from step 1 are in your town? Which ones do you sometimes or often go to?</h3>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span>There's a big <b>shopping centre</b> in my town. I <b>often</b> go there at the weekend. There <b>isn't</b> an ice rink.</span></div>
+
+      <p style="font-weight:800;margin:14px 0 4px">In my town there is / there are …</p>
+      <input type="text" class="blank line-write" id="mt1" placeholder="There's a … There are two …">
+      <p style="font-weight:800;margin:14px 0 4px">In my town there isn't / there aren't …</p>
+      <input type="text" class="blank line-write" id="mt2" placeholder="There isn't a …">
+      <p style="font-weight:800;margin:14px 0 4px">I often / sometimes / never go to …</p>
+      <textarea class="free-write" id="fw-often" placeholder="I often go to the … I sometimes go to the … I never go to the …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-often">0 characters</div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Challenge: talk to your teacher</div>
+        <p class="sp-q"><i>The last time I went to the <b>cinema</b> was <b>two weeks ago</b>.</i> Make sentences like this about three places.</p>
+      </div>
+    </div>
+
+    <div class="tip">
+      Remember <b>ago</b> from Unit 7: <i>three days <b>ago</b></i>, <i>a month <b>ago</b></i>. And <b>last</b>: <i><b>last</b> weekend</i>, <i><b>last</b> summer</i>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — Student's Book p.95, Learn to learn, task 3
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="t3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Learn to learn · Compound nouns</div>
+        <h2>Two words, one new meaning</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Learn to learn</div>
+      <div class="ul-box">
+        <div class="ul-title">Compound nouns</div>
+        <p>There are lots of <b>compound nouns</b> in English. The two words together usually have a <b>different meaning</b> from the separate words.</p>
+        <div class="cn-sum"><span>car 🚗</span>+<span>park 🌳</span>=<span class="res">car park 🅿️</span></div>
+        <p style="margin-top:10px">A <i>car park</i> isn't a park for cars to play in! It's a place where you leave your car.</p>
+      </div>
+    </div>
+
+    <div class="card" id="ex-compound">
+      <div class="exercise-label">Tap the Words</div>
+      <h3>Look at the places in step 1. Which words are <b>compound nouns</b>? Tap all of them.</h3>
+      <div class="tap-chips">
+        <span class="tap" onclick="toggleTap(this)">aquarium</span>
+        <span class="tap" data-key onclick="toggleTap(this)">bowling alley</span>
+        <span class="tap" data-key onclick="toggleTap(this)">car park</span>
+        <span class="tap" onclick="toggleTap(this)">cinema</span>
+        <span class="tap" onclick="toggleTap(this)">hospital</span>
+        <span class="tap" data-key onclick="toggleTap(this)">ice rink</span>
+        <span class="tap" data-key onclick="toggleTap(this)">post office</span>
+        <span class="tap" data-key onclick="toggleTap(this)">shopping centre</span>
+        <span class="tap" data-key onclick="toggleTap(this)">skate park</span>
+        <span class="tap" data-key onclick="toggleTap(this)">sports centre</span>
+        <span class="tap" data-key onclick="toggleTap(this)">swimming pool</span>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkTap('ex-compound')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetTap('ex-compound')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-match-compound">
+      <div class="exercise-label">Matching</div>
+      <h3>Can you think of more compound nouns? Join the two halves.</h3>
+
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-compound')">bus</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-compound')">foot</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-compound')">bed</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-compound')">sun</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-compound')">tooth</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this,'ex-match-compound')">home</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-compound')">glasses</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this,'ex-match-compound')">work</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-compound')">stop</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-compound')">brush</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-compound')">room</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-compound')">ball</div>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-compound')">Reset</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Write two more compound nouns you know.</h3>
+      <div class="grid2">
+        <input type="text" class="blank line-write" id="cn1" placeholder="… + … = …">
+        <input type="text" class="blank line-write" id="cn2" placeholder="… + … = …">
+      </div>
+    </div>
+
+    <div class="tip">
+      Some compound nouns are <b>two words</b> (<i>bus stop, car park</i>), and some are <b>one word</b> (<i>football, bedroom, toothbrush, homework</i>). The first word gets the stress: <b>CAR</b> park, <b>SWIM</b>ming pool.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 4 — Student's Book p.95, Use it!, task 4
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="t4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Use it!</div>
+        <h2>Where do you go to …?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-useit">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Answer the questions with places from step 1.</h3>
+      <p style="font-weight:800;margin:6px 0 10px">Where do you go to …</p>
+
+      <p class="gap-line"><span class="num">1.</span> buy clothes and accessories? → the
+        <input class="blank" id="ui1" data-answer="shopping centre|shopping center" placeholder="?"></p>
+      <p class="gap-line"><span class="num">2.</span> see fish and sea creatures? → the
+        <input class="blank" id="ui2" data-answer="aquarium" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> see a doctor? → the
+        <input class="blank" id="ui3" data-answer="hospital" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> watch a film? → the
+        <input class="blank" id="ui4" data-answer="cinema" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> do sports and exercise? → the
+        <input class="blank" id="ui5" data-answer="sports centre|sports center|swimming pool" placeholder="?"></p>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-useit')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-useit')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Write two more questions about the places in step 1. Ask your teacher!</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span><i>Where do you go to send a letter?</i> — <b>the post office</b></span></div>
+      <p class="gap-line" style="margin-top:14px"><span class="num">6.</span></p>
+      <input type="text" class="blank line-write" id="uq6" placeholder="Where do you go to …?">
+      <p class="gap-line" style="margin-top:14px"><span class="num">7.</span></p>
+      <input type="text" class="blank line-write" id="uq7" placeholder="Where do you go to …?">
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 5 — Student's Book p.95, Explore it!
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="t5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Explore it!</div>
+        <h2>Guess the correct answer</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-dubai">
+      <div class="exercise-label">Multiple Choice</div>
+      <img class="media-img" src="images/unit8-p95-dubai-mall.jpg" alt="Tall skyscrapers by the water in Dubai" style="max-width:320px;display:block;margin:0 auto 12px">
+      <h3>The Dubai Mall is one of the largest shopping centres in the world. There are 1,200 shops and there's also …</h3>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc4" value="a"><span class="mc-bullet">A</span> an aquarium.</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="b"><span class="mc-bullet">B</span> a swimming pool.</label>
+        <label class="mc-option"><input type="radio" name="mc4" value="c"><span class="mc-bullet">C</span> a skate park.</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-dubai')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-dubai')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Find another interesting fact about the Dubai Mall. Write a question for your teacher to answer.</h3>
+      <textarea class="free-write" id="fw-dubai" placeholder="Question: … a) … b) … c) …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-dubai">0 characters</div>
+    </div>
+
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Talk to your teacher</div>
+        <p class="sp-q">Compare the shopping centre in your town with the Dubai Mall. Which is <b>bigger</b>? Which has got <b>more</b> shops?</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-read');window.scrollTo(0,0)">Next part: Read it →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-vocab -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 3 — READ IT: AN ONLINE TRAVEL ARTICLE  (Student's Book p.96)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-read">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#r1">1 · Predict</a>
+    <a href="#r2">2 · Read</a>
+    <a href="#r3">3 · New words</a>
+    <a href="#r4">4 · Questions</a>
+    <a href="#r5">5 · Voice it!</a>
+    <a href="#r6">6 · Finish</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — Student's Book p.96, Reading, task 1
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Reading · An online travel article</div>
+        <h2>What are these things?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-predict">
+      <div class="exercise-label">Before you read</div>
+      <h3>Look at the photos. What are these things? Where do you think they are? Guess first. You will check in step 2.</h3>
+      <div class="grid3" style="margin-top:12px">
+        <figure style="margin:0"><img class="media-img" src="images/unit8-p96-lidar-map.jpg" alt="A brown laser map seen from above: a big white wall goes round lots of square shapes, and in the middle there are big square buildings" style="object-fit:cover;height:230px;width:100%"><figcaption style="text-align:center;font-weight:900">Photo 1</figcaption></figure>
+        <figure style="margin:0"><img class="media-img" src="images/unit8-p96-pyramid-jungle.jpg" alt="A huge old grey stone pyramid with steps, in the middle of a green jungle, seen from the air" style="object-fit:cover;height:230px;width:100%"><figcaption style="text-align:center;font-weight:900">Photo 2</figcaption></figure>
+        <figure style="margin:0"><img class="media-img" src="images/unit8-p96-columns.jpg" alt="Lots of tall old round stone columns in rows, with trees behind them" style="object-fit:cover;height:230px;width:100%"><figcaption style="text-align:center;font-weight:900">Photo 3</figcaption></figure>
+      </div>
+      <p style="margin-top:14px">1. Photo 1 is <span class="word-choice" id="pr1" data-answer="a map of an old city">
+          <button class="word-choice-btn" onclick="selectWord(this)">a weather map</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">a map of an old city</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">a painting</button>
+        </span></p>
+      <p>2. Photo 2 shows <span class="word-choice" id="pr2" data-answer="a pyramid in the jungle">
+          <button class="word-choice-btn" onclick="selectWord(this)">a mountain in the snow</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">a pyramid in the jungle</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">a hotel by the sea</button>
+        </span></p>
+      <p>3. Photo 3 shows <span class="word-choice" id="pr4" data-answer="old stone columns">
+          <button class="word-choice-btn" onclick="selectWord(this)">old stone columns</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">trees</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">a car park</button>
+        </span></p>
+      <p>4. I think the article is about an old city in <span class="word-choice" id="pr3" data-answer="Mexico">
+          <button class="word-choice-btn" onclick="selectWord(this)">Italy</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">Egypt</button>
+          <button class="word-choice-btn" onclick="selectWord(this)">Mexico</button>
+        </span></p>
+      <p class="char-count" style="text-align:left;margin-top:14px">Photos: 1 – C. R. Chiriboga / PAET, El Tintal LiDAR map (CC BY-SA 4.0) · 2 – Lugares INAH, Calakmul (CC BY-SA 4.0) · 3 – Gary Todd, Chichén Itzá (CC0). From Wikimedia Commons.</p>
+    </div>
+
+    <div class="tip">
+      Use the <b>photos</b> and the <b>title</b> to guess what a text is about before you read. It makes reading easier!
+      Photo 1 is a <b>laser map</b>: a laser on a plane can "see" old buildings under the trees. That's how archaeologists found the city in the article!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — Student's Book p.96, Reading, task 2, Audio 8.02
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Reading · Audio 8.02</div>
+        <h2>Lost treasures</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Listen &amp; Read</div>
+      <h3>Read and listen to the article. Check your answers to step 1.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit8-page96-track2.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+
+      <article class="lt-article">
+        <div class="lt-head">
+          <h4>Lost treasures</h4>
+          <div class="lt-sub">Online travel article</div>
+        </div>
+        <div class="lt-body">
+          <div>
+            <p>A few years ago, Dr Ivan Šprajc and a team of <b>archaeologists</b> found an <b>Ancient</b> Maya city on the Yucatan peninsula in Mexico. They called it Ocomtún. They used the latest technology to help them <b>locate</b> it. A special laser took pictures of the <b>site</b> from an aeroplane. It made a map of the area and the team could see the city.</p>
+            <p>There was only one problem – it was very difficult to reach the site. In the end, they walked through the jungle for 60km. When they arrived, they were very surprised. They found a big area with <b>pyramids</b>, <b>columns</b> and three big squares with the parts of different buildings.</p>
+            <p>This was not the first Maya city Dr Šprajc and his team found. More than ten years ago, they found two other Maya cities.</p>
+          </div>
+          <div class="lt-pics">
+            <figure><img src="images/unit8-p96-map.jpg" alt="Laser map of the site"><figcaption>map of the site</figcaption></figure>
+            <figure><img src="images/unit8-p96-buildings.jpg" alt="Old stone building in Ocomtún"><figcaption>buildings in Ocomtún</figcaption></figure>
+          </div>
+        </div>
+        <div class="lt-qa">
+          <h5>You asked …</h5>
+          <p class="q">Did the Maya people leave the city?</p>
+          <p class="a">Yes, they did. They left about 1,000 years ago. There wasn't any water to grow food because there was a 100-year <b>drought</b> in the area.</p>
+          <p class="q">Did they find any swimming pools?</p>
+          <p class="a">No, they didn't. They found a court for a ball game – <i>juego de pelota</i>. It was one of the most popular ball games for the Maya and it's one of the world's oldest ball games!</p>
+        </div>
+      </article>
+
+      <div class="btn-row" style="margin-top:18px">
+        <button class="btn-primary" onclick="checkWords('ex-predict')">Check step 1 ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-predict')">Try step 1 again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>the Maya</b> = people who lived in Mexico and Central America a long time ago. They built big cities with pyramids. <b>peninsula</b> = land with water on three sides, like Italy. <b>jungle</b> = a hot, wet forest.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — Student's Book p.96, Reading, task 3
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Reading · Guess the meaning</div>
+        <h2>The words in bold</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-match-bold">
+      <div class="exercise-label">Matching</div>
+      <h3>Find the words in <b>bold</b> in the article. Read the sentence around each word and guess the meaning. Then match.</h3>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span><i>They used the latest technology to help them <b>locate</b> it.</i> → What did the technology help them do with the city? They wanted to <b>find</b> it!</span></div>
+
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-bold')">archaeologists</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-bold')">ancient</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-bold')">locate</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-bold')">site</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-bold')">pyramids</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this,'ex-match-bold')">columns</div>
+          <div class="match-item" data-pair="7" onclick="selectMatch(this,'ex-match-bold')">drought</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-bold')">the place where something was or happened</div>
+          <div class="match-item" data-pair="7" onclick="selectMatch(this,'ex-match-bold')">a long time with no rain</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-bold')">very, very old: from thousands of years ago</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this,'ex-match-bold')">tall stone posts that hold up a building</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-bold')">find where something is</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-bold')">people who study old places and things</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-bold')">big buildings with four sides in a triangle shape</div>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-bold')">Reset</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Don't stop at every new word! First, read the sentence around it and <b>guess</b>. Then check in a dictionary. Select a word to add it to <b>My Dictionary</b>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 4 — Student's Book p.96, Reading, task 4
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Reading</div>
+        <h2>Choose the correct answer</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-ocomtun">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>Read the article again and choose the correct answer.</h3>
+
+      <div class="example-row"><span class="ex-tag">Example</span> 1. Dr Šprajc discovered Ocomtún … — <b>with other archaeologists.</b></div>
+
+      <p style="font-weight:700;margin:14px 0 4px">2. The archaeologists could see the site because …</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc5" value="a"><span class="mc-bullet">A</span> they took photos.</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="b"><span class="mc-bullet">B</span> they had a map.</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="c"><span class="mc-bullet">C</span> a laser took pictures and made a map.</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">3. The site of Ocomtún was … to reach.</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc6" value="a"><span class="mc-bullet">A</span> very easy</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="b"><span class="mc-bullet">B</span> not easy</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="c"><span class="mc-bullet">C</span> quite easy</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">4. Before Ocomtún, Dr Šprajc and his team found … other Maya cities.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc7" value="a"><span class="mc-bullet">A</span> two</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="b"><span class="mc-bullet">B</span> three</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="c"><span class="mc-bullet">C</span> ten</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">5. The Maya people left the city … years ago.</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc8" value="a"><span class="mc-bullet">A</span> a few</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="b"><span class="mc-bullet">B</span> about 100</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="c"><span class="mc-bullet">C</span> about 1,000</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">6. The Maya ball game, <i>juego de pelota</i>, is … ball game in the world.</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc9" value="a"><span class="mc-bullet">A</span> the most popular</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="b"><span class="mc-bullet">B</span> one of the oldest</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="c"><span class="mc-bullet">C</span> the first</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-ocomtun')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-ocomtun')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Careful with numbers! The text says <i>"<b>More than ten years ago</b>, they found <b>two</b> other Maya cities"</i>. <b>Ten</b> is about time, not cities. And <i>about 1,000 years</i> is when they <b>left</b>; the <i>100-year drought</i> is how long there was no rain.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 5 — Student's Book p.96, Voice it!, task 5
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Voice it!</div>
+        <h2>Discuss the questions</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Speaking</div>
+      <h3>Discuss these questions with your teacher. Make notes first if you want.</h3>
+
+      <p style="font-weight:800;margin:14px 0 4px">1. Do you know any other towns or cities like Ocomtún?</p>
+      <textarea class="free-write" id="fw-v1" placeholder="I know … It's in … People found it …" rows="2"></textarea>
+      <div class="char-count" id="cc-fw-v1">0 characters</div>
+
+      <p style="font-weight:800;margin:14px 0 4px">2. Look at the questions at the end of the article (<i>You asked …</i>). Write two more questions to ask about Ocomtún.</p>
+      <div class="example-row"><span class="ex-tag">Example</span> <span><b>Did</b> they <b>find</b> any gold?</span></div>
+      <input type="text" class="blank line-write" id="vq1" placeholder="Did they …?">
+      <input type="text" class="blank line-write" id="vq2" placeholder="Did the Maya people …?" style="margin-top:12px">
+
+      <p style="font-weight:800;margin:18px 0 4px">3. Would you like to be part of a team that discovers lost places? Why? / Why not?</p>
+      <textarea class="free-write" id="fw-v3" placeholder="I'd like to … because … / I wouldn't like to … because …" rows="2"></textarea>
+      <div class="char-count" id="cc-fw-v3">0 characters</div>
+    </div>
+
+    <div class="tip">
+      Look at the questions in the article: <i><b>Did</b> the Maya people <b>leave</b> the city?</i> · <i><b>Did</b> they <b>find</b> any swimming pools?</i> In past simple questions we use <b>Did</b> + the verb (<i>leave</i>, not <i>left</i>). We'll learn more about this next lesson!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 6 — Finish
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="r6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Finish</div>
+        <h2>Nice work</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Now I...</h3>
+      <div class="reflect-list">
+        <label class="reflect-item">
+          <input type="checkbox" id="rf1">
+          <span class="check-box"></span>
+          <span class="reflect-text">know what archaeologists do and what a treasure is</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf2">
+          <span class="check-box"></span>
+          <span class="reflect-text">can name eleven places in town in English</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf3">
+          <span class="check-box"></span>
+          <span class="reflect-text">know what a compound noun is: car + park = car park</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf4">
+          <span class="check-box"></span>
+          <span class="reflect-text">can use photos to guess what a text is about</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf5">
+          <span class="check-box"></span>
+          <span class="reflect-text">can read an online travel article about a lost Maya city</span>
+        </label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-accent" onclick="showPart('part-homework');window.scrollTo(0,0)">Go to homework →</button>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-read -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     HOMEWORK  (Workbook p.64–65)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-homework">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#h1">1 · Places</a>
+    <a href="#h2">2 · Which place?</a>
+    <a href="#h3">3 · Edie's village</a>
+    <a href="#h4">4 · Explore it!</a>
+    <a href="#h5">5 · Read: a lost suitcase</a>
+    <a href="#h6">6 · Write</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 1 — Workbook p.64, Vocabulary, tasks 1–2
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Homework · Vocabulary</div>
+        <h2>Places in town</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-places">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Look at the photos and write the places. The first letters will help you.</h3>
+
+      <img class="media-img" src="images/unit8-wb64-places.jpg" alt="Eleven black-and-white photos numbered 1 to 11: swimming goggles by a pool, a person bowling, a hand putting a letter in a post box, a squash racket and ball, a fish tank, an arm in a bandage, shopping bags, hands on a car steering wheel, popcorn and a drink on cinema seats, ice skates, and a skateboard by a metal rail" style="max-width:460px;display:block;margin-left:auto;margin-right:auto">
+
+      <div class="letter-gaps">
+        <label><span class="lg-letter" style="color:var(--ink)">1</span><span class="given">swimming pool</span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">2</span><input class="blank" id="hp2" data-answer="bowling alley" placeholder="b… a…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">3</span><input class="blank" id="hp3" data-answer="post office" placeholder="p… o…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">4</span><input class="blank" id="hp4" data-answer="sports centre|sports center" placeholder="s… c…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">5</span><input class="blank" id="hp5" data-answer="aquarium" placeholder="a…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">6</span><input class="blank" id="hp6" data-answer="hospital" placeholder="h…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">7</span><input class="blank" id="hp7" data-answer="shopping centre|shopping center" placeholder="s… c…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">8</span><input class="blank" id="hp8" data-answer="car park" placeholder="c… p…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">9</span><input class="blank" id="hp9" data-answer="cinema" placeholder="c…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">10</span><input class="blank" id="hp10" data-answer="ice rink" placeholder="i… r…"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">11</span><input class="blank" id="hp11" data-answer="skate park" placeholder="s… p…"></label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-places')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-places')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-count">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Look at the words in the photo task. How many are compound nouns?</h3>
+      <p class="gap-line">There are <input class="blank" id="hc1" data-answer="8|eight" placeholder="?"> compound nouns.</p>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-count')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-count')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 2 — Workbook p.64, Vocabulary, task 3
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Homework · Vocabulary</div>
+        <h2>Which place is it?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-which">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Read the sentences and write a place from task 1.</h3>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span>1. I went there when I fell off my bike. → <b>hospital</b></span></div>
+
+      <p class="gap-line" style="margin-top:14px"><span class="num">2.</span> It was cold in there but we wore gloves and it was fun!</p>
+      <input class="blank" id="hw2" data-answer="ice rink|the ice rink|an ice rink" placeholder="?">
+      <p class="gap-line" style="margin-top:14px"><span class="num">3.</span> We went there to buy some clothes and presents.</p>
+      <input class="blank" id="hw3" data-answer="shopping centre|the shopping centre|a shopping centre|shopping center" placeholder="?">
+      <p class="gap-line" style="margin-top:14px"><span class="num">4.</span> I went there to send a letter.</p>
+      <input class="blank" id="hw4" data-answer="post office|the post office|a post office" placeholder="?">
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-which')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-which')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 3 — Workbook p.64, Vocabulary, task 4
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Homework · Vocabulary</div>
+        <h2>A village and a big town</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-text">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the text with places from task 1.</h3>
+
+      <div class="word-bank-ref">
+        <span class="crossed" onclick="this.classList.toggle('crossed')">shopping centre</span><span onclick="this.classList.toggle('crossed')">post office</span><span onclick="this.classList.toggle('crossed')">cinema</span><span onclick="this.classList.toggle('crossed')">sports centre</span><span onclick="this.classList.toggle('crossed')">swimming pool</span><span onclick="this.classList.toggle('crossed')">ice rink</span><span onclick="this.classList.toggle('crossed')">bowling alley</span><span onclick="this.classList.toggle('crossed')">hospital</span><span onclick="this.classList.toggle('crossed')">aquarium</span><span onclick="this.classList.toggle('crossed')">car park</span><span onclick="this.classList.toggle('crossed')">skate park</span>
+      </div>
+
+      <p style="line-height:2.4;margin-top:12px">My friend Edie lives in a small village. She always goes to the city to buy her clothes because there isn't a <span class="given">shopping centre</span> in her village. There's a library with lots of good books, and a
+        <input class="blank" id="tx2" data-answer="post office" placeholder="2"> to send letters, but nothing else. There isn't a
+        <input class="blank" id="tx3" data-answer="cinema" placeholder="3"> to watch films!</p>
+      <p style="line-height:2.4">I live in a big town and there's everything we need. I go to the
+        <input class="blank" id="tx4" data-answer="sports centre|sports center" placeholder="4"> to play tennis and take swimming classes at the
+        <input class="blank" id="tx5" data-answer="swimming pool" placeholder="5">. In December, I love ice skating at the
+        <input class="blank" id="tx6" data-answer="ice rink" placeholder="6"> and going bowling at the
+        <input class="blank" id="tx7" data-answer="bowling alley" placeholder="7">. My town has also got a
+        <input class="blank" id="tx8" data-answer="hospital" placeholder="8"> – I was there last year when I broke my arm! But my favourite place is in the centre of town – it's an
+        <input class="blank" id="tx9" data-answer="aquarium" placeholder="9"> with lots of fish. My dad takes me there sometimes and leaves the car in a big
+        <input class="blank" id="tx10" data-answer="car park" placeholder="10">. After that, I usually go skateboarding in a cool
+        <input class="blank" id="tx11" data-answer="skate park" placeholder="11"> nearby.</p>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-text')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-text')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Look at the word before the gap: <b>an</b> + a vowel sound → <i>an <b>a</b>quarium</i>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 4 — Workbook p.64, Explore it!
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Homework · Explore it!</div>
+        <h2>Guess the correct answer</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-explore">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>The first bowling alley opened in …</h3>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc10" value="a"><span class="mc-bullet">A</span> London in 1889.</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="b"><span class="mc-bullet">B</span> New York in 1840.</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-hw-explore')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-hw-explore')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Find an interesting fact about a place from task 1 in your country. Write a question to ask your teacher in the next class.</h3>
+      <textarea class="free-write" id="fw-hw-fact" placeholder="Question: … a) … b) … c) …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-hw-fact">0 characters</div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 5 — Workbook p.65, Reading, tasks 1–3
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Homework · Reading</div>
+        <h2>A lost suitcase</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Read</div>
+      <h3>Read the article. How did April Gavin lose her suitcase, and when did she find it again?</h3>
+
+      <div class="article-intro">
+        <h4>Lost and found</h4>
+        <p style="margin:0 0 10px;font-size:14px;font-weight:800;color:var(--muted)">by Travel Editor, Sara Carter</p>
+        <p>Do you sometimes travel by plane? Do you take a suitcase with you? Well, I hope the airline* doesn't lose it! This happens quite often. In fact, 25 million suitcases are lost every year! Luckily, 92% of them come back to the owner.</p>
+        <p>In 2023, April Gavin put a video on social media. In it, she talked about her missing suitcase. A month earlier, she got a phone call. The person on the phone said that they found the suitcase. It was in an airport in Honduras, a country thousands of kilometres away. This was a big surprise for Gavin, because the last time she saw her suitcase was four years earlier!</p>
+        <p>On 4th August 2018, Gavin went on a business trip. She flew from her home in Oregon in the USA, to Chicago. That was when the airline lost her suitcase. After that, she spent a long time trying to get it back. After several months, she stopped trying.</p>
+        <p>In 2023, the suitcase travelled from Honduras to the USA. Gavin was happy to see it again, but was worried about what was inside after four years. She opened it in her social media video. Inside were her clothes. They were exactly the same as the day she packed them!</p>
+        <p style="font-size:14px;color:var(--muted)">* <b>airline</b> = a company that has planes and sells flights to passengers</p>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-gist">
+      <div class="exercise-label">Multiple Choice</div>
+      <p style="font-weight:700;margin:4px 0 4px">1. How did April Gavin lose her suitcase?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc11" value="a"><span class="mc-bullet">A</span> She forgot it at a hotel in Honduras.</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="b"><span class="mc-bullet">B</span> The airline lost it when she flew to Chicago.</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="c"><span class="mc-bullet">C</span> Someone took it at the airport in Oregon.</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">2. When did she get it back?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc12" value="a"><span class="mc-bullet">A</span> after a month</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="b"><span class="mc-bullet">B</span> after several months</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="c"><span class="mc-bullet">C</span> after four years</label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-hw-gist')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-hw-gist')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-words">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Find these words in the article. Check their meanings in a dictionary, then complete the sentences.</h3>
+      <div class="word-bank-ref">
+        <span onclick="this.classList.toggle('crossed')">missing</span><span onclick="this.classList.toggle('crossed')">owner</span><span class="crossed" onclick="this.classList.toggle('crossed')">packed</span><span onclick="this.classList.toggle('crossed')">several</span><span onclick="this.classList.toggle('crossed')">trip</span>
+      </div>
+
+      <div class="example-row"><span class="ex-tag">Example</span> <span>1. I <b>packed</b> my bag and now I'm ready to go.</span></div>
+      <p class="gap-line" style="margin-top:14px"><span class="num">2.</span> Who is the <input class="blank" id="ww2" data-answer="owner" placeholder="?"> of this blue suitcase?</p>
+      <p class="gap-line"><span class="num">3.</span> We went to the beach <input class="blank" id="ww3" data-answer="several" placeholder="?"> times last year.</p>
+      <p class="gap-line"><span class="num">4.</span> My keys are <input class="blank" id="ww4" data-answer="missing" placeholder="?"> and I can't find them!</p>
+      <p class="gap-line"><span class="num">5.</span> Did you go on a <input class="blank" id="ww5" data-answer="trip" placeholder="?"> to Colombia last month?</p>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-words')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-words')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-order">
+      <div class="exercise-label">Put in Order</div>
+      <h3>Read the article again. Put the events in the correct order. Write the numbers 2–8.</h3>
+
+      <div class="order-line"><span class="lt">a</span><input class="blank" id="eo-a" data-answer="3" placeholder="?"><span>The airline lost the suitcase.</span></div>
+      <div class="order-line"><span class="lt">b</span><input class="blank" id="eo-b" data-answer="6" placeholder="?"><span>The airline called Gavin.</span></div>
+      <div class="order-line"><span class="lt">c</span><span class="given">1</span><span>Gavin packed her suitcase.</span></div>
+      <div class="order-line"><span class="lt">d</span><input class="blank" id="eo-d" data-answer="4" placeholder="?"><span>Gavin tried to find her suitcase.</span></div>
+      <div class="order-line"><span class="lt">e</span><input class="blank" id="eo-e" data-answer="8" placeholder="?"><span>Gavin made a video about her suitcase.</span></div>
+      <div class="order-line"><span class="lt">f</span><input class="blank" id="eo-f" data-answer="2" placeholder="?"><span>Gavin flew to Chicago.</span></div>
+      <div class="order-line"><span class="lt">g</span><input class="blank" id="eo-g" data-answer="5" placeholder="?"><span>The airline found the suitcase.</span></div>
+      <div class="order-line"><span class="lt">h</span><input class="blank" id="eo-h" data-answer="7" placeholder="?"><span>Gavin saw her suitcase again.</span></div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-order')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-order')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      The article doesn't tell the story in order! It starts in <b>2023</b>, then goes back to <b>2018</b>. Look for the dates and time words: <i>a month earlier</i>, <i>four years earlier</i>, <i>after that</i>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       HOMEWORK TASK 6 — Workbook p.65, Reading, task 4
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="h6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Homework · Writing</div>
+        <h2>You are April Gavin</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Free Writing</div>
+      <h3>Imagine you are April Gavin. Write a short description to go with the video you posted on social media. Explain what happened and how you are feeling.</h3>
+      <textarea class="free-write" id="fw-april" placeholder="Hello, everyone. Four years ago, I …" rows="6"></textarea>
+      <div class="char-count" id="cc-fw-april">0 characters</div>
+    </div>
+
+    <div class="tip">
+      Use the past simple: <i>I <b>flew</b> to Chicago · the airline <b>lost</b> … · I <b>tried</b> … · last month they <b>called</b> me …</i> For feelings: <i>I'm so happy / surprised / a bit worried …</i>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-start;margin:10px 0 30px">
+    <button class="btn-ghost" onclick="showPart('part-start');window.scrollTo(0,0)">← Back to the lesson</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-homework -->
+
+<div class="scorebar" id="scoreBar" style="display:none">
+  <div class="wrap">
+    <span>Score: <span id="scoreCorrect">0</span> correct · <span id="scoreDone">0</span>/<span id="scoreTotal">0</span> answered</span>
+    <div class="meter"><i id="scoreMeter"></i></div>
+    <button class="btn-primary" onclick="checkAll()">Check my answers ✓</button>
+  </div>
+</div>
+
+<script src="../assets/sync.js"></script>
+<script src="../assets/lessons.js"></script>
+<script src="../assets/dictionary.js"></script>
+</body>
+</html>

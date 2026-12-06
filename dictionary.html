@@ -83,7 +83,7 @@
     const NAMES = { Starter: 'Starter Unit · Welcome!', 1: 'Unit 1 · Friends and family', 2: 'Unit 2 · That’s life!', 3: 'Unit 3 · School days',
       4: 'Unit 4 · You are what you eat', 5: 'Unit 5 · What’s your style?', 6: 'Unit 6 · Sport for life', 7: 'Unit 7 · Amazing animals',
       8: 'Unit 8 · Lost and found', 9: 'Unit 9 · Outdoor life' };
-    const CURRENT_UNIT = 7;   // keep the same as in flashcards.html
+    const CURRENT_UNIT = 8;   // keep the same as in flashcards.html
     const box = document.getElementById('courseWords'), keyOf = d => d.unit;
     document.getElementById('courseCount').textContent = DECKS.reduce((a, d) => a + d.cards.length, 0) + ' words and phrases';
     [...new Set(DECKS.map(keyOf))].forEach(k => {

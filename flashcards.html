@@ -49,7 +49,7 @@
   // ?deck=u1-family opens that deck (on top); otherwise the newest unit's first deck
   const UNIT_NAMES = { Starter: 'Welcome!', 1: 'Friends and family', 2: 'That’s life!', 3: 'School days', 4: 'You are what you eat',
     5: 'What’s your style?', 6: 'Sport for life', 7: 'Amazing animals', 8: 'Lost and found', 9: 'Outdoor life' };
-  const CURRENT_UNIT = 7;   // the unit Matvey is on now: its folder starts open
+  const CURRENT_UNIT = 8;   // the unit Matvey is on now: its folder starts open
   const want = new URLSearchParams(location.search).get('deck');
   const current = (DECKS.find(d => d.id === want) || DECKS.find(d => d.unit === CURRENT_UNIT) || DECKS[0]);
   const known = d => { try { const st = JSON.parse(localStorage.getItem('fc-' + d.id)) || {};
