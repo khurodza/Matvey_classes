@@ -2499,6 +2499,392 @@ window.DECKS = [
   ]
  },
  {
+  "id": "u7-past-verbs",
+  "name": "Past simple verbs",
+  "lesson": "Unit 7 · Lessons 8–11+",
+  "course": "own",
+  "unit": 7,
+  "level": "A1",
+  "cards": [
+   {
+    "w": "be",
+    "t": "was / were · быть",
+    "e": "The baby rabbits were so cute!",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "go",
+    "t": "went · идти, ехать",
+    "e": "Our class went to a wildlife centre.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "see",
+    "t": "saw · видеть",
+    "e": "We saw some amazing animals.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "take",
+    "t": "took · брать; фотографировать",
+    "e": "I took this picture of a crow.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "run",
+    "t": "ran · бегать, бежать",
+    "e": "The monkeys ran away.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "eat",
+    "t": "ate · есть, кушать",
+    "e": "The hippo ate a lot of grass.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "swim",
+    "t": "swam · плавать",
+    "e": "The dolphins swam next to our boat.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "have",
+    "t": "had · иметь",
+    "e": "I didn’t have much to do, so I had a nap.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "give",
+    "t": "gave · давать, дарить",
+    "e": "The boy gave food to the crow.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "find",
+    "t": "found · находить",
+    "e": "The crow found a lot of small presents.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "come",
+    "t": "came · приходить, приезжать",
+    "e": "Sun Hye came to my house yesterday.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не comed!"
+   },
+   {
+    "w": "fall",
+    "t": "fell · падать",
+    "e": "She fell asleep during the film!",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не falled!"
+   },
+   {
+    "w": "get",
+    "t": "got · получать; становиться",
+    "e": "Sun Hye got bored.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не geted!"
+   },
+   {
+    "w": "meet",
+    "t": "met · встречать(ся)",
+    "e": "I met my friend at the zoo.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не meeted!"
+   },
+   {
+    "w": "hear",
+    "t": "heard · слышать",
+    "e": "I heard the wildcats in the trees.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не heared!"
+   },
+   {
+    "w": "feel",
+    "t": "felt · чувствовать",
+    "e": "Her legs felt very cold and heavy.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular · не путай с fell (fall)"
+   },
+   {
+    "w": "become",
+    "t": "became · становиться",
+    "e": "Pal became a superstar.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "buy",
+    "t": "bought · покупать",
+    "e": "People bought camels at the market.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "sell",
+    "t": "sold · продавать",
+    "e": "They sold their camels.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "sleep",
+    "t": "slept · спать",
+    "e": "My cat slept all day.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "spend",
+    "t": "spent · проводить (время); тратить",
+    "e": "We spent the whole day at the zoo.",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "do",
+    "t": "did · делать",
+    "e": "What did you do last weekend?",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "say",
+    "t": "said · сказать",
+    "e": "The guide said, “Don’t touch the snake!”",
+    "p": "verb",
+    "l": "A1",
+    "n": "irregular"
+   },
+   {
+    "w": "visit",
+    "t": "visited · посещать",
+    "e": "Our class visited a wildlife centre last week.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "laugh",
+    "t": "laughed · смеяться",
+    "e": "Everyone laughed at the monkeys.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "touch",
+    "t": "touched · трогать",
+    "e": "I didn’t touch the snake.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "look",
+    "t": "looked · смотреть",
+    "e": "Yang Yun looked down and saw a whale.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "watch",
+    "t": "watched · смотреть (фильм, ТВ)",
+    "e": "We watched a film together.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "want",
+    "t": "wanted · хотеть",
+    "e": "My sister wanted to go to the park.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "start",
+    "t": "started · начинать(ся)",
+    "e": "Then it started to rain.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "call",
+    "t": "called · звать, называть",
+    "e": "They called the dog Lassie.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "climb",
+    "t": "climbed · лазить, взбираться",
+    "e": "The monkey climbed a tree.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "jump",
+    "t": "jumped · прыгать",
+    "e": "Yang Yun jumped into the water.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "enter",
+    "t": "entered · участвовать (в конкурсе); входить",
+    "e": "She entered a free-diving competition.",
+    "p": "verb",
+    "l": "A1",
+    "n": "+ ed"
+   },
+   {
+    "w": "live",
+    "t": "lived · жить",
+    "e": "Alba lived in a cage in a village.",
+    "p": "verb",
+    "l": "A1",
+    "n": "-e → + d"
+   },
+   {
+    "w": "love",
+    "t": "loved · любить",
+    "e": "Everyone loved the clever crow.",
+    "p": "verb",
+    "l": "A1",
+    "n": "-e → + d"
+   },
+   {
+    "w": "dance",
+    "t": "danced · танцевать",
+    "e": "We danced at the party.",
+    "p": "verb",
+    "l": "A1",
+    "n": "-e → + d"
+   },
+   {
+    "w": "decide",
+    "t": "decided · решать",
+    "e": "I decided to go to the wildlife park.",
+    "p": "verb",
+    "l": "A1",
+    "n": "-e → + d · не decidled!"
+   },
+   {
+    "w": "play",
+    "t": "played · играть",
+    "e": "We played football after school.",
+    "p": "verb",
+    "l": "A1",
+    "n": "гласная + y → + ed"
+   },
+   {
+    "w": "enjoy",
+    "t": "enjoyed · получать удовольствие",
+    "e": "I enjoyed it though.",
+    "p": "verb",
+    "l": "A1",
+    "n": "гласная + y → + ed · не enjoied!"
+   },
+   {
+    "w": "stay",
+    "t": "stayed · оставаться",
+    "e": "We stayed at home on Sunday.",
+    "p": "verb",
+    "l": "A1",
+    "n": "гласная + y → + ed"
+   },
+   {
+    "w": "study",
+    "t": "studied · учить, изучать",
+    "e": "He studied for the test.",
+    "p": "verb",
+    "l": "A1",
+    "n": "согласная + y → ied"
+   },
+   {
+    "w": "carry",
+    "t": "carried · нести",
+    "e": "Mum carried the baby to the kitchen.",
+    "p": "verb",
+    "l": "A1",
+    "n": "согласная + y → ied"
+   },
+   {
+    "w": "try",
+    "t": "tried · пытаться, пробовать",
+    "e": "She tried to swim, but she couldn’t.",
+    "p": "verb",
+    "l": "A1",
+    "n": "согласная + y → ied"
+   },
+   {
+    "w": "stop",
+    "t": "stopped · останавливать(ся)",
+    "e": "We stopped the game.",
+    "p": "verb",
+    "l": "A1",
+    "n": "удвоить согласную + ed"
+   },
+   {
+    "w": "hug",
+    "t": "hugged · обнимать",
+    "e": "The girl hugged her eagle.",
+    "p": "verb",
+    "l": "A1",
+    "n": "удвоить согласную + ed"
+   },
+   {
+    "w": "travel",
+    "t": "travelled · путешествовать",
+    "e": "They travelled across the desert by camel.",
+    "p": "verb",
+    "l": "A1",
+    "n": "удвоить l + ed (British)"
+   }
+  ]
+ },
+ {
   "id": "u8-places",
   "name": "Places in town",
   "lesson": "Unit 8 · SB p. 95",

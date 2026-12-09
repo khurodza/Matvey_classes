@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 11+ – Test Review: My Mistakes and the Past Simple</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* word box (as in the Unit 7 test) */
+.wordbox{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;padding:10px 12px;border:3px dashed var(--line);border-radius:14px;background:#fff}
+.wordbox span{font-weight:800;padding:2px 10px;border-radius:999px;background:var(--mint);border:2px solid var(--line)}
+/* spelling-rule rows (as in Lesson 8) */
+.sp-rule{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0;border-bottom:1px dashed #d9cfc0}
+.sp-rule:last-child{border-bottom:none}
+.sp-rule .sp-name{min-width:260px;font-weight:800}
+.sp-rule .sp-ex{font-style:italic}
+@media (max-width:600px){.sp-rule .sp-name{min-width:100%}}
+/* his answer from the test */
+.oops{display:inline-block;text-decoration:line-through;text-decoration-thickness:2px;color:var(--red);background:var(--badred);border:2px solid var(--red);border-radius:8px;padding:0 8px;font-weight:800}
+.why{display:inline-block;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.05em;border:2px solid var(--line);border-radius:999px;padding:1px 9px;background:var(--butter);margin-left:6px;vertical-align:middle}
+.fix-row{padding:10px 0;border-bottom:1px dashed #d9cfc0;line-height:2.1}
+.fix-row:last-child{border-bottom:none}
+.fix-row .arrow{font-weight:900;color:var(--muted);margin:0 6px}
+/* vowels and consonants */
+.abc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.abc span{width:34px;height:34px;display:grid;place-items:center;border:2px solid var(--line);border-radius:10px;font-weight:900;background:#fff}
+.abc span.v{background:var(--yellow)}
+.big-y{font-size:20px}
+.big-y b{color:var(--red)}
+.big-y u{text-decoration:none;background:var(--yellow);border-radius:4px;padding:0 2px}
+/* detective table */
+.det td{vertical-align:middle}
+.det .blank{width:70px;min-width:70px;text-align:center}
+.det .blank.wide{width:120px;min-width:120px}
+.det .given,.example-row .given{display:inline-block;text-align:center;font-weight:800;background:var(--mint);border:2px dashed var(--teal);border-radius:10px;padding:2px 12px;color:var(--teal)}
+/* irregular verbs table */
+.irr td:first-child,.irr td:nth-child(2){font-size:20px;font-weight:900}
+.irr td:nth-child(2){color:var(--teal)}
+.story{font-size:18px;line-height:2.5}
+.story .blank{width:120px}
+.hw-cards-btn{display:flex;align-items:center;gap:14px;margin-top:12px;padding:14px 18px;border:3px solid var(--line);border-radius:16px;background:var(--lav);box-shadow:var(--shadow-sm);color:var(--ink);text-decoration:none;font-weight:800;font-size:18px}
+.hw-cards-btn .ic{font-size:34px}
+.hw-cards-btn small{display:block;font-weight:600;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back-home" href="../index.html">← All lessons</a>
+    <div class="hero-grid">
+      <div>
+        <h1>Test review: my mistakes &amp; the past simple</h1>
+        <p><b>My test:</b> look at the mistakes from the Unit 7 test and fix them. <b>-y: change or not?</b> <i>played</i> but <i>studied</i>: when does <i>y</i> become <i>i</i>? <b>come, fall, get, meet:</b> four irregular verbs, no <i>-ed</i>! And a new flashcard deck with all the past simple verbs from our lessons.</p>
+        <div class="hero-badges">
+          <span class="badge">Lesson 11+ · Review</span>
+          <span class="badge">Unit 7 · Amazing animals</span>
+          <span class="badge">Before Lesson 12</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="parts">
+  <div class="wrap">
+    <button class="part-tab" data-part="part-test" onclick="showPart('part-test')">My test</button>
+    <button class="part-tab" data-part="part-y" onclick="showPart('part-y')">-y: change or not?</button>
+    <button class="part-tab" data-part="part-verbs" onclick="showPart('part-verbs')">come, fall, get, meet</button>
+    <button class="part-tab hw" data-part="part-homework" onclick="showPart('part-homework')">Homework</button>
+  </div>
+</nav>
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 1 — MY TEST: Matvey's mistakes from the Unit 7 test (Lesson 11)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-test">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#m1">1 · was / were</a>
+    <a href="#m2">2 · Fix the verbs</a>
+    <a href="#m3">3 · Read it all</a>
+    <a href="#m4">4 · lazy or noisy?</a>
+    <a href="#m5">5 · Listen again</a>
+    <a href="#m6">6 · Animal words</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 1 — Test tasks 1 and 2: was / were, short answers, all the words
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">My test · Tasks 1 and 2</div>
+        <h2>was or were?</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <h3>In the test you wrote: <span class="oops">No, I weren't.</span> Let's look at the table again.</h3>
+      <table class="ref-table">
+        <tr><th></th><th>+</th><th>−</th><th>Short answers</th></tr>
+        <tr><td class="label">I · he · she · it</td><td><b>was</b></td><td><b>wasn't</b></td><td>Yes, I <b>was</b>. · No, I <b>wasn't</b>.</td></tr>
+        <tr><td class="label">you · we · they</td><td><b>were</b></td><td><b>weren't</b></td><td>Yes, they <b>were</b>. · No, they <b>weren't</b>.</td></tr>
+      </table>
+    </div>
+
+    <div class="tip">
+      The question has <b>you</b>, but the answer has <b>I</b>, so it changes: <i><b>Were</b> you at the game? — No, I <b>wasn't</b>.</i> Always look at the first word of the <b>answer</b>.
+    </div>
+
+    <div class="card" id="ex-m1a">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the short answers.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span>
+        <span>Were you at the basketball game? — No, <span class="given">I wasn't</span>.</span></div>
+      <p class="gap-line"><span class="num">1.</span> Were you at home yesterday? — No, <input class="blank" id="m1a1" data-answer="i wasn't" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">2.</span> Was your brother at school? — Yes, <input class="blank" id="m1a2" data-answer="he was" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">3.</span> Were you and Kai at the zoo? — Yes, <input class="blank" id="m1a3" data-answer="we were" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> Were the lions noisy? — No, <input class="blank" id="m1a4" data-answer="they weren't" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">5.</span> Was I late? — No, <input class="blank" id="m1a5" data-answer="you weren't" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">6.</span> Were you tired after the test? — Yes, <input class="blank" id="m1a6" data-answer="i was" placeholder="?">.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m1a')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m1a')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m1b">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Use <b>all</b> the words to write sentences with <i>wasn't</i> or <i>weren't</i>.</h3>
+      <p>In the test you wrote <span class="oops">Ibrahim wasn't in my class.</span> The words <b>last term</b> are missing! Every word in the task must be in your sentence.</p>
+      <p class="gap-line"><span class="num">1.</span> Ibrahim / in my class / last term<br>
+        <input class="blank" id="m1b1" data-answer="Ibrahim wasn't in my class last term." placeholder="Write the whole sentence…" style="width:100%"></p>
+      <p class="gap-line"><span class="num">2.</span> My parents / at work / yesterday<br>
+        <input class="blank" id="m1b2" data-answer="My parents weren't at work yesterday." placeholder="Write the whole sentence…" style="width:100%"></p>
+      <p class="gap-line"><span class="num">3.</span> I / tired / this morning<br>
+        <input class="blank" id="m1b3" data-answer="I wasn't tired this morning." placeholder="Write the whole sentence…" style="width:100%"></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m1b')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m1b')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 2 — Test tasks 4 and 5: the verbs he got wrong
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">My test · Tasks 4 and 5</div>
+        <h2>Fix the verbs</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m2">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>These are your answers from the test. Write the correct past simple.</h3>
+
+      <div class="fix-row"><b>1.</b> Sun Hye <span class="oops">geted</span> bored. <span class="arrow">→</span> Sun Hye <input class="blank" id="m2a" data-answer="got" placeholder="?"> bored. <span class="why">irregular</span></div>
+      <div class="fix-row"><b>2.</b> She <span class="oops">falled</span> asleep! <span class="arrow">→</span> She <input class="blank" id="m2b" data-answer="fell" placeholder="?"> asleep! <span class="why">irregular</span></div>
+      <div class="fix-row"><b>3.</b> I <span class="oops">heared</span> them in the trees. <span class="arrow">→</span> I <input class="blank" id="m2c" data-answer="heard" placeholder="?"> them in the trees. <span class="why">irregular</span></div>
+      <div class="fix-row"><b>4.</b> I <span class="oops">enjoied</span> it though. <span class="arrow">→</span> I <input class="blank" id="m2d" data-answer="enjoyed" placeholder="?"> it though. <span class="why">o + y → + ed</span></div>
+      <div class="fix-row"><b>5.</b> I <span class="oops">decidled</span> to go to the park. <span class="arrow">→</span> I <input class="blank" id="m2e" data-answer="decided" placeholder="?"> to go to the park. <span class="why">-e → + d</span></div>
+      <div class="fix-row"><b>6.</b> Last week I <span class="oops">doesn't have</span> much to do. <span class="arrow">→</span> Last week I <input class="blank" id="m2f" data-answer="didn't have" placeholder="?" style="width:140px"> much to do. <span class="why">past: didn't</span></div>
+
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m2')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Three kinds of mistakes:<br>
+      <b>1. -ed on an irregular verb.</b> <i>get, fall, hear</i> are irregular: <i>got, fell, heard</i>. There's a whole tab about this: <b>come, fall, get, meet</b>.<br>
+      <b>2. Spelling.</b> <i>decide</i> already ends in <i>-e</i>, so just add <i>-d</i>: decide<b>d</b>. <i>enjoy</i> has a vowel before <i>y</i>, so <i>y</i> stays: enjoy<b>ed</b>. See the tab <b>-y: change or not?</b><br>
+      <b>3. Present instead of past.</b> <i>Last week</i> = past, so <i>doesn't</i> becomes <b>didn't</b>: <i>I <b>didn't have</b></i>, for everyone.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 3 — Test task 5: came and decided were swapped
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">My test · Task 5</div>
+        <h2>Read the whole sentence first</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m3a">
+      <div class="exercise-label">Multiple Choice</div>
+      <h3>In the test, you put <i>came</i> and <i>decided</i> in the wrong places. Which verb makes sense?</h3>
+      <p style="font-weight:700;margin:14px 0 4px">1. I didn't have much to do, so I … to go to the wildlife park.</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc1" value="a"><span class="mc-bullet">A</span> came</label>
+        <label class="mc-option"><input type="radio" name="mc1" value="b"><span class="mc-bullet">B</span> decided</label>
+      </div>
+      <p style="font-weight:700;margin:18px 0 4px">2. The best thing was when the tigers … out.</p>
+      <div class="mc-options" data-correct="a">
+        <label class="mc-option"><input type="radio" name="mc2" value="a"><span class="mc-bullet">A</span> came</label>
+        <label class="mc-option"><input type="radio" name="mc2" value="b"><span class="mc-bullet">B</span> decided</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-m3a')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-m3a')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>decide to</b> + verb = решить что-то сделать: <i>I decided <b>to go</b>.</i> · <b>come out</b> = выйти, появиться: <i>The tigers came <b>out</b>.</i> Look at the words <b>after</b> the gap: they tell you which verb fits.
+    </div>
+
+    <div class="card" id="ex-m3b">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Now do the test task again. Use the past simple of the verbs in the box.</h3>
+      <div class="wordbox"><span>decide</span><span>come</span><span>hear</span><span>not have</span><span>see</span></div>
+      <p class="story">Last week I <input class="blank" id="m3a" data-answer="didn't have" placeholder="1 …" style="width:140px"> much to do, so I <input class="blank" id="m3b" data-answer="decided" placeholder="2 …"> to go to the wildlife park. When I was there I <input class="blank" id="m3c" data-answer="saw" placeholder="3 …"> some amazing animals. There were polar bears, yaks and wolves. I didn't see any wildcats, but I <input class="blank" id="m3d" data-answer="heard" placeholder="4 …"> them in the trees. The best thing was when the tigers <input class="blank" id="m3e" data-answer="came" placeholder="5 …"> out – they are very big, and they eat a lot of meat!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m3b')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m3b')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 4 — Test task 8: lazy and noisy were swapped
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">My test · Task 8</div>
+        <h2>lazy or noisy? Find the clue</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m4">
+      <div class="exercise-label">Word Choice</div>
+      <h3>In the test you wrote <span class="oops">My cat is noisy – it sleeps all day</span> and <span class="oops">The monkeys are so lazy – they scream and shout</span>. Read the clue after the dash (–) and choose.</h3>
+      <p class="gap-line"><span class="num">1.</span> My cat is
+        <span class="word-choice" id="m4w1" data-answer="lazy"><button class="word-choice-btn" onclick="selectWord(this)">noisy</button><button class="word-choice-btn" onclick="selectWord(this)">lazy</button></span>
+        – it <b>sleeps all day</b>.</p>
+      <p class="gap-line"><span class="num">2.</span> The monkeys at the zoo are so
+        <span class="word-choice" id="m4w2" data-answer="noisy"><button class="word-choice-btn" onclick="selectWord(this)">lazy</button><button class="word-choice-btn" onclick="selectWord(this)">noisy</button></span>
+        – they <b>scream and shout</b> a lot!</p>
+      <p class="gap-line"><span class="num">3.</span> Our parrot is very
+        <span class="word-choice" id="m4w3" data-answer="noisy"><button class="word-choice-btn" onclick="selectWord(this)">noisy</button><button class="word-choice-btn" onclick="selectWord(this)">quiet</button></span>
+        – it talks and sings all morning.</p>
+      <p class="gap-line"><span class="num">4.</span> My dog is really
+        <span class="word-choice" id="m4w4" data-answer="lazy"><button class="word-choice-btn" onclick="selectWord(this)">fast</button><button class="word-choice-btn" onclick="selectWord(this)">lazy</button></span>
+        – he never wants to go for a walk.</p>
+      <p class="gap-line"><span class="num">5.</span> The mouse was so
+        <span class="word-choice" id="m4w5" data-answer="tiny"><button class="word-choice-btn" onclick="selectWord(this)">tiny</button><button class="word-choice-btn" onclick="selectWord(this)">huge</button></span>
+        – it was smaller than my finger!</p>
+      <p class="gap-line"><span class="num">6.</span> Snakes are
+        <span class="word-choice" id="m4w6" data-answer="quiet"><button class="word-choice-btn" onclick="selectWord(this)">noisy</button><button class="word-choice-btn" onclick="selectWord(this)">quiet</button></span>
+        – you can't hear them in the grass.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-m4')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-m4')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>lazy</b> = ленивый (sleeps, doesn't want to do anything) · <b>noisy</b> = шумный (screams, shouts, makes a lot of <i>noise</i>). The opposite of <i>noisy</i> is <b>quiet</b>.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 5 — Test task 10: listening, write the word you hear
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">My test · Task 10</div>
+        <h2>Listen again: write the word you hear</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m5">
+      <div class="exercise-label">Listening · Fill in the Blanks</div>
+      <h3>In the test you wrote <span class="oops">is</span> <span class="oops">were</span> <span class="oops">went</span>. They make sense, but they aren't the words in the podcast. Listen and write <b>exactly</b> the word you hear. The first letter will help you.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit7-test.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+      <p class="gap-line"><span class="num">1.</span> She <input class="blank" id="m5a" data-answer="entered" placeholder="e…"> a free-diving competition.</p>
+      <p class="gap-line"><span class="num">2.</span> Yang Yun <input class="blank" id="m5b" data-answer="jumped" placeholder="j…"> into the water and sank.</p>
+      <p class="gap-line"><span class="num">3.</span> Her legs <input class="blank" id="m5c" data-answer="felt" placeholder="f…"> very cold and heavy.</p>
+      <p class="gap-line"><span class="num">4.</span> She tried to <input class="blank" id="m5d" data-answer="swim" placeholder="s…">, but she couldn't.</p>
+      <p class="gap-line"><span class="num">5.</span> Yang Yun <input class="blank" id="m5e" data-answer="looked" placeholder="l…"> down and saw a Beluga whale.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m5')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m5')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      The story happened in the <b>past</b>, so all the verbs are in the past simple: <i>enter<b>ed</b>, jump<b>ed</b>, look<b>ed</b></i>. <b>felt</b> is the past of <b>feel</b> (чувствовать). Be careful: <b>fell</b> is the past of <b>fall</b> (падать)!
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STEP 6 — Test task 13: fur, feathers, cage, reserve
+  ══════════════════════════════════════════════════════ -->
+  <section class="step" id="m6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">My test · Task 13</div>
+        <h2>Animal words: fur, feathers, cage, reserve</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:end">
+        <figure style="margin:0;text-align:center">
+          <img class="media-img" src="images/unit7-wb57-polar-bear.jpg" alt="A big polar bear with thick white fur standing on snow">
+          <figcaption><b>fur</b> = мех, шерсть</figcaption>
+        </figure>
+        <figure style="margin:0;text-align:center">
+          <img class="media-img" src="images/unit7-test-parrot.jpg" alt="A parrot with a crest of feathers on its head" style="max-height:220px;width:auto">
+          <figcaption><b>feathers</b> = перья</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:12px"><b>cage</b> = клетка · <b>reserve</b> = заповедник (a protected place) · <b>male</b> = самец, мужской ↔ <b>female</b> = самка, женский</p>
+    </div>
+
+    <div class="card" id="ex-match-words">
+      <div class="exercise-label">Matching</div>
+      <h3>Match the words with the definitions.</h3>
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-words')">1. fur</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-words')">2. feathers</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-words')">3. cage</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-words')">4. reserve</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-words')">5. male</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-words')">a. a metal container for keeping pets and animals</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-words')">b. the opposite of female</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-words')">c. soft, thick hair on the bodies of some animals</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-words')">d. a protected place</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-words')">e. long, light things that cover a bird's body</div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-words')">Reset</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-m6">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the sentences about Alba and other animals.</h3>
+      <div class="wordbox"><span>cage</span><span>feathers</span><span>fur</span><span>male</span><span>reserve</span></div>
+      <p class="gap-line"><span class="num">1.</span> Polar bears have thick white <input class="blank" id="m6a" data-answer="fur" placeholder="?">, so they are never cold.</p>
+      <p class="gap-line"><span class="num">2.</span> Parrots have colourful <input class="blank" id="m6b" data-answer="feathers" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">3.</span> The hunters put Alba in a small <input class="blank" id="m6c" data-answer="cage" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> Now Alba lives in a <input class="blank" id="m6d" data-answer="reserve" placeholder="?">, where she is safe.</p>
+      <p class="gap-line"><span class="num">5.</span> Migaloo sings, so scientists know he is a <input class="blank" id="m6e" data-answer="male" placeholder="?">.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-m6')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-m6')">Try again</button>
+      </div>
+    </div>
+
+    <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+      <button class="btn-accent" onclick="showPart('part-y');window.scrollTo(0,0)">Next: -y: change or not? →</button>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-test -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 2 — -y: CHANGE OR NOT?  (vowel + y / consonant + y)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-y">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#y1">1 · The rule</a>
+    <a href="#y2">2 · Detective</a>
+    <a href="#y3">3 · Does y change?</a>
+    <a href="#y4">4 · Write the past</a>
+    <a href="#y5">5 · Spelling police</a>
+    <a href="#y6">6 · The same rule</a>
+    <a href="#y7">7 · A rainy Saturday</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- STEP 1 — the rule -->
+  <section class="step" id="y1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>played but studied: why?</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <h3>First: vowels and consonants</h3>
+      <p><b>Vowels</b> (гласные) are only these five letters:</p>
+      <div class="abc"><span class="v">a</span><span class="v">e</span><span class="v">i</span><span class="v">o</span><span class="v">u</span></div>
+      <p><b>Consonants</b> (согласные) are all the other letters:</p>
+      <div class="abc"><span>b</span><span>c</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span><span>m</span><span>n</span><span>p</span><span>q</span><span>r</span><span>s</span><span>t</span><span>v</span><span>w</span><span>x</span><span>z</span></div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <h3>Now look at the letter <b>before</b> y.</h3>
+      <div class="sp-rule"><span class="sp-name">vowel + <i>y</i> → <i>y</i> stays, + <i>ed</i></span><span class="sp-ex big-y">pl<u>a</u>y → play<b>ed</b> · enj<u>o</u>y → enjoy<b>ed</b> · st<u>a</u>y → stay<b>ed</b></span></div>
+      <div class="sp-rule"><span class="sp-name">consonant + <i>y</i> → <s>y</s> <i>i</i> + <i>ed</i></span><span class="sp-ex big-y">stu<u>d</u>y → stud<b>ied</b> · ca<u>rr</u>y → carr<b>ied</b> · t<u>r</u>y → tr<b>ied</b></span></div>
+    </div>
+
+    <div class="tip">
+      Easy way to remember: <b>a vowel protects the y</b>. In <i>enjoy</i> there's an <b>o</b> before <i>y</i>, so <i>y</i> is safe: <i>enjoy<b>ed</b></i>, not <s>enjoied</s>. In <i>study</i> there's a <b>d</b>, so <i>y</i> turns into <i>i</i>: <i>stud<b>ied</b></i>.
+    </div>
+  </section>
+
+  <!-- STEP 2 — detective table -->
+  <section class="step" id="y2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>Be a spelling detective</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-y2">
+      <div class="exercise-label">Fill in the Blanks · Word Choice</div>
+      <h3>Write the letter before <i>y</i>. Is it a vowel or a consonant? Then write the past simple.</h3>
+      <table class="ref-table det">
+        <tr><th>Verb</th><th>Letter before y</th><th>Vowel or consonant?</th><th>Past simple</th></tr>
+        <tr><td><b>play</b></td><td><span class="given">a</span></td><td>vowel</td><td><span class="given">played</span></td></tr>
+        <tr><td><b>enjoy</b></td><td><input class="blank" id="y2a1" data-answer="o" maxlength="1"></td>
+          <td><span class="word-choice" id="y2w1" data-answer="vowel"><button class="word-choice-btn" onclick="selectWord(this)">vowel</button><button class="word-choice-btn" onclick="selectWord(this)">consonant</button></span></td>
+          <td><input class="blank wide" id="y2b1" data-answer="enjoyed"></td></tr>
+        <tr><td><b>study</b></td><td><input class="blank" id="y2a2" data-answer="d" maxlength="1"></td>
+          <td><span class="word-choice" id="y2w2" data-answer="consonant"><button class="word-choice-btn" onclick="selectWord(this)">vowel</button><button class="word-choice-btn" onclick="selectWord(this)">consonant</button></span></td>
+          <td><input class="blank wide" id="y2b2" data-answer="studied"></td></tr>
+        <tr><td><b>cry</b></td><td><input class="blank" id="y2a3" data-answer="r" maxlength="1"></td>
+          <td><span class="word-choice" id="y2w3" data-answer="consonant"><button class="word-choice-btn" onclick="selectWord(this)">vowel</button><button class="word-choice-btn" onclick="selectWord(this)">consonant</button></span></td>
+          <td><input class="blank wide" id="y2b3" data-answer="cried"></td></tr>
+        <tr><td><b>stay</b></td><td><input class="blank" id="y2a4" data-answer="a" maxlength="1"></td>
+          <td><span class="word-choice" id="y2w4" data-answer="vowel"><button class="word-choice-btn" onclick="selectWord(this)">vowel</button><button class="word-choice-btn" onclick="selectWord(this)">consonant</button></span></td>
+          <td><input class="blank wide" id="y2b4" data-answer="stayed"></td></tr>
+      </table>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-y2');checkWords('ex-y2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-y2');resetWords('ex-y2')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 3 — tap the ones that change -->
+  <section class="step" id="y3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>Does y change?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-y3">
+      <div class="exercise-label">Tap the Words</div>
+      <h3>Tap the verbs where <i>y</i> <b>changes</b> to <i>i</i> in the past simple (consonant + y).</h3>
+      <div class="tap-chips">
+        <span class="tap" data-key onclick="toggleTap(this)">study</span>
+        <span class="tap" onclick="toggleTap(this)">play</span>
+        <span class="tap" data-key onclick="toggleTap(this)">carry</span>
+        <span class="tap" onclick="toggleTap(this)">enjoy</span>
+        <span class="tap" data-key onclick="toggleTap(this)">try</span>
+        <span class="tap" onclick="toggleTap(this)">stay</span>
+        <span class="tap" data-key onclick="toggleTap(this)">cry</span>
+        <span class="tap" data-key onclick="toggleTap(this)">worry</span>
+        <span class="tap" onclick="toggleTap(this)">destroy</span>
+        <span class="tap" data-key onclick="toggleTap(this)">hurry</span>
+        <span class="tap" data-key onclick="toggleTap(this)">tidy</span>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkTap('ex-y3')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetTap('ex-y3')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <b>worry</b> = волноваться · <b>hurry</b> = спешить · <b>tidy</b> = убирать (комнату) · <b>destroy</b> = разрушать · <b>cry</b> = плакать
+    </div>
+  </section>
+
+  <!-- STEP 4 — write the past -->
+  <section class="step" id="y4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>Write the past simple</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-y4">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Write the past simple. Look at the letter before <i>y</i>!</h3>
+      <div class="example-row"><span class="ex-tag">Example</span>
+        <span><span class="cue-input"><span class="cue-lab">carry</span><span class="given">carried</span></span></span></div>
+      <div class="letter-gaps">
+        <label><span class="lg-letter" style="color:var(--ink)">1</span><span class="cue-input"><span class="cue-lab">play</span><input class="blank" id="y4a" data-answer="played" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">2</span><span class="cue-input"><span class="cue-lab">cry</span><input class="blank" id="y4b" data-answer="cried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">3</span><span class="cue-input"><span class="cue-lab">stay</span><input class="blank" id="y4c" data-answer="stayed" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">4</span><span class="cue-input"><span class="cue-lab">worry</span><input class="blank" id="y4d" data-answer="worried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">5</span><span class="cue-input"><span class="cue-lab">enjoy</span><input class="blank" id="y4e" data-answer="enjoyed" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">6</span><span class="cue-input"><span class="cue-lab">hurry</span><input class="blank" id="y4f" data-answer="hurried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">7</span><span class="cue-input"><span class="cue-lab">destroy</span><input class="blank" id="y4g" data-answer="destroyed" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">8</span><span class="cue-input"><span class="cue-lab">tidy</span><input class="blank" id="y4h" data-answer="tidied" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">9</span><span class="cue-input"><span class="cue-lab">try</span><input class="blank" id="y4i" data-answer="tried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">10</span><span class="cue-input"><span class="cue-lab">study</span><input class="blank" id="y4j" data-answer="studied" placeholder="?"></span></label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-y4')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-y4')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 5 — spelling police -->
+  <section class="step" id="y5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>Spelling police</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-y5">
+      <div class="exercise-label">Word Choice</div>
+      <h3>Choose the correct spelling.</h3>
+      <p class="gap-line"><span class="num">1.</span> We
+        <span class="word-choice" id="y5w1" data-answer="played"><button class="word-choice-btn" onclick="selectWord(this)">plaied</button><button class="word-choice-btn" onclick="selectWord(this)">played</button></span>
+        football after school.</p>
+      <p class="gap-line"><span class="num">2.</span> The baby
+        <span class="word-choice" id="y5w2" data-answer="cried"><button class="word-choice-btn" onclick="selectWord(this)">cried</button><button class="word-choice-btn" onclick="selectWord(this)">cryed</button></span>
+        all night.</p>
+      <p class="gap-line"><span class="num">3.</span> I really
+        <span class="word-choice" id="y5w3" data-answer="enjoyed"><button class="word-choice-btn" onclick="selectWord(this)">enjoied</button><button class="word-choice-btn" onclick="selectWord(this)">enjoyed</button></span>
+        the party.</p>
+      <p class="gap-line"><span class="num">4.</span> They
+        <span class="word-choice" id="y5w4" data-answer="stayed"><button class="word-choice-btn" onclick="selectWord(this)">stayed</button><button class="word-choice-btn" onclick="selectWord(this)">staied</button></span>
+        at home on Sunday.</p>
+      <p class="gap-line"><span class="num">5.</span> He
+        <span class="word-choice" id="y5w5" data-answer="studied"><button class="word-choice-btn" onclick="selectWord(this)">studyed</button><button class="word-choice-btn" onclick="selectWord(this)">studied</button></span>
+        for the test.</p>
+      <p class="gap-line"><span class="num">6.</span> The dog
+        <span class="word-choice" id="y5w6" data-answer="carried"><button class="word-choice-btn" onclick="selectWord(this)">carried</button><button class="word-choice-btn" onclick="selectWord(this)">carryed</button></span>
+        the ball to me.</p>
+      <p class="gap-line"><span class="num">7.</span> I
+        <span class="word-choice" id="y5w7" data-answer="tried"><button class="word-choice-btn" onclick="selectWord(this)">tryed</button><button class="word-choice-btn" onclick="selectWord(this)">tried</button></span>
+        to swim, but I couldn't.</p>
+      <p class="gap-line"><span class="num">8.</span> The storm
+        <span class="word-choice" id="y5w8" data-answer="destroyed"><button class="word-choice-btn" onclick="selectWord(this)">destroyed</button><button class="word-choice-btn" onclick="selectWord(this)">destroied</button></span>
+        the old house.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-y5')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-y5')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Three verbs break the rule. They are <b>irregular</b>, so learn them by heart: <b>say → said</b> · <b>pay → paid</b> · <b>buy → bought</b>.
+    </div>
+  </section>
+
+  <!-- STEP 6 — same rule elsewhere -->
+  <section class="step" id="y6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Spelling · -y</div>
+        <h2>The same rule works in other places</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <div class="sp-rule"><span class="sp-name">he / she / it (present simple)</span><span class="sp-ex">play → play<b>s</b> · study → stud<b>ies</b></span></div>
+      <div class="sp-rule"><span class="sp-name">comparatives &amp; superlatives</span><span class="sp-ex">noisy → nois<b>ier</b> → the nois<b>iest</b> · lazy → laz<b>ier</b></span></div>
+      <div class="sp-rule"><span class="sp-name">plurals</span><span class="sp-ex">boy → boy<b>s</b> · baby → bab<b>ies</b></span></div>
+    </div>
+
+    <div class="card" id="ex-y6">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the sentences with the correct form of the word.</h3>
+      <p class="gap-line"><span class="num">1.</span> My brother
+        <span class="cue-input"><span class="cue-lab">play</span><input class="blank" id="y6a" data-answer="plays" placeholder="?"></span> tennis every Saturday.</p>
+      <p class="gap-line"><span class="num">2.</span> Kai
+        <span class="cue-input"><span class="cue-lab">study</span><input class="blank" id="y6b" data-answer="studies" placeholder="?"></span> English at school.</p>
+      <p class="gap-line"><span class="num">3.</span> My dad
+        <span class="cue-input"><span class="cue-lab">enjoy</span><input class="blank" id="y6c" data-answer="enjoys" placeholder="?"></span> cooking.</p>
+      <p class="gap-line"><span class="num">4.</span> The baby
+        <span class="cue-input"><span class="cue-lab">cry</span><input class="blank" id="y6d" data-answer="cries" placeholder="?"></span> when she is hungry.</p>
+      <p class="gap-line"><span class="num">5.</span> Monkeys are
+        <span class="cue-input"><span class="cue-lab">noisy</span><input class="blank" id="y6e" data-answer="noisier" placeholder="?"></span> than cats.</p>
+      <p class="gap-line"><span class="num">6.</span> My cat is the
+        <span class="cue-input"><span class="cue-lab">lazy</span><input class="blank" id="y6f" data-answer="laziest" placeholder="?"></span> animal in the world!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-y6')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-y6')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 7 — story -->
+  <section class="step" id="y7">
+    <div class="step-head">
+      <div class="step-num">7</div>
+      <div>
+        <div class="step-meta">Spelling · Practice</div>
+        <h2>A rainy Saturday</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-y7">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the story with the past simple of the verbs in the box.</h3>
+      <div class="wordbox"><span>bake</span><span>carry</span><span>cry</span><span>enjoy</span><span>play</span><span>stay</span><span>tidy</span><span>try</span><span>want</span></div>
+      <p class="story">Last Saturday it rained, so I <input class="blank" id="y7a" data-answer="stayed" placeholder="1 …"> at home. In the morning I <input class="blank" id="y7b" data-answer="tidied" placeholder="2 …"> my room, and then I <input class="blank" id="y7c" data-answer="played" placeholder="3 …"> computer games. My little sister <input class="blank" id="y7d" data-answer="cried" placeholder="4 …"> because she <input class="blank" id="y7e" data-answer="wanted" placeholder="5 …"> to go to the park. Mum <input class="blank" id="y7f" data-answer="tried" placeholder="6 …"> to make her happy: she <input class="blank" id="y7g" data-answer="carried" placeholder="7 …"> her to the kitchen and they <input class="blank" id="y7h" data-answer="baked" placeholder="8 …"> a chocolate cake. We all <input class="blank" id="y7i" data-answer="enjoyed" placeholder="9 …"> it!</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-y7')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-y7')">Try again</button>
+      </div>
+    </div>
+
+    <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+      <button class="btn-accent" onclick="showPart('part-verbs');window.scrollTo(0,0)">Next: come, fall, get, meet →</button>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-y -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 3 — COME, FALL, GET, MEET (irregular verbs)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-verbs">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#v1">1 · Four verbs</a>
+    <a href="#v2">2 · No -ed!</a>
+    <a href="#v3">3 · Sentences</a>
+    <a href="#v4">4 · didn't and Did …?</a>
+    <a href="#v5">5 · A crazy day</a>
+    <a href="#v6">6 · Your weekend</a>
+    <a href="#v7">7 · Finish</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- STEP 1 — the table -->
+  <section class="step" id="v1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Irregular verbs</div>
+        <h2>Four verbs, four new forms</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <table class="ref-table irr">
+        <tr><th>Verb</th><th>Past simple</th><th>Перевод</th><th>Useful phrases</th></tr>
+        <tr><td>come</td><td>came</td><td>приходить, приезжать</td><td>come home → <b>came</b> home · come out → <b>came</b> out</td></tr>
+        <tr><td>fall</td><td>fell</td><td>падать</td><td>fall off a bike → <b>fell</b> off a bike · fall asleep → <b>fell</b> asleep (заснуть)</td></tr>
+        <tr><td>get</td><td>got</td><td>получать; становиться; добираться</td><td>get a present → <b>got</b> a present · get bored → <b>got</b> bored · get up → <b>got</b> up · get home → <b>got</b> home</td></tr>
+        <tr><td>meet</td><td>met</td><td>встречать(ся), знакомиться</td><td>meet friends → <b>met</b> my friends</td></tr>
+      </table>
+    </div>
+
+    <div class="tip">
+      Only <b>one vowel changes</b>: c<b>o</b>me → c<b>a</b>me · f<b>a</b>ll → f<b>e</b>ll · g<b>e</b>t → g<b>o</b>t · m<b>ee</b>t → m<b>e</b>t. Never add <i>-ed</i>: <s>comed</s> <s>falled</s> <s>geted</s> <s>meeted</s>.<br>
+      And don't mix up <b>fell</b> (fall, падать) with <b>felt</b> (feel, чувствовать)!
+    </div>
+  </section>
+
+  <!-- STEP 2 — choose -->
+  <section class="step" id="v2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Irregular verbs</div>
+        <h2>No -ed! Choose the correct form</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-v2">
+      <div class="exercise-label">Word Choice</div>
+      <h3>Choose the correct word.</h3>
+      <p class="gap-line"><span class="num">1.</span> My cousins
+        <span class="word-choice" id="v2w1" data-answer="came"><button class="word-choice-btn" onclick="selectWord(this)">comed</button><button class="word-choice-btn" onclick="selectWord(this)">came</button></span>
+        to our house on Sunday.</p>
+      <p class="gap-line"><span class="num">2.</span> I
+        <span class="word-choice" id="v2w2" data-answer="fell"><button class="word-choice-btn" onclick="selectWord(this)">fell</button><button class="word-choice-btn" onclick="selectWord(this)">falled</button></span>
+        off my bike yesterday.</p>
+      <p class="gap-line"><span class="num">3.</span> We
+        <span class="word-choice" id="v2w3" data-answer="got"><button class="word-choice-btn" onclick="selectWord(this)">geted</button><button class="word-choice-btn" onclick="selectWord(this)">got</button></span>
+        home at nine o'clock.</p>
+      <p class="gap-line"><span class="num">4.</span> I
+        <span class="word-choice" id="v2w4" data-answer="met"><button class="word-choice-btn" onclick="selectWord(this)">met</button><button class="word-choice-btn" onclick="selectWord(this)">meeted</button></span>
+        my best friend at the skate park.</p>
+      <p class="gap-line"><span class="num">5.</span> He was very tired and
+        <span class="word-choice" id="v2w5" data-answer="fell"><button class="word-choice-btn" onclick="selectWord(this)">felt</button><button class="word-choice-btn" onclick="selectWord(this)">fell</button></span>
+        asleep on the sofa.</p>
+      <p class="gap-line"><span class="num">6.</span> She
+        <span class="word-choice" id="v2w6" data-answer="felt"><button class="word-choice-btn" onclick="selectWord(this)">felt</button><button class="word-choice-btn" onclick="selectWord(this)">fell</button></span>
+        very happy after the match.</p>
+      <p class="gap-line"><span class="num">7.</span> I
+        <span class="word-choice" id="v2w7" data-answer="got"><button class="word-choice-btn" onclick="selectWord(this)">get</button><button class="word-choice-btn" onclick="selectWord(this)">got</button></span>
+        a new phone for my birthday last year.</p>
+      <p class="gap-line"><span class="num">8.</span> They
+        <span class="word-choice" id="v2w8" data-answer="met"><button class="word-choice-btn" onclick="selectWord(this)">meet</button><button class="word-choice-btn" onclick="selectWord(this)">met</button></span>
+        a famous footballer two days ago.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-v2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-v2')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 3 — fill -->
+  <section class="step" id="v3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Irregular verbs</div>
+        <h2>Write the past simple</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-v3">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the sentences with the past simple of the verbs.</h3>
+      <p class="gap-line"><span class="num">1.</span> Grandma
+        <span class="cue-input"><span class="cue-lab">come</span><input class="blank" id="v3a" data-answer="came" placeholder="?"></span> to visit us last weekend.</p>
+      <p class="gap-line"><span class="num">2.</span> The film was boring, so I
+        <span class="cue-input"><span class="cue-lab">fall</span><input class="blank" id="v3b" data-answer="fell" placeholder="?"></span> asleep.</p>
+      <p class="gap-line"><span class="num">3.</span> Sun Hye
+        <span class="cue-input"><span class="cue-lab">get</span><input class="blank" id="v3c" data-answer="got" placeholder="?"></span> bored.</p>
+      <p class="gap-line"><span class="num">4.</span> We
+        <span class="cue-input"><span class="cue-lab">meet</span><input class="blank" id="v3d" data-answer="met" placeholder="?"></span> a really nice girl at the zoo.</p>
+      <p class="gap-line"><span class="num">5.</span> I
+        <span class="cue-input"><span class="cue-lab">get</span><input class="blank" id="v3e" data-answer="got" placeholder="?"></span> up at seven o'clock this morning.</p>
+      <p class="gap-line"><span class="num">6.</span> The leaves
+        <span class="cue-input"><span class="cue-lab">fall</span><input class="blank" id="v3f" data-answer="fell" placeholder="?"></span> from the trees in October.</p>
+      <p class="gap-line"><span class="num">7.</span> The tigers
+        <span class="cue-input"><span class="cue-lab">come</span><input class="blank" id="v3g" data-answer="came" placeholder="?"></span> out of the trees.</p>
+      <p class="gap-line"><span class="num">8.</span> My parents
+        <span class="cue-input"><span class="cue-lab">meet</span><input class="blank" id="v3h" data-answer="met" placeholder="?"></span> at university twenty years ago.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-v3')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-v3')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 4 — negatives and questions -->
+  <section class="step" id="v4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Irregular verbs · − and ?</div>
+        <h2>didn't and Did …?</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Look and learn</div>
+      <table class="ref-table">
+        <tr><th></th><th>Past simple</th></tr>
+        <tr><td class="label">+</td><td>I <b>came</b> · she <b>fell</b> · we <b>got</b> · they <b>met</b></td></tr>
+        <tr><td class="label">−</td><td>I <b>didn't come</b> · she <b>didn't fall</b> · we <b>didn't get</b> · they <b>didn't meet</b></td></tr>
+        <tr><td class="label">?</td><td><b>Did</b> you <b>come</b>? · <b>Did</b> she <b>fall</b>? · Where <b>did</b> they <b>meet</b>?</td></tr>
+      </table>
+    </div>
+
+    <div class="tip">
+      After <b>didn't</b> and <b>Did</b>, the verb goes back to its <b>first form</b>: <i>I didn't <s>came</s> <b>come</b></i>. One past marker is enough! And it's <b>didn't</b> for everyone. <s>doesn't</s> is for the present: <i>Last week I <b>didn't have</b> much to do.</i>
+    </div>
+
+    <div class="card" id="ex-v4">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the sentences. Use <i>didn't</i> or <i>Did</i> and the verb.</h3>
+      <p class="gap-line"><span class="num">1.</span> I
+        <span class="cue-input"><span class="cue-lab">not come</span><input class="blank" id="v4a" data-answer="didn't come" placeholder="?" style="width:150px"></span> to school yesterday because I was ill.</p>
+      <p class="gap-line"><span class="num">2.</span> She
+        <span class="cue-input"><span class="cue-lab">not fall</span><input class="blank" id="v4b" data-answer="didn't fall" placeholder="?" style="width:150px"></span> because she was very careful.</p>
+      <p class="gap-line"><span class="num">3.</span> We
+        <span class="cue-input"><span class="cue-lab">not get</span><input class="blank" id="v4c" data-answer="didn't get" placeholder="?" style="width:150px"></span> home late.</p>
+      <p class="gap-line"><span class="num">4.</span> They
+        <span class="cue-input"><span class="cue-lab">not meet</span><input class="blank" id="v4d" data-answer="didn't meet" placeholder="?" style="width:150px"></span> their friends on Saturday.</p>
+      <p class="gap-line"><span class="num">5.</span>
+        <input class="blank" id="v4e" data-answer="did" placeholder="?" style="width:70px"> you
+        <span class="cue-input"><span class="cue-lab">get</span><input class="blank" id="v4f" data-answer="get" placeholder="?"></span> a present? — Yes, I did.</p>
+      <p class="gap-line"><span class="num">6.</span>
+        <input class="blank" id="v4g" data-answer="did" placeholder="?" style="width:70px"> Kai
+        <span class="cue-input"><span class="cue-lab">come</span><input class="blank" id="v4h" data-answer="come" placeholder="?"></span> to the party? — No, he <input class="blank" id="v4i" data-answer="didn't" placeholder="?" style="width:90px">.</p>
+      <p class="gap-line"><span class="num">7.</span> Where
+        <input class="blank" id="v4j" data-answer="did" placeholder="?" style="width:70px"> you
+        <span class="cue-input"><span class="cue-lab">meet</span><input class="blank" id="v4k" data-answer="meet" placeholder="?"></span> your best friend?</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-v4')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-v4')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 5 — mixed story -->
+  <section class="step" id="v5">
+    <div class="step-head">
+      <div class="step-num">5</div>
+      <div>
+        <div class="step-meta">Past simple · Everything together</div>
+        <h2>A crazy day at the zoo</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-v5">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the story with the past simple of the verbs in the box. These are all the verbs from your test!</h3>
+      <div class="wordbox"><span>come</span><span>decide</span><span>enjoy</span><span>fall</span><span>get</span><span>hear</span><span>meet</span><span>not have</span><span>see</span></div>
+      <p class="story">Last Saturday I <input class="blank" id="v5a" data-answer="got" placeholder="1 …"> up very late, so I <input class="blank" id="v5b" data-answer="didn't have" placeholder="2 …" style="width:140px"> breakfast. I <input class="blank" id="v5c" data-answer="met" placeholder="3 …"> my friend Kai at the bus station, and we <input class="blank" id="v5d" data-answer="decided" placeholder="4 …"> to go to the zoo. At the zoo we <input class="blank" id="v5e" data-answer="saw" placeholder="5 …"> the lions, and we <input class="blank" id="v5f" data-answer="heard" placeholder="6 …"> the monkeys: they were so noisy! Then it started to rain, and I <input class="blank" id="v5g" data-answer="fell" placeholder="7 …"> into a big puddle (лужа)! We <input class="blank" id="v5h" data-answer="came" placeholder="8 …"> home wet and tired, but we really <input class="blank" id="v5i" data-answer="enjoyed" placeholder="9 …"> the day.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-v5')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-v5')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 6 — speak and write -->
+  <section class="step" id="v6">
+    <div class="step-head">
+      <div class="step-num">6</div>
+      <div>
+        <div class="step-meta">Speaking · Writing</div>
+        <h2>Your last weekend</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Speaking</div>
+      <h3>Answer your teacher's questions with full sentences. Then ask your teacher!</h3>
+      <ol style="line-height:1.9;font-size:18px">
+        <li>What time did you <b>get</b> up on Saturday?</li>
+        <li>Did you <b>meet</b> your friends? Where did you <b>meet</b> them?</li>
+        <li>Did anyone <b>come</b> to your house?</li>
+        <li>Did you <b>get</b> bored?</li>
+        <li>What time did you <b>fall</b> asleep on Saturday night?</li>
+        <li>Did you ever <b>fall</b> off a bike or a skateboard? When?</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Write about your last weekend (4–6 sentences). Use <b>came, fell, got, met</b> and one verb with <i>-y</i> (<i>played, enjoyed, tried, studied …</i>).</h3>
+      <textarea class="free-write" id="fw-v6" placeholder="Last Saturday I got up at … I met … " rows="5"></textarea>
+      <div class="char-count" id="cc-fw-v6">0 characters</div>
+    </div>
+  </section>
+
+  <!-- STEP 7 — Finish -->
+  <section class="step" id="v7">
+    <div class="step-head">
+      <div class="step-num">7</div>
+      <div>
+        <div class="step-meta">Finish</div>
+        <h2>Nice work</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Now I...</h3>
+      <div class="reflect-list">
+        <label class="reflect-item">
+          <input type="checkbox" id="rf1">
+          <span class="check-box"></span>
+          <span class="reflect-text">know when to use was and when to use were: No, I wasn't.</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf2">
+          <span class="check-box"></span>
+          <span class="reflect-text">know when y changes to i: played, enjoyed, but studied, tried</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf3">
+          <span class="check-box"></span>
+          <span class="reflect-text">know the past of come, fall, get and meet: came, fell, got, met</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf4">
+          <span class="check-box"></span>
+          <span class="reflect-text">use didn't + the first form: I didn't have, I didn't come</span>
+        </label>
+        <label class="reflect-item">
+          <input type="checkbox" id="rf5">
+          <span class="check-box"></span>
+          <span class="reflect-text">know fur, feathers, cage and reserve, and lazy vs noisy</span>
+        </label>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-accent" onclick="showPart('part-homework');window.scrollTo(0,0)">Go to homework →</button>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</div><!-- /part-verbs -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     HOMEWORK
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-homework">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#h1">1 · Flashcards</a>
+    <a href="#h2">2 · Kai's email</a>
+    <a href="#h3">3 · Twelve verbs</a>
+    <a href="#h4">4 · Write</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- HOMEWORK 1 — flashcards -->
+  <section class="step" id="h1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Homework · Flashcards</div>
+        <h2>Learn the past simple verbs</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Flashcards</div>
+      <h3>All the past simple verbs from our lessons are in one deck. On the front: the verb. On the back: the past simple and the translation.</h3>
+      <a class="hw-cards-btn" href="../flashcards.html?deck=u7-past-verbs">
+        <span class="ic">🃏</span>
+        <span>Past simple verbs<small>Flashcards → Learn → Test. Try to get every card to ✓ Know!</small></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- HOMEWORK 2 — find and fix -->
+  <section class="step" id="h2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Homework · Spelling police</div>
+        <h2>Kai's email: find the mistakes</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-h2tap">
+      <div class="exercise-label">Tap the Words</div>
+      <h3>Kai made <b>7 mistakes</b> with verbs. Tap the wrong words.</h3>
+      <div class="card" style="background:var(--cream);box-shadow:none;font-size:18px;line-height:2.2">
+        <p>Hi Matvey!</p>
+        <p>Yesterday was a crazy day. I <span class="tap" data-key onclick="toggleTap(this)">geted</span> up late, and I didn't <span class="tap" data-key onclick="toggleTap(this)">had</span> breakfast. Then I <span class="tap" data-key onclick="toggleTap(this)">meeted</span> Sam at the park and we <span class="tap" onclick="toggleTap(this)">played</span> football. Sam <span class="tap" data-key onclick="toggleTap(this)">falled</span> and hurt his knee, so we <span class="tap" data-key onclick="toggleTap(this)">stoped</span> the game. His mum <span class="tap" data-key onclick="toggleTap(this)">comed</span> and <span class="tap" onclick="toggleTap(this)">carried</span> him home. In the evening I <span class="tap" data-key onclick="toggleTap(this)">studyed</span> for my test and then I <span class="tap" onclick="toggleTap(this)">enjoyed</span> a film with my dad.</p>
+        <p>See you soon,<br>Kai</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkTap('ex-h2tap')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetTap('ex-h2tap')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-h2">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Now write the correct words, in the order of the email.</h3>
+      <div class="letter-gaps">
+        <label><span class="lg-letter" style="color:var(--ink)">1</span><input class="blank" id="h2a" data-answer="got" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">2</span><input class="blank" id="h2b" data-answer="have" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">3</span><input class="blank" id="h2c" data-answer="met" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">4</span><input class="blank" id="h2d" data-answer="fell" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">5</span><input class="blank" id="h2e" data-answer="stopped" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">6</span><input class="blank" id="h2f" data-answer="came" placeholder="?"></label>
+        <label><span class="lg-letter" style="color:var(--ink)">7</span><input class="blank" id="h2g" data-answer="studied" placeholder="?"></label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-h2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-h2')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOMEWORK 3 — twelve verbs -->
+  <section class="step" id="h3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Homework · Past simple</div>
+        <h2>Twelve verbs</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-h3">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Write the past simple. Regular or irregular? Be careful with the spelling!</h3>
+      <div class="letter-gaps">
+        <label><span class="lg-letter" style="color:var(--ink)">1</span><span class="cue-input"><span class="cue-lab">come</span><input class="blank" id="h3a" data-answer="came" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">2</span><span class="cue-input"><span class="cue-lab">enjoy</span><input class="blank" id="h3b" data-answer="enjoyed" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">3</span><span class="cue-input"><span class="cue-lab">fall</span><input class="blank" id="h3c" data-answer="fell" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">4</span><span class="cue-input"><span class="cue-lab">feel</span><input class="blank" id="h3d" data-answer="felt" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">5</span><span class="cue-input"><span class="cue-lab">carry</span><input class="blank" id="h3e" data-answer="carried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">6</span><span class="cue-input"><span class="cue-lab">get</span><input class="blank" id="h3f" data-answer="got" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">7</span><span class="cue-input"><span class="cue-lab">decide</span><input class="blank" id="h3g" data-answer="decided" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">8</span><span class="cue-input"><span class="cue-lab">meet</span><input class="blank" id="h3h" data-answer="met" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">9</span><span class="cue-input"><span class="cue-lab">stay</span><input class="blank" id="h3i" data-answer="stayed" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">10</span><span class="cue-input"><span class="cue-lab">hear</span><input class="blank" id="h3j" data-answer="heard" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">11</span><span class="cue-input"><span class="cue-lab">try</span><input class="blank" id="h3k" data-answer="tried" placeholder="?"></span></label>
+        <label><span class="lg-letter" style="color:var(--ink)">12</span><span class="cue-input"><span class="cue-lab">enter</span><input class="blank" id="h3l" data-answer="entered" placeholder="?"></span></label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-h3')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-h3')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOMEWORK 4 — write -->
+  <section class="step" id="h4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Homework · Writing</div>
+        <h2>Reply to Kai</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Write an email to Kai about your crazy day (50–70 words). Use at least four of these: <i>came · fell · got · met · didn't have · enjoyed · tried · heard</i>.</h3>
+      <textarea class="free-write" id="fw-h4" placeholder="Hi Kai! Thanks for your email. My day was crazy too! I got up …" rows="6"></textarea>
+      <div class="char-count" id="cc-fw-h4">0 characters</div>
+    </div>
+
+    <div class="tip">
+      Check your email before you finish: are all the verbs in the <b>past</b>? <i>-ed</i> only on <b>regular</b> verbs? <i>didn't</i> + the <b>first form</b>?
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-start;margin:10px 0 30px">
+    <button class="btn-ghost" onclick="showPart('part-test');window.scrollTo(0,0)">← Back to the lesson</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-homework -->
+
+<div class="scorebar" id="scoreBar" style="display:none">
+  <div class="wrap">
+    <span>Score: <span id="scoreCorrect">0</span> correct · <span id="scoreDone">0</span>/<span id="scoreTotal">0</span> answered</span>
+    <div class="meter"><i id="scoreMeter"></i></div>
+    <button class="btn-primary" onclick="checkAll()">Check my answers ✓</button>
+  </div>
+</div>
+
+<script>
+/* Accept the usual variants of every answer: curly or straight apostrophe, short or full forms
+   (didn't / did not, wasn't / was not, weren't / were not) and a full stop at the end or not. */
+document.querySelectorAll('.blank[data-answer]').forEach(function (inp) {
+  var out = [];
+  inp.dataset.answer.split('|').forEach(function (a) {
+    a = a.trim().toLowerCase();
+    var base = [a, a.replace(/\.$/, '')];
+    base.forEach(function (b) {
+      [b, b.replace(/n't\b/g, ' not').replace(/\bwas not\b/g, 'was not')].forEach(function (c) {
+        [c, c + '.', c.replace(/'/g, '’'), c.replace(/'/g, '’') + '.'].forEach(function (d) {
+          if (out.indexOf(d) < 0) out.push(d);
+        });
+      });
+    });
+  });
+  inp.dataset.answer = out.join('|');
+});
+</script>
+<script src="../assets/sync.js"></script>
+<script src="../assets/lessons.js"></script>
+<script src="../assets/dictionary.js"></script>
+</body>
+</html>
