@@ -3,13 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lesson 13 – Where did you lose it? Wh- questions and losing things</title>
+<title>Lesson 14 – Lost and found: possessions, a radio interview, Wh- questions and helping a friend</title>
 <link rel="stylesheet" href="../assets/style.css">
 <style>
+.given{display:inline-block;font-weight:800;background:var(--mint);border:2px dashed var(--teal);border-radius:10px;padding:2px 10px;color:var(--teal)}
 .pos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
-.pos-grid figure{margin:0;border:3px solid var(--line);border-radius:14px;background:#fff;padding:6px;box-shadow:var(--shadow-sm)}
+.pos-grid figure{margin:0;border:3px solid var(--line);border-radius:14px;background:#fff;padding:6px;box-shadow:var(--shadow-sm);position:relative}
 .pos-grid img{width:100%;height:120px;object-fit:cover;border-radius:10px;display:block}
 .pos-grid .blank{width:100%;margin-top:6px;text-align:center}
+.pos-grid .given{display:block;text-align:center;margin-top:6px;padding:6px}
+.snd{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:2px solid var(--line);background:#fff;font-size:16px;cursor:pointer}
+.snd:hover{background:var(--butter)}
+.pic-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.pic-row figure{margin:0}
+.pic-row img{width:100%;height:200px;object-fit:cover;border:3px solid var(--line);border-radius:14px;display:block;background:#fff}
+.pic-row figcaption{text-align:center;font-weight:900;margin-top:4px}
+.predict-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin:14px auto 0}
+.predict-pics figure{margin:0}
+.predict-pics img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;border:3px solid var(--line);border-radius:14px;display:block;background:#fff}
+.predict-pics .coin img{object-fit:contain;padding:6px}
+.predict-pics figcaption{text-align:center;font-weight:900;margin-top:4px}
+.credits{font-size:13px;color:var(--muted);margin-top:10px}
+.frame{margin:10px 0 4px;padding:10px 16px;background:var(--peach);border-radius:12px;line-height:1.8}
+.ipa{font-family:"Lucida Sans Unicode","Arial Unicode MS",sans-serif;color:var(--muted)}
+.tf{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed #d9cfc0}
+.tf:last-child{border-bottom:none}
+.tf .txt{flex:1;min-width:220px}
+.mind-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.mind-map .mm-centre{grid-column:1/-1;justify-self:center;padding:12px 26px;border:3px solid var(--line);border-radius:999px;background:var(--butter);font-weight:900;font-size:20px;box-shadow:var(--shadow-sm)}
+.mind-map label{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border:3px dashed var(--lilac);border-radius:14px;background:#fff;font-weight:800}
+.mind-map .blank{width:100%}
+.teacher-card{border:2px dashed var(--muted);border-radius:12px;padding:8px 14px;background:var(--mint)}
+.teacher-card summary{cursor:pointer;font-weight:800;color:var(--muted)}
+.order-q{font-weight:700;margin:14px 0 4px}
+.order-q .w{display:inline-block;border:2px dashed var(--line);border-radius:8px;padding:1px 8px;margin:2px;background:#fff}
 .q-table{border-collapse:separate;border-spacing:4px;margin:12px auto;font-size:19px}
 .q-table td{border:3px solid var(--line);border-radius:10px;padding:6px 14px;background:#fff;font-weight:700}
 .q-table td.wh{background:var(--butter);font-weight:900}
@@ -18,39 +45,30 @@
 .q-train{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:14px 0;font-size:19px;font-weight:900}
 .q-train span{border:3px solid var(--line);border-radius:10px;padding:6px 12px;background:#fff}
 .q-train .wh{background:var(--butter)} .q-train .did{background:var(--lilac);color:#fff} .q-train .sub{background:var(--lav)}
-.pic-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
-.pic-row figure{margin:0}
-.pic-row img{width:100%;height:190px;object-fit:cover;border:3px solid var(--line);border-radius:14px;display:block}
-.pic-row figcaption{text-align:center;font-weight:900;margin-top:4px}
 .ee-pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:12px}
 .ee-pics figure{margin:0;border:3px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm)}
 .ee-pics img{width:100%;height:130px;object-fit:cover;display:block}
 .ee-pics .emo{height:130px;display:flex;align-items:center;justify-content:center;font-size:70px;background:var(--lav)}
 .ee-pics figcaption{padding:8px 10px;font-size:15px}
 .ee-pics figcaption b{display:block;font-size:19px}
-.given{display:inline-block;font-weight:800;background:var(--mint);border:2px dashed var(--teal);border-radius:10px;padding:2px 10px;color:var(--teal)}
-.pos-grid .given{display:block;text-align:center;margin-top:6px;padding:6px 10px}
 .conv-words{display:inline-flex;gap:6px;margin-left:8px;vertical-align:middle}
 .conv-words span{border:2px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--butter);font-size:15px}
-.credits{font-size:13px;color:var(--muted);margin-top:10px}
-.frame{margin:10px 0 4px;padding:10px 16px;background:var(--peach);border-radius:12px;line-height:1.8}
-.order-q{font-weight:700;margin:14px 0 4px}
-.order-q .w{display:inline-block;border:2px dashed var(--line);border-radius:8px;padding:1px 8px;margin:2px;background:#fff}
 </style>
 </head>
-<body>
+<body data-hide-tools>
 
 <header class="hero">
   <div class="wrap">
     <a class="back-home" href="../index.html">← All lessons</a>
     <div class="hero-grid">
       <div>
-        <h1>Where did you lose it? Asking questions about the past</h1>
-        <p><b>Language in action:</b> past simple <i>Wh-</i> questions: <i>Where <b>did</b> you go? Who <b>did</b> you go with?</i> Nick loses his sunglasses (Video 8.3). <b>Speaking:</b> Billy can't find his bus pass, and Gemma helps him. Everyday English: <i>Don't panic! Calm down. Gross! Let's think.</i></p>
+        <h1>Lost and found! Possessions, Wh- questions &amp; helping a friend</h1>
+        <p><b>Vocabulary:</b> twelve personal possessions. <b>Listening:</b> Andres, a 13-year-old detectorist who found treasure! <b>Language in action:</b> past simple <i>Wh-</i> questions: <i>Where <b>did</b> you go? Who <b>did</b> you go with?</i> (Video 8.3). <b>Speaking:</b> Billy can't find his bus pass. <i>Don't panic! Calm down. Gross! Let's think.</i></p>
+        <p style="font-size:15px;color:#fff;opacity:.95"><span class="xtra-tag">★ Extra</span> blocks are extra material from the Teacher's Book and the Unit 8 worksheets. Hide any of them with its <b>Hide</b> button, or all of them with <b>★ Extras</b> in the tab bar. Every homework task has a <b>Hide task</b> button too.</p>
         <div class="hero-badges">
-          <span class="badge">Lesson 13</span>
+          <span class="badge">Lesson 14</span>
           <span class="badge">Unit 8 · Lost and found</span>
-          <span class="badge">Student's Book p.99–100 · Workbook p.68</span>
+          <span class="badge">Teacher's Book p.100–102 · Student's Book p.98–100 · Workbook p.67–68</span>
         </div>
       </div>
     </div>
@@ -59,77 +77,406 @@
 
 <nav class="parts">
   <div class="wrap">
-    <button class="part-tab" data-part="part-grammar" onclick="showPart('part-grammar')">Wh- questions</button>
+    <button class="part-tab" data-part="part-vocab" onclick="showPart('part-vocab')">Possessions</button>
+    <button class="part-tab" data-part="part-listen" onclick="showPart('part-listen')">Radio interview</button>
+    <button class="part-tab" data-part="part-wh" onclick="showPart('part-wh')">Wh- questions</button>
     <button class="part-tab" data-part="part-speak" onclick="showPart('part-speak')">Losing things</button>
     <button class="part-tab hw" data-part="part-homework" onclick="showPart('part-homework')">Homework</button>
   </div>
 </nav>
 
 <!-- ═════════════════════════════════════════════════════════════
-     PART 1 — LANGUAGE IN ACTION: PAST SIMPLE WH- QUESTIONS (SB p.99)
+     PART 1 — VOCABULARY: PERSONAL POSSESSIONS
+     Teacher's Book p.100 = Student's Book p.98 (tasks 1–3)
 ═════════════════════════════════════════════════════════════ -->
-<div class="lesson-part" id="part-grammar">
+<div class="lesson-part" id="part-vocab">
 <nav class="chips">
   <div class="wrap">
-    <a href="#s1">1 · My things</a>
-    <a href="#s2">2 · Video: Nick</a>
-    <a href="#s3">3 · The rule</a>
-    <a href="#s4">4 · Word order</a>
-    <a href="#s5">5 · Conversations</a>
-    <a href="#s6">6 · Use it!</a>
+    <a href="#v1">1 · Warmer</a>
+    <a href="#v2">2 · Possessions</a>
+    <a href="#v3">3 · My schoolbag</a>
+    <a href="#v4">4 · Use it!</a>
     <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
   </div>
 </nav>
 
 <div class="wrap">
 
-  <!-- STEP 1 — Warm-up: personal possessions (SB p.98 vocabulary, used on p.99–100) -->
-  <section class="step" id="s1">
+  <!-- STEP 1 — Warmer: review Did you …? from Lesson 13 -->
+  <section class="step" id="v1">
     <div class="step-head">
       <div class="step-num">1</div>
       <div>
-        <div class="step-meta">Warm-up · Personal possessions</div>
-        <h2>What's in your bag?</h2>
+        <div class="step-meta">Warmer · Remember last lesson</div>
+        <h2>Did you …? Yes, I did!</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking &amp; Writing</div>
+      <h3>Answer the questions about <b>yesterday</b>. Use short answers, then add one more sentence.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span>Did you go to school by bus? → <b>Yes, I did.</b> I went with my friend.</span></div>
+      <p class="gap-line" style="margin-top:14px"><span class="num">1.</span> Did you use your phone yesterday evening? <input type="text" class="blank line-write" id="wm1" placeholder="Yes, I did. / No, I didn't. …"></p>
+      <p class="gap-line"><span class="num">2.</span> Did you listen to music? <input type="text" class="blank line-write" id="wm2" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> Did you take any photos? <input type="text" class="blank line-write" id="wm3" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> Did you lose anything? <input type="text" class="blank line-write" id="wm4" placeholder="?"></p>
+    </div>
+    <div class="tip">What did you <b>use</b> to do these things? A phone, headphones, a camera … Today we learn the names of things we carry every day!</div>
+  </section>
+
+  <!-- STEP 2 — SB p.98 task 1, Audio 8.07 -->
+  <section class="step" id="v2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Vocabulary · Personal possessions · Audio 8.07</div>
+        <h2>Twelve things we carry</h2>
       </div>
     </div>
 
     <div class="card" id="ex-pos">
       <div class="exercise-label">Fill in the Blanks</div>
-      <h3>People often lose these things! Write the word under each picture.</h3>
+      <h3>Match the words in the box with the photos. Tap 🔊 to hear a word. Then listen, check and repeat.</h3>
       <div class="word-bank-ref">
         <span onclick="this.classList.toggle('crossed')">bus pass</span><span onclick="this.classList.toggle('crossed')">camera</span><span class="crossed" onclick="this.classList.toggle('crossed')">concert ticket</span><span onclick="this.classList.toggle('crossed')">headphones</span><span onclick="this.classList.toggle('crossed')">ID card</span><span onclick="this.classList.toggle('crossed')">keys</span><span onclick="this.classList.toggle('crossed')">laptop</span><span onclick="this.classList.toggle('crossed')">money</span><span onclick="this.classList.toggle('crossed')">passport</span><span onclick="this.classList.toggle('crossed')">phone</span><span onclick="this.classList.toggle('crossed')">portable charger</span><span onclick="this.classList.toggle('crossed')">tablet</span>
       </div>
       <div class="pos-grid">
-        <figure><img src="images/unit8-p98-ticket.jpg" alt="A red concert ticket"><span class="given">concert ticket</span></figure>
-        <figure><img src="images/unit8-p98-headphones.jpg" alt="Red headphones"><input class="blank" id="po1" data-answer="headphones" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-passport.jpg" alt="A dark blue British passport"><input class="blank" id="po2" data-answer="passport" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-buspass.jpg" alt="A card from the City Bus Company with a girl's photo"><input class="blank" id="po3" data-answer="bus pass" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-phone.jpg" alt="A white mobile phone"><input class="blank" id="po4" data-answer="phone|mobile phone|mobile" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-tablet.jpg" alt="A tablet in a black case"><input class="blank" id="po5" data-answer="tablet" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-idcard.jpg" alt="A school library card with a girl's photo"><input class="blank" id="po6" data-answer="id card" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-keys.jpg" alt="Two keys on a key ring"><input class="blank" id="po7" data-answer="keys" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-money.jpg" alt="Lots of coins"><input class="blank" id="po8" data-answer="money|coins" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-camera.jpg" alt="A black camera"><input class="blank" id="po9" data-answer="camera" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-laptop.jpg" alt="A silver laptop"><input class="blank" id="po10" data-answer="laptop" placeholder="?"></figure>
-        <figure><img src="images/unit8-p98-charger.jpg" alt="A round white charger with a cable"><input class="blank" id="po11" data-answer="portable charger|charger" placeholder="?"></figure>
+        <figure><img src="images/unit8-p98-ticket.jpg" alt="1: a red concert ticket"><button class="snd" onclick="sayWord('concert-ticket')" aria-label="Listen">🔊</button><span class="given">concert ticket</span></figure>
+        <figure><img src="images/unit8-p98-headphones.jpg" alt="2: red headphones"><button class="snd" onclick="sayWord('headphones')" aria-label="Listen">🔊</button><input class="blank" id="po2" data-answer="headphones" placeholder="2"></figure>
+        <figure><img src="images/unit8-p98-passport.jpg" alt="3: a dark blue passport"><button class="snd" onclick="sayWord('passport')" aria-label="Listen">🔊</button><input class="blank" id="po3" data-answer="passport" placeholder="3"></figure>
+        <figure><img src="images/unit8-p98-buspass.jpg" alt="4: a card from the City Bus Company"><button class="snd" onclick="sayWord('bus-pass')" aria-label="Listen">🔊</button><input class="blank" id="po4" data-answer="bus pass" placeholder="4"></figure>
+        <figure><img src="images/unit8-p98-phone.jpg" alt="5: a white mobile phone"><button class="snd" onclick="sayWord('phone')" aria-label="Listen">🔊</button><input class="blank" id="po5" data-answer="phone" placeholder="5"></figure>
+        <figure><img src="images/unit8-p98-tablet.jpg" alt="6: a tablet in a case"><button class="snd" onclick="sayWord('tablet')" aria-label="Listen">🔊</button><input class="blank" id="po6" data-answer="tablet" placeholder="6"></figure>
+        <figure><img src="images/unit8-p98-idcard.jpg" alt="7: a school library card with a photo"><button class="snd" onclick="sayWord('id-card')" aria-label="Listen">🔊</button><input class="blank" id="po7" data-answer="id card" placeholder="7"></figure>
+        <figure><img src="images/unit8-p98-keys.jpg" alt="8: two keys on a key ring"><button class="snd" onclick="sayWord('keys')" aria-label="Listen">🔊</button><input class="blank" id="po8" data-answer="keys" placeholder="8"></figure>
+        <figure><img src="images/unit8-p98-money.jpg" alt="9: lots of coins"><button class="snd" onclick="sayWord('money')" aria-label="Listen">🔊</button><input class="blank" id="po9" data-answer="money" placeholder="9"></figure>
+        <figure><img src="images/unit8-p98-camera.jpg" alt="10: a black camera"><button class="snd" onclick="sayWord('camera')" aria-label="Listen">🔊</button><input class="blank" id="po10" data-answer="camera" placeholder="10"></figure>
+        <figure><img src="images/unit8-p98-laptop.jpg" alt="11: a silver laptop"><button class="snd" onclick="sayWord('laptop')" aria-label="Listen">🔊</button><input class="blank" id="po11" data-answer="laptop" placeholder="11"></figure>
+        <figure><img src="images/unit8-p98-charger.jpg" alt="12: a round white charger"><button class="snd" onclick="sayWord('portable-charger')" aria-label="Listen">🔊</button><input class="blank" id="po12" data-answer="portable charger" placeholder="12"></figure>
       </div>
       <div class="btn-row">
         <button class="btn-primary" onclick="checkBlanks('ex-pos')">Check ✓</button>
         <button class="btn-ghost" onclick="resetBlanks('ex-pos')">Try again</button>
       </div>
+      <h3 style="margin-top:20px">Listen, check and repeat.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit8-page98-track7.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
     </div>
 
-    <div class="speak-prompt">
-      <span class="sp-icon" aria-hidden="true">💬</span>
+    <div class="card xtra" id="x-draw" data-xtra="Teacher's Book p.100">
+      <div class="exercise-label">Game · Draw and guess</div>
+      <h3>Cover the photos. Take turns: draw one of the twelve things, and the other person guesses the word. Who can guess the fastest?</h3>
+      <p class="frame">Is it a … ? · Are they … ? · Yes! / No, try again!</p>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Pronunciation</div>
+      <h3>How do we say them? Look at the sounds and the stress (ˈ comes before the strong part).</h3>
+      <table class="ref-table">
+        <tr><th>word</th><th>sounds</th><th>word</th><th>sounds</th></tr>
+        <tr><td class="label">bus pass</td><td class="ipa">/bʌs pɑːs/</td><td class="label">laptop</td><td class="ipa">/ˈlæptɒp/</td></tr>
+        <tr><td class="label">camera</td><td class="ipa">/ˈkæmrə/</td><td class="label">money</td><td class="ipa">/ˈmʌni/</td></tr>
+        <tr><td class="label">concert ticket</td><td class="ipa">/ˈkɒnsət ˈtɪkɪt/</td><td class="label">passport</td><td class="ipa">/ˈpɑːspɔːt/</td></tr>
+        <tr><td class="label">headphones</td><td class="ipa">/ˈhedfəʊnz/</td><td class="label">phone</td><td class="ipa">/fəʊn/</td></tr>
+        <tr><td class="label">ID card</td><td class="ipa">/aɪˈdiː kɑːd/</td><td class="label">portable charger</td><td class="ipa">/ˈpɔːtəbəl ˈtʃɑːdʒə/</td></tr>
+        <tr><td class="label">keys</td><td class="ipa">/kiːz/</td><td class="label">tablet</td><td class="ipa">/ˈtæblət/</td></tr>
+      </table>
+    </div>
+
+    <div class="tip">
+      Careful: <b>money</b> sounds like “<i>MUN-ee</i>” /ˈmʌni/, not “mo-ney”. And <b>camera</b> has only two syllables: <i>CAM-ra</i>. Lots of these are <b>compound nouns</b> like last lesson: <i>bus + pass</i>, <i>head + phones</i>, <i>lap + top</i>, <i>pass + port</i>!
+    </div>
+  </section>
+
+  <!-- STEP 3 — SB p.98 task 2 -->
+  <section class="step" id="v3">
+    <div class="step-head">
+      <div class="step-num">3</div>
       <div>
-        <div class="sp-label">Talk to your teacher</div>
-        <p class="sp-q">Which of these things have you got in your bag today? What did you lose last time?</p>
+        <div class="step-meta">Vocabulary · Task 2</div>
+        <h2>Look in your schoolbag</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking &amp; Writing</div>
+      <h3>Look in your schoolbag (or on your desk). How many of the possessions from step 2 have you got? Put them on the desk and name them!</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span>I've got <b>my keys</b>, <b>my phone</b> and <b>some money</b>. I haven't got a laptop.</span></div>
+      <textarea class="free-write" id="fw-bag" placeholder="I've got … I haven't got …" rows="3"></textarea>
+      <div class="char-count" id="cc-fw-bag">0 characters</div>
+    </div>
+  </section>
+
+  <!-- STEP 4 — SB p.98 Use it! task 3 -->
+  <section class="step" id="v4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Use it! · Task 3</div>
+        <h2>What did I use?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-riddle">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Read the clues. What possession is it?</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span><i>I used this on the bus yesterday.</i> → <b>a bus pass</b> (or <b>my phone</b>?)</span></div>
+      <p class="gap-line" style="margin-top:14px"><span class="num">1.</span> I used it <b>to open</b> the door of my flat. → my <input class="blank" id="rd1" data-answer="keys|key" placeholder="?"></p>
+      <p class="gap-line"><span class="num">2.</span> I used them <b>to listen</b> to music on the train. → my <input class="blank" id="rd2" data-answer="headphones" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> I used it <b>to take</b> photos at the zoo. → my <input class="blank" id="rd3" data-answer="camera|phone" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> I used it at the airport <b>to travel</b> to another country. → my <input class="blank" id="rd4" data-answer="passport" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> My phone had no battery, so I used it. → my <input class="blank" id="rd5" data-answer="portable charger|charger" placeholder="?"></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-riddle')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-riddle')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Writing</div>
+      <h3>Now you! Describe two possessions you used yesterday. Your teacher guesses.</h3>
+      <input type="text" class="blank line-write" id="rdw1" placeholder="I used this to …">
+      <input type="text" class="blank line-write" id="rdw2" placeholder="I used these to …" style="margin-top:12px">
+    </div>
+
+    <div class="tip">To say <b>why</b> you used something, use <b>to</b> + verb: <i>I used it <b>to open</b> the door.</i> · <i>I used my phone <b>to text</b> my mum.</i></div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-listen');window.scrollTo(0,0)">Next part: Radio interview →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-vocab -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 2 — LISTENING: A RADIO INTERVIEW
+     Teacher's Book p.100 = Student's Book p.98 (tasks 4–7)
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-listen">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#l1">1 · Predict</a>
+    <a href="#l2">2 · Listen</a>
+    <a href="#l3">3 · True or false</a>
+    <a href="#l4">4 · Voice it!</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- STEP 1 — SB p.98 Learn to learn + task 4 -->
+  <section class="step" id="l1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">A radio interview · Learn to learn</div>
+        <h2>Use the photos to predict</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Learn to learn</div>
+      <div class="ee-box">
+        <div class="ee-head"><span class="ee-icon" aria-hidden="true">🔍</span> Using photos to predict content</div>
+        <div style="padding:14px 16px">Before you listen, look carefully at any pictures. Think about the connection between them. In real life we always have some context, and we use it to understand better.</div>
+      </div>
+      <div class="predict-pics">
+        <figure><img src="images/unit8-p98-andres.jpg" alt="A boy in a field with a metal detector and a small spade"><figcaption>Photo 1</figcaption></figure>
+        <figure class="coin"><img src="images/unit8-web-aureus-stack.jpg" alt="The two sides of a very old gold Roman coin"><figcaption>Photo 2</figcaption></figure>
+      </div>
+      <p class="credits">Photo 1: Own it! 1, Student's Book p.98. Photo 2: gold Roman coin (aureus) of Emperor Augustus, French National Library (CC0), Wikimedia Commons.</p>
+    </div>
+
+    <div class="card" id="ex-match-det">
+      <div class="exercise-label">Matching</div>
+      <h3>New words from the interview. Match them with their meanings.</h3>
+      <div class="match-grid">
+        <div class="match-col" data-side="left">
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-det')">a metal detector</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-det')">a detectorist</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-det')">coins</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-det')">metal</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-det')">a field</div>
+        </div>
+        <div class="match-col" data-side="right">
+          <div class="match-item" data-pair="3" onclick="selectMatch(this,'ex-match-det')">small round pieces of money</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this,'ex-match-det')">an area of grass in the countryside</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this,'ex-match-det')">a machine that makes a noise when it finds metal under the ground</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this,'ex-match-det')">gold, silver and iron are all this</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this,'ex-match-det')">a person who looks for old things with a metal detector</div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn-ghost" onclick="resetMatchEx('ex-match-det')">Reset</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="exercise-label">Predict</div>
+      <h3>Look at the photos and the sentences in step 3. What do you think the story is about? Write your guess.</h3>
+      <textarea class="free-write" id="fw-predict" placeholder="I think the boy …" rows="2"></textarea>
+      <div class="char-count" id="cc-fw-predict">0 characters</div>
+    </div>
+  </section>
+
+  <!-- STEP 2 — SB p.98 task 5, Audio 8.08 -->
+  <section class="step" id="l2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Listening · Audio 8.08</div>
+        <h2>Treasure Hunters</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-gist">
+      <div class="exercise-label">Listen</div>
+      <h3>Listen to the radio interview. Were you correct? Don't try to understand every word, just get the main idea!</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit8-page98-track8.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+      <p style="font-weight:700;margin:14px 0 4px">What is the story about?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc5" value="a"><span class="mc-bullet">A</span> A boy lost his dad's money in a field.</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="b"><span class="mc-bullet">B</span> A young detectorist found some very old Roman money.</label>
+        <label class="mc-option"><input type="radio" name="mc5" value="c"><span class="mc-bullet">C</span> A boy bought a metal detector in a shop.</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-gist')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-gist')">Try again</button>
       </div>
     </div>
   </section>
 
-  <!-- STEP 2 — SB p.99, Video 8.3 -->
-  <section class="step" id="s2">
+  <!-- STEP 3 — SB p.98 task 6 -->
+  <section class="step" id="l3">
+    <div class="step-head">
+      <div class="step-num">3</div>
+      <div>
+        <div class="step-meta">Listening · Task 6 · Audio 8.08</div>
+        <h2>True or false?</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-tf">
+      <div class="exercise-label">Choose</div>
+      <h3>Listen again. Are the sentences true or false?</h3>
+      <div class="tf"><span class="txt">1. Andres goes out every weekend to look for treasure.</span><span class="given">False</span></div>
+      <div class="tf"><span class="txt">2. Andres uses special equipment when he does his hobby.</span><span class="word-choice" id="tf2" data-answer="True"><button class="word-choice-btn" onclick="selectWord(this)">True</button><button class="word-choice-btn" onclick="selectWord(this)">False</button></span></div>
+      <div class="tf"><span class="txt">3. Detectorists always collect old drinks cans.</span><span class="word-choice" id="tf3" data-answer="False"><button class="word-choice-btn" onclick="selectWord(this)">True</button><button class="word-choice-btn" onclick="selectWord(this)">False</button></span></div>
+      <div class="tf"><span class="txt">4. When detectorists find treasure, they dance.</span><span class="word-choice" id="tf4" data-answer="True"><button class="word-choice-btn" onclick="selectWord(this)">True</button><button class="word-choice-btn" onclick="selectWord(this)">False</button></span></div>
+      <div class="tf"><span class="txt">5. Andres found some very old Roman money.</span><span class="word-choice" id="tf5" data-answer="True"><button class="word-choice-btn" onclick="selectWord(this)">True</button><button class="word-choice-btn" onclick="selectWord(this)">False</button></span></div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-tf')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-tf')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-details">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Challenge! Listen once more and answer the questions from the interview.</h3>
+      <p class="gap-line"><span class="num">1.</span> How old is Andres? → He's <input class="blank" id="dt1" data-answer="13|thirteen" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">2.</span> Who did he go with? → His <input class="blank" id="dt2" data-answer="dad|father" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">3.</span> How many coins were there? → About <input class="blank" id="dt3" data-answer="600|six hundred" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">4.</span> How old were the coins? → About <input class="blank" id="dt4" data-answer="2,000|2000|two thousand" placeholder="?"> years old.</p>
+      <p class="gap-line"><span class="num">5.</span> Where's the treasure now? → It's in the <input class="blank" id="dt5" data-answer="museum" placeholder="?">.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-details')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-details')">Try again</button>
+      </div>
+    </div>
+
+    <div class="tip">
+      Listen for the question words in the interview: <i><b>Where did</b> you go? <b>Who did</b> you go with? <b>What did</b> you find? <b>How did</b> you feel?</i> These are past simple <b>Wh-</b> questions. We'll learn them next lesson!
+    </div>
+  </section>
+
+  <!-- STEP 4 — SB p.98 Voice it! task 7 -->
+  <section class="step" id="l4">
+    <div class="step-head">
+      <div class="step-num">4</div>
+      <div>
+        <div class="step-meta">Voice it! · Task 7</div>
+        <h2>Discuss the questions</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking</div>
+      <p style="font-weight:800;margin:6px 0 4px">1. Do you know anyone with an unusual hobby like Andres? <span class="char-count" style="display:inline">(You can invent someone! Your teacher asks questions to guess if it's true.)</span></p>
+      <textarea class="free-write" id="fw-hobby" placeholder="My … collects … / My friend …" rows="2"></textarea>
+      <div class="char-count" id="cc-fw-hobby">0 characters</div>
+      <p style="font-weight:800;margin:14px 0 4px">2. Imagine you find some ancient treasure. How do you feel? What do you do?</p>
+      <textarea class="free-write" id="fw-treasure2" placeholder="I feel … First, I … Then I …" rows="2"></textarea>
+      <div class="char-count" id="cc-fw-treasure2">0 characters</div>
+    </div>
+  </section>
+
+  <div class="btn-row" style="justify-content:flex-end;margin:10px 0 30px">
+    <button class="btn-accent" onclick="showPart('part-wh');window.scrollTo(0,0)">Next part: Wh- questions →</button>
+  </div>
+
+</div><!-- /wrap -->
+</div><!-- /part-listen -->
+
+<!-- ═════════════════════════════════════════════════════════════
+     PART 3 — LANGUAGE IN ACTION: PAST SIMPLE WH- QUESTIONS
+     Teacher's Book p.101 = Student's Book p.99
+═════════════════════════════════════════════════════════════ -->
+<div class="lesson-part" id="part-wh">
+<nav class="chips">
+  <div class="wrap">
+    <a href="#w1">1 · Warmer</a>
+    <a href="#w2">2 · Video: Nick</a>
+    <a href="#w3">3 · The rule</a>
+    <a href="#w4">4 · Word order</a>
+    <a href="#w5">5 · Conversations</a>
+    <a href="#w6">6 · Use it!</a>
+    <a href="#w7">★ Grammar tutor</a>
+    <a href="#w8">★ Game</a>
+    <a href="#w9">★ Worksheets</a>
+    <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <section class="step" id="w1">
+    <div class="step-head">
+      <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Warmer · Teacher's Book p.101</div>
+        <h2>Did you eat last night? What? Where? Who with?</h2>
+      </div>
+    </div>
+    <div class="card" id="ex-warm-wh">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Your teacher asks: <i>Did you eat last night?</i> — <i>Yes, I did!</i> Now put a question word at the start to ask for more information.</h3>
+      <div class="word-bank-ref"><span onclick="this.classList.toggle('crossed')">What</span><span onclick="this.classList.toggle('crossed')">Where</span><span onclick="this.classList.toggle('crossed')">Who</span><span onclick="this.classList.toggle('crossed')">When</span></div>
+      <p class="gap-line"><span class="num">1.</span> <input class="blank" id="wq1" data-answer="what" placeholder="?"> did you eat? — <i>I ate pasta.</i></p>
+      <p class="gap-line"><span class="num">2.</span> <input class="blank" id="wq2" data-answer="where" placeholder="?"> did you eat? — <i>At home, in the kitchen.</i></p>
+      <p class="gap-line"><span class="num">3.</span> <input class="blank" id="wq3" data-answer="who" placeholder="?"> did you eat with? — <i>With my mum and dad.</i></p>
+      <p class="gap-line"><span class="num">4.</span> <input class="blank" id="wq4" data-answer="when" placeholder="?"> did you eat? — <i>At seven o'clock.</i></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-warm-wh')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-warm-wh')">Try again</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking &amp; Writing</div>
+      <h3>Now it's your turn. Answer the four questions about <b>your</b> dinner last night.</h3>
+      <textarea class="free-write" id="fw-dinner" placeholder="I ate … I ate it at … with … at … o'clock." rows="3"></textarea>
+      <div class="char-count" id="cc-fw-dinner">0 characters</div>
+    </div>
+  </section>
+
+    <section class="step" id="w2">
     <div class="step-head">
       <div class="step-num">2</div>
       <div>
@@ -151,27 +498,27 @@
 
       <p style="font-weight:700;margin:16px 0 4px">1. What did Nick lose?</p>
       <div class="mc-options" data-correct="b">
-        <label class="mc-option"><input type="radio" name="mc1" value="a"><span class="mc-bullet">A</span> his phone</label>
-        <label class="mc-option"><input type="radio" name="mc1" value="b"><span class="mc-bullet">B</span> his new sunglasses</label>
-        <label class="mc-option"><input type="radio" name="mc1" value="c"><span class="mc-bullet">C</span> his bus pass</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="a"><span class="mc-bullet">A</span> his phone</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="b"><span class="mc-bullet">B</span> his new sunglasses</label>
+        <label class="mc-option"><input type="radio" name="mc8" value="c"><span class="mc-bullet">C</span> his bus pass</label>
       </div>
       <p style="font-weight:700;margin:16px 0 4px">2. Where did he go today?</p>
       <div class="mc-options" data-correct="a">
-        <label class="mc-option"><input type="radio" name="mc2" value="a"><span class="mc-bullet">A</span> to the library</label>
-        <label class="mc-option"><input type="radio" name="mc2" value="b"><span class="mc-bullet">B</span> to the cinema</label>
-        <label class="mc-option"><input type="radio" name="mc2" value="c"><span class="mc-bullet">C</span> to the shopping centre</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="a"><span class="mc-bullet">A</span> to the library</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="b"><span class="mc-bullet">B</span> to the cinema</label>
+        <label class="mc-option"><input type="radio" name="mc9" value="c"><span class="mc-bullet">C</span> to the shopping centre</label>
       </div>
       <p style="font-weight:700;margin:16px 0 4px">3. Who did he go with?</p>
       <div class="mc-options" data-correct="c">
-        <label class="mc-option"><input type="radio" name="mc3" value="a"><span class="mc-bullet">A</span> his friend Emily</label>
-        <label class="mc-option"><input type="radio" name="mc3" value="b"><span class="mc-bullet">B</span> his mum</label>
-        <label class="mc-option"><input type="radio" name="mc3" value="c"><span class="mc-bullet">C</span> no one</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="a"><span class="mc-bullet">A</span> his friend Emily</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="b"><span class="mc-bullet">B</span> his mum</label>
+        <label class="mc-option"><input type="radio" name="mc10" value="c"><span class="mc-bullet">C</span> no one</label>
       </div>
       <p style="font-weight:700;margin:16px 0 4px">4. Where were the sunglasses?</p>
       <div class="mc-options" data-correct="b">
-        <label class="mc-option"><input type="radio" name="mc4" value="a"><span class="mc-bullet">A</span> on the bus</label>
-        <label class="mc-option"><input type="radio" name="mc4" value="b"><span class="mc-bullet">B</span> on his head</label>
-        <label class="mc-option"><input type="radio" name="mc4" value="c"><span class="mc-bullet">C</span> at the library</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="a"><span class="mc-bullet">A</span> on the bus</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="b"><span class="mc-bullet">B</span> on his head</label>
+        <label class="mc-option"><input type="radio" name="mc11" value="c"><span class="mc-bullet">C</span> at the library</label>
       </div>
       <div class="btn-row">
         <button class="btn-primary" onclick="checkMC('ex-nick')">Check ✓</button>
@@ -184,9 +531,7 @@
     </div>
     <p class="credits">Photo: Tony Alter, “Sunglasses on Head” (CC BY 2.0), Wikimedia Commons.</p>
   </section>
-
-  <!-- STEP 3 — SB p.99, table + task 1 -->
-  <section class="step" id="s3">
+    <section class="step" id="w3">
     <div class="step-head">
       <div class="step-num">3</div>
       <div>
@@ -230,9 +575,7 @@
       <b>did</b> already says “past”, so the verb stays in the base form: <i>Where did you <b>go</b>?</i> ✓ — <i>Where did you <s>went</s>?</i> ✗ · The answer uses the past form: <i>I <b>went</b> to the library.</i>
     </div>
   </section>
-
-  <!-- STEP 4 — SB p.99, task 2 -->
-  <section class="step" id="s4">
+    <section class="step" id="w4">
     <div class="step-head">
       <div class="step-num">4</div>
       <div>
@@ -283,9 +626,7 @@
       </div>
     </div>
   </section>
-
-  <!-- STEP 5 — SB p.99, task 3, Audio 8.09 -->
-  <section class="step" id="s5">
+    <section class="step" id="w5">
     <div class="step-head">
       <div class="step-num">5</div>
       <div>
@@ -350,9 +691,7 @@
       <div class="char-count" id="cc-fw-convb">0 characters</div>
     </div>
   </section>
-
-  <!-- STEP 6 — SB p.99, Use it!, task 5 -->
-  <section class="step" id="s6">
+    <section class="step" id="w6">
     <div class="step-head">
       <div class="step-num">6</div>
       <div>
@@ -377,11 +716,170 @@
       </div>
     </div>
 
+    <div class="tip">Ideas: use the possession or treasure you talked about at the start of Unit 8! Ask at least one question about your teacher's possession, too.</div>
+
     <div class="speak-prompt">
       <span class="sp-icon" aria-hidden="true">💬</span>
       <div>
         <div class="sp-label">Game: talk to your teacher</div>
         <p class="sp-q">Ask your teacher the questions. Can you guess their favourite possession? Then your teacher asks you!</p>
+      </div>
+    </div>
+  </section>
+  <section class="step xtra" id="w7" data-xtra="Grammar tutor">
+    <div class="step-head">
+      <div class="step-num">+</div>
+      <div>
+        <div class="step-meta">Grammar tutor · Student's Book p.132</div>
+        <h2>More practice: Wh- questions</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Grammar</div>
+      <h3>We make <i>Wh-</i> questions in the past simple with a <b>question word + did + subject + verb</b> (without <i>to</i>).</h3>
+      <p><i><b>What time did</b> you <b>wake up</b> this morning? · <b>Where did</b> they <b>go</b> last Saturday? · <b>Who did</b> she <b>see</b> after school? · <b>How did</b> Izak <b>feel</b>?</i></p>
+    </div>
+    <div class="card" id="ex-gt4">
+      <div class="exercise-label">Choose</div>
+      <h3>Choose the correct question word. Look at the answers!</h3>
+      <p><b>1.</b> A: <span class="given">What</span> did you do at the weekend?<br><span style="margin-left:22px">B: <i>I watched a volleyball match.</i></span></p>
+      <p><b>2.</b> A: <span class="word-choice" id="gt2" data-answer="Who"><button class="word-choice-btn" onclick="selectWord(this)">What</button><button class="word-choice-btn" onclick="selectWord(this)">Who</button></span> did he see at the ice rink?<br><span style="margin-left:22px">B: <i>He saw his friends.</i></span></p>
+      <p><b>3.</b> A: <span class="word-choice" id="gt3" data-answer="Where"><button class="word-choice-btn" onclick="selectWord(this)">Where</button><button class="word-choice-btn" onclick="selectWord(this)">When</button></span> did they play boccia on Sunday?<br><span style="margin-left:22px">B: <i>At the sports centre.</i></span></p>
+      <p><b>4.</b> A: <span class="word-choice" id="gt4" data-answer="How"><button class="word-choice-btn" onclick="selectWord(this)">How</button><button class="word-choice-btn" onclick="selectWord(this)">When</button></span> did you feel?<br><span style="margin-left:22px">B: <i>Very happy and excited.</i></span></p>
+      <p><b>5.</b> A: <span class="word-choice" id="gt5" data-answer="What"><button class="word-choice-btn" onclick="selectWord(this)">How</button><button class="word-choice-btn" onclick="selectWord(this)">What</button></span> time did they leave?<br><span style="margin-left:22px">B: <i>About 5 pm.</i></span></p>
+      <p><b>6.</b> A: <span class="word-choice" id="gt6" data-answer="When"><button class="word-choice-btn" onclick="selectWord(this)">When</button><button class="word-choice-btn" onclick="selectWord(this)">Who</button></span> did they go to the aquarium?<br><span style="margin-left:22px">B: <i>Early this morning.</i></span></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-gt4')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-gt4')">Try again</button>
+      </div>
+    </div>
+    <div class="card" id="ex-gt5">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the dialogue with <i>Wh-</i> question words.</h3>
+      <div class="dialogue">
+        <span class="dl-name">Yusuf</span><p class="dl-text">I like your headphones. <span class="given">Where</span> did you get them?</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">In the new shopping centre.</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text">Were they expensive?</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">I don't know! They were a present.</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text ask"><input class="blank" id="gy2" data-answer="who" placeholder="2"> bought them for you?</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">My mum. She got them for my birthday!</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text ask">Wow, that's a fantastic present! <input class="blank" id="gy3" data-answer="when" placeholder="3"> did she get them for you?</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">She got them last week, but I didn't see her buy them!</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text ask"><input class="blank" id="gy4" data-answer="how" placeholder="4"> did you feel when you opened the present?</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">Surprised and happy!</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text ask"><input class="blank" id="gy5" data-answer="what" placeholder="5"> did I get you? I can't remember!</p>
+        <span class="dl-name two">Elif</span><p class="dl-text">Nothing, you forgot!</p>
+        <span class="dl-name">Yusuf</span><p class="dl-text">Oh no! Sorry!</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-gt5')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-gt5')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="step xtra" id="w8" data-xtra="Grammar game">
+    <div class="step-head">
+      <div class="step-num">+</div>
+      <div>
+        <div class="step-meta">Grammar game · Teacher's Book p.101</div>
+        <h2>Who am I? A famous person from the past</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Game</div>
+      <h3>Take turns. Think of a famous person from the past. The other person asks questions to guess who it is. A correct guess wins a point!</h3>
+      <div class="pic-row">
+        <figure><img src="images/unit8-wb66-shakespeare.jpg" alt="A portrait of William Shakespeare" style="object-fit:contain;background:#fff"><figcaption>William Shakespeare</figcaption></figure>
+        <figure><img src="images/unit8-web-curie.jpg" alt="A black and white photo of Marie Curie" style="object-fit:contain;background:#fff"><figcaption>Marie Curie</figcaption></figure>
+        <figure><img src="images/unit8-web-monalisa.jpg" alt="The Mona Lisa painting" style="object-fit:contain;background:#fff"><figcaption>Leonardo da Vinci painted this</figcaption></figure>
+      </div>
+      <p class="frame">More ideas: <b>Mozart · Albert Einstein · Yuri Gagarin · Christopher Columbus · Queen Victoria · Pushkin · Frida Kahlo</b></p>
+      <div class="ee-box">
+        <div class="ee-head"><span class="ee-icon" aria-hidden="true">❓</span> Questions you can ask</div>
+        <div class="ee-list compact">
+          <span class="ee-phrase">Where did he/she live?</span><span class="ee-phrase">When did he/she live?</span><span class="ee-phrase">What did he/she do?</span><span class="ee-phrase">Did he/she write books?</span><span class="ee-phrase">Did he/she paint pictures?</span><span class="ee-phrase">Did he/she discover something?</span><span class="ee-phrase">Did he/she win a prize?</span>
+        </div>
+      </div>
+      <p style="font-weight:800;margin:14px 0 4px">Write your questions here as you play:</p>
+      <textarea class="free-write" id="fw-game" placeholder="Where did he live? — In England. When did he live? …" rows="4"></textarea>
+      <div class="char-count" id="cc-fw-game">0 characters</div>
+    </div>
+  </section>
+
+  <section class="step xtra" id="w9" data-xtra="Worksheets">
+    <div class="step-head">
+      <div class="step-num">+</div>
+      <div>
+        <div class="step-meta">Grammar worksheets · Basic, Standard, Extension</div>
+        <h2>Even more practice</h2>
+      </div>
+    </div>
+    <div class="card xtra" id="ex-ws1" data-xtra="Basic">
+      <div class="exercise-label">Choose</div>
+      <h3>Choose the correct question word.</h3>
+      <p><b>1.</b> <span class="word-choice" id="ws1" data-answer="Who"><button class="word-choice-btn" onclick="selectWord(this)">Who</button><button class="word-choice-btn" onclick="selectWord(this)">What</button></span> did you see? — <i>I saw Elvira.</i></p>
+      <p><b>2.</b> <span class="word-choice" id="ws2" data-answer="When"><button class="word-choice-btn" onclick="selectWord(this)">Where</button><button class="word-choice-btn" onclick="selectWord(this)">When</button></span> did Jack arrive? — <i>Jack arrived ten minutes ago.</i></p>
+      <p><b>3.</b> <span class="word-choice" id="ws3" data-answer="What"><button class="word-choice-btn" onclick="selectWord(this)">What</button><button class="word-choice-btn" onclick="selectWord(this)">Where</button></span> did your cousin study? — <i>My cousin studied science.</i></p>
+      <p><b>4.</b> <span class="word-choice" id="ws4" data-answer="Where"><button class="word-choice-btn" onclick="selectWord(this)">When</button><button class="word-choice-btn" onclick="selectWord(this)">Where</button></span> did you buy that coat? — <i>I bought this coat at the market.</i></p>
+      <p><b>5.</b> <span class="word-choice" id="ws5" data-answer="How much"><button class="word-choice-btn" onclick="selectWord(this)">What</button><button class="word-choice-btn" onclick="selectWord(this)">How much</button></span> did those gloves cost? — <i>They cost 10 euros.</i></p>
+      <p><b>6.</b> <span class="word-choice" id="ws6" data-answer="Who"><button class="word-choice-btn" onclick="selectWord(this)">Who</button><button class="word-choice-btn" onclick="selectWord(this)">Where</button></span> did you meet yesterday? — <i>I met Ben and Kyle.</i></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-ws1')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-ws1')">Try again</button>
+      </div>
+    </div>
+    <div class="card xtra" id="ex-ws2" data-xtra="Standard">
+      <div class="exercise-label">Choose</div>
+      <h3>Choose the correct options to complete Jack's email.</h3>
+      <div class="article-intro">
+        <p><b>Hi Callum,</b></p>
+        <p>Thanks for your email! <span class="word-choice" id="em1" data-answer="When"><button class="word-choice-btn" onclick="selectWord(this)">When</button><button class="word-choice-btn" onclick="selectWord(this)">What</button></span> did you return from the Canary Islands? Did you <span class="word-choice" id="em2" data-answer="have"><button class="word-choice-btn" onclick="selectWord(this)">have</button><button class="word-choice-btn" onclick="selectWord(this)">had</button></span> a great time there? <span class="word-choice" id="em3" data-answer="Where"><button class="word-choice-btn" onclick="selectWord(this)">Who</button><button class="word-choice-btn" onclick="selectWord(this)">Where</button></span> did you stay? What <span class="word-choice" id="em4" data-answer="did you"><button class="word-choice-btn" onclick="selectWord(this)">you did</button><button class="word-choice-btn" onclick="selectWord(this)">did you</button></span> do? <span class="word-choice" id="em5" data-answer="Did you spend"><button class="word-choice-btn" onclick="selectWord(this)">Did you spend</button><button class="word-choice-btn" onclick="selectWord(this)">You spent</button></span> all day on the beach? <span class="word-choice" id="em6" data-answer="Did you swim"><button class="word-choice-btn" onclick="selectWord(this)">Did you swam</button><button class="word-choice-btn" onclick="selectWord(this)">Did you swim</button></span> in the sea sometimes? <span class="word-choice" id="em7" data-answer="Did I tell"><button class="word-choice-btn" onclick="selectWord(this)">Do I tell</button><button class="word-choice-btn" onclick="selectWord(this)">Did I tell</button></span> you about my uncle Ted? He lives in Tenerife! He looks like a surfer. Did you <span class="word-choice" id="em8" data-answer="see"><button class="word-choice-btn" onclick="selectWord(this)">see</button><button class="word-choice-btn" onclick="selectWord(this)">saw</button></span> him? Hah, hah!</p>
+        <p>See you later,<br>Jack</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-ws2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-ws2')">Try again</button>
+      </div>
+    </div>
+    <div class="card xtra" id="ex-ws3" data-xtra="Standard">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Correct the <u>underlined</u> mistakes. Write the correct word(s).</h3>
+      <p class="gap-line"><span class="num">1.</span> <u>Where</u> did you feel this morning? → <input class="blank" id="mi1" data-answer="how|how?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">2.</span> When did the train <u>arrived</u>? → <input class="blank" id="mi2" data-answer="arrive|arrive?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> <u>You did</u> meet any nice people? → <input class="blank" id="mi3" data-answer="did you|did you?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> When <u>do</u> the film finish last night? → <input class="blank" id="mi4" data-answer="did|did?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> <u>Nathan gave</u> the right answer? → <input class="blank" id="mi5" data-answer="did nathan give|did nathan give?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">6.</span> Did your friends <u>waited</u> for you? → <input class="blank" id="mi6" data-answer="wait|wait?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">7.</span> What <u>do you did</u> last night? → <input class="blank" id="mi7" data-answer="did you do|did you do?" placeholder="?"></p>
+      <p class="gap-line"><span class="num">8.</span> Where did Paul <u>went</u> last weekend? → <input class="blank" id="mi8" data-answer="go|go?" placeholder="?"></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-ws3')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-ws3')">Try again</button>
+      </div>
+    </div>
+    <div class="card xtra" id="ex-ws4" data-xtra="Extension">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Challenge! Write questions for the <u>underlined</u> words.</h3>
+      <p class="gap-line" style="margin-top:12px"><span class="num">1.</span> I went to <u>the cinema</u>.</p>
+      <input class="blank line-write" id="ex1" data-answer="where did you go|where did you go?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">2.</span> Mike met <u>his uncle</u>.</p>
+      <input class="blank line-write" id="ex2" data-answer="who did mike meet|who did mike meet?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">3.</span> We had <u>salmon</u> for lunch.</p>
+      <input class="blank line-write" id="ex3" data-answer="what did you have for lunch|what did you have for lunch?|what did you eat for lunch|what did you eat for lunch?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">4.</span> These jeans cost <u>50 euros</u>.</p>
+      <input class="blank line-write" id="ex4" data-answer="how much did these jeans cost|how much did these jeans cost?|how much did those jeans cost|how much did those jeans cost?|how much did the jeans cost|how much did the jeans cost?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">5.</span> Joe and his friends went to Seville <u>by train</u>.</p>
+      <input class="blank line-write" id="ex5" data-answer="how did joe and his friends go to seville|how did joe and his friends go to seville?|how did joe and his friends travel to seville|how did joe and his friends travel to seville?|how did joe and his friends get to seville|how did joe and his friends get to seville?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">6.</span> The match started <u>at ten o'clock</u>.</p>
+      <input class="blank line-write" id="ex6" data-answer="when did the match start|when did the match start?|what time did the match start|what time did the match start?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">7.</span> I arrived late <u>because I missed the bus</u>.</p>
+      <input class="blank line-write" id="ex7" data-answer="why did you arrive late|why did you arrive late?" placeholder="?">
+      <p class="gap-line" style="margin-top:12px"><span class="num">8.</span> We spent <u>two hours</u> at the theme park.</p>
+      <input class="blank line-write" id="ex8" data-answer="how long did you spend at the theme park|how long did you spend at the theme park?|how many hours did you spend at the theme park|how many hours did you spend at the theme park?" placeholder="?">
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-ws4')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-ws4')">Try again</button>
       </div>
     </div>
   </section>
@@ -391,29 +889,58 @@
   </div>
 
 </div><!-- /wrap -->
-</div><!-- /part-grammar -->
+</div><!-- /part-wh -->
 
 <!-- ═════════════════════════════════════════════════════════════
-     PART 2 — SPEAKING: LOSING THINGS (SB p.100)
+     PART 4 — SPEAKING: LOSING THINGS
+     Teacher's Book p.102 = Student's Book p.100
 ═════════════════════════════════════════════════════════════ -->
 <div class="lesson-part" id="part-speak">
 <nav class="chips">
   <div class="wrap">
-    <a href="#t1">1 · Billy's bus pass</a>
-    <a href="#t2">2 · Useful language</a>
-    <a href="#t3">3 · Everyday English</a>
-    <a href="#t4">4 · My conversation</a>
-    <a href="#t5">5 · Finish</a>
+    <a href="#k1">1 · Warmer</a>
+    <a href="#k2">2 · Billy's bus pass</a>
+    <a href="#k3">3 · Useful language</a>
+    <a href="#k4">4 · Everyday English</a>
+    <a href="#k5">5 · My conversation</a>
+    <a href="#k6">★ Mike's sunglasses</a>
+    <a href="#k7">★ Flipped class</a>
+    <a href="#k8">6 · Finish</a>
     <a href="#part-homework" onclick="showPart('part-homework');window.scrollTo(0,0)">Homework ↗</a>
   </div>
 </nav>
 
 <div class="wrap">
 
-  <!-- STEP 1+2 — SB p.100, tasks 1–2, Audio 8.10 -->
-  <section class="step" id="t1">
+  <section class="step" id="k1">
     <div class="step-head">
       <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Warmer · Teacher's Book p.102</div>
+        <h2>Oh no! I lost my keys … again!</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking &amp; Writing</div>
+      <img class="media-img" src="images/unit8-p98-keys.jpg" alt="Two keys on a key ring" style="max-width:260px;display:block;margin:0 auto 10px">
+      <h3>Your teacher can't find their keys. Help! Write three questions to help your teacher find them.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span><b>Are they in your bag?</b> · <b>Did you have them this morning?</b></span></div>
+      <input type="text" class="blank line-write" id="kq1" placeholder="Are they …?" style="margin-top:12px">
+      <input type="text" class="blank line-write" id="kq2" placeholder="Did you …?" style="margin-top:12px">
+      <input type="text" class="blank line-write" id="kq3" placeholder="Where did you …?" style="margin-top:12px">
+    </div>
+    <div class="speak-prompt">
+      <span class="sp-icon" aria-hidden="true">💬</span>
+      <div>
+        <div class="sp-label">Talk to your teacher</div>
+        <p class="sp-q">Ask your questions. Where were the keys in the end? 🔑</p>
+      </div>
+    </div>
+  </section>
+
+    <section class="step" id="k2">
+    <div class="step-head">
+      <div class="step-num">2</div>
       <div>
         <div class="step-meta">Speaking · Audio 8.10</div>
         <h2>Where is Billy's bus pass?</h2>
@@ -436,9 +963,9 @@
         </audio>
       </div>
       <div class="mc-options" data-correct="c">
-        <label class="mc-option"><input type="radio" name="mc5" value="a"><span class="mc-bullet">A</span> on the bus</label>
-        <label class="mc-option"><input type="radio" name="mc5" value="b"><span class="mc-bullet">B</span> at home</label>
-        <label class="mc-option"><input type="radio" name="mc5" value="c"><span class="mc-bullet">C</span> in his bag, next to yesterday's lunch</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="a"><span class="mc-bullet">A</span> on the bus</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="b"><span class="mc-bullet">B</span> at home</label>
+        <label class="mc-option"><input type="radio" name="mc12" value="c"><span class="mc-bullet">C</span> in his bag, next to yesterday's lunch</label>
       </div>
       <div class="btn-row">
         <button class="btn-primary" onclick="checkMC('ex-billy-where')">Check ✓</button>
@@ -446,10 +973,9 @@
       </div>
     </div>
   </section>
-
-  <section class="step" id="t2">
+  <section class="step" id="k3">
     <div class="step-head">
-      <div class="step-num">2</div>
+      <div class="step-num">3</div>
       <div>
         <div class="step-meta">Speaking · Useful language · Audio 8.10</div>
         <h2>Complete the conversation</h2>
@@ -490,14 +1016,16 @@
     </div>
 
     <div class="tip">
+      You can change the questions for other situations: <i>Did you have it when you <b>got home</b> / <b>left the house</b> / <b>arrived at the park</b>?</i> · <i>Did you put it in your <b>pocket</b> / <b>wallet</b>?</i>
+    </div>
+
+    <div class="tip">
       Two kinds of questions: <b>Wh-</b> questions want information (<i><b>When</b> did you last have it?</i> — <i>This morning.</i>). <b>Yes/No</b> questions start with <b>Did</b> (<i><b>Did</b> you put it in your bag?</i> — <i>Yes, I did. / No, I didn't.</i>).
     </div>
   </section>
-
-  <!-- STEP 3 — SB p.100, task 3, Video 8.4 -->
-  <section class="step" id="t3">
+    <section class="step" id="k4">
     <div class="step-head">
-      <div class="step-num">3</div>
+      <div class="step-num">4</div>
       <div>
         <div class="step-meta">Everyday English · Video 8.4</div>
         <h2>Don't panic! Calm down. Gross! Let's think.</h2>
@@ -521,6 +1049,21 @@
         <figure><div class="emo" aria-hidden="true">🤔🔑</div><figcaption><b>Let's think.</b>we need time to think about it</figcaption></figure>
       </div>
       <p class="credits">Photos: shark – Terry Goss (CC BY 2.5); black banana – TwoWings (public domain). Wikimedia Commons.</p>
+    </div>
+
+    <div class="card" id="ex-odd">
+      <div class="exercise-label">Choose</div>
+      <h3>One phrase means something different from the others. Which one?</h3>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc13" value="a"><span class="mc-bullet">A</span> Don't panic!</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="b"><span class="mc-bullet">B</span> Calm down.</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="c"><span class="mc-bullet">C</span> Gross! (= that's disgusting!)</label>
+        <label class="mc-option"><input type="radio" name="mc13" value="d"><span class="mc-bullet">D</span> Let's think.</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-odd')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-odd')">Try again</button>
+      </div>
     </div>
 
     <div class="card" id="ex-ee">
@@ -561,11 +1104,9 @@
       </div>
     </div>
   </section>
-
-  <!-- STEP 4 — SB p.100, Plan / Speak / Check, tasks 5–7 -->
-  <section class="step" id="t4">
+    <section class="step" id="k5">
     <div class="step-head">
-      <div class="step-num">4</div>
+      <div class="step-num">5</div>
       <div>
         <div class="step-meta">Plan · Speak · Check</div>
         <h2>My “lost it!” conversation</h2>
@@ -602,6 +1143,17 @@
     </div>
 
     <div class="card">
+      <div class="exercise-label">Check · Task 7</div>
+      <h3>Now listen to your teacher's “lost it!” conversation and complete the notes.</h3>
+      <p class="gap-line">What did they lose? <input type="text" class="blank line-write" id="ck1" placeholder="They lost …"></p>
+      <p class="gap-line">Did they find it? <input type="text" class="blank line-write" id="ck2" placeholder="Yes, they did. / No, they didn't."></p>
+      <p class="gap-line">If so, where? <input type="text" class="blank line-write" id="ck3" placeholder="It was …"></p>
+    </div>
+    <div class="tip">
+      Make it funny if you want! You can lose your glasses when you're wearing them 🤓, or lose your phone while you're talking on it 📱. You can record your conversation on a phone. Listen, and record it again if you want to make it better.
+    </div>
+
+    <div class="card">
       <div class="exercise-label">Explore it!</div>
       <img class="media-img" src="images/unit8-lost-property-office.jpg" alt="The Transport for London Lost Property Office on Baker Street" style="max-width:460px;display:block;margin:0 auto 10px">
       <h3>This is the <b>Lost Property Office</b> in London. People go here to find things they lost on buses, trains and the Underground. What do you think people lose most often? Write three guesses.</h3>
@@ -609,11 +1161,72 @@
       <p class="credits">Photo: Andy F, TfL lost property office on Baker Street (CC BY-SA 2.0), Wikimedia Commons.</p>
     </div>
   </section>
-
-  <!-- STEP 5 — Finish -->
-  <section class="step" id="t5">
+  <section class="step xtra" id="k6" data-xtra="Communication worksheet">
     <div class="step-head">
-      <div class="step-num">5</div>
+      <div class="step-num">+</div>
+      <div>
+        <div class="step-meta">Communication worksheet · Unit 8</div>
+        <h2>Where are Mike's sunglasses?</h2>
+      </div>
+    </div>
+    <div class="pic-row" style="max-width:380px;margin:0 auto 12px">
+      <figure><img src="images/unit8-sunglasses-on-head.jpg" alt="A young man with sunglasses on top of his head" style="height:220px"><figcaption>Mike can't find his sunglasses!</figcaption></figure>
+    </div>
+    <div class="card" id="ex-mike">
+      <div class="exercise-label">Speaking · Student A</div>
+      <h3>Mike didn't leave his sunglasses in the places marked ✗. Ask your teacher about the other places. Choose <b>Yes</b> or <b>No</b> from their answer.</h3>
+      <div class="example-row"><span class="ex-tag">Ask</span> <span><b>Did Mike leave his sunglasses in the cinema?</b> — <i>No, he didn't.</i></span></div>
+      <div class="tf"><span class="txt">1. in the bowling alley</span><span class="given">✗ not here</span></div>
+      <div class="tf"><span class="txt">2. in the cinema</span><span class="word-choice" id="mk2" data-answer="No"><button class="word-choice-btn" onclick="selectWord(this)">Yes</button><button class="word-choice-btn" onclick="selectWord(this)">No</button></span></div>
+      <div class="tf"><span class="txt">3. at the swimming pool</span><span class="word-choice" id="mk3" data-answer="No"><button class="word-choice-btn" onclick="selectWord(this)">Yes</button><button class="word-choice-btn" onclick="selectWord(this)">No</button></span></div>
+      <div class="tf"><span class="txt">4. in the park</span><span class="given">✗ not here</span></div>
+      <div class="tf"><span class="txt">5. in the classroom</span><span class="word-choice" id="mk5" data-answer="No"><button class="word-choice-btn" onclick="selectWord(this)">Yes</button><button class="word-choice-btn" onclick="selectWord(this)">No</button></span></div>
+      <div class="tf"><span class="txt">6. in his jacket</span><span class="word-choice" id="mk6" data-answer="Yes"><button class="word-choice-btn" onclick="selectWord(this)">Yes</button><button class="word-choice-btn" onclick="selectWord(this)">No</button></span></div>
+      <p class="gap-line" style="margin-top:14px">Where did Mike leave his sunglasses? → <input class="blank" id="mk7" data-answer="in his jacket|his jacket|jacket|in his jacket." placeholder="in his …"></p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkWords('ex-mike');checkBlanks('ex-mike')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWords('ex-mike');resetBlanks('ex-mike')">Try again</button>
+      </div>
+      <details class="teacher-card" style="margin-top:12px">
+        <summary>Teacher's card (Student B)</summary>
+        <p>Places marked ✗ on Student B's card: <b>in the cinema</b>, <b>at the swimming pool</b>, <b>in the classroom</b>. Answer: Mike left his sunglasses <b>in his jacket</b>.</p>
+      </details>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Speaking · New conversation</div>
+      <h3>Now practise a new conversation. You start: <i>“I can't find my keys.”</i> Answer your teacher's questions.</h3>
+      <p class="frame">Teacher: <i>Did you have them when you got to school?</i> · <i>What did you do with them after that?</i> · <i>When did you last use them?</i></p>
+      <textarea class="free-write" id="fw-keys" placeholder="I can't find my keys! …" rows="4"></textarea>
+      <div class="char-count" id="cc-fw-keys">0 characters</div>
+    </div>
+  </section>
+
+  <section class="step xtra" id="k7" data-xtra="Flipped class">
+    <div class="step-head">
+      <div class="step-num">+</div>
+      <div>
+        <div class="step-meta">Flipped class · get ready for Student's Book p.101</div>
+        <h2>Mind map: a bad day</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Mind map</div>
+      <h3>Think about a bad day you had recently. Make notes. You will use them in the next lesson to write a blog post.</h3>
+      <div class="mind-map">
+        <div class="mm-centre">My bad day 😩</div>
+        <label>When was it?<input type="text" class="blank" id="mm1" placeholder="last Saturday …"></label>
+        <label>Where were you?<input type="text" class="blank" id="mm2" placeholder="at the shopping centre …"></label>
+        <label>Who was with you?<input type="text" class="blank" id="mm3" placeholder="my family …"></label>
+        <label>What went wrong?<input type="text" class="blank" id="mm4" placeholder="I lost my … / it rained …"></label>
+        <label>What did you do?<input type="text" class="blank" id="mm5" placeholder="We went back home …"></label>
+        <label>How did you feel?<input type="text" class="blank" id="mm6" placeholder="angry / tired / sad …"></label>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" id="k8">
+    <div class="step-head">
+      <div class="step-num">6</div>
       <div>
         <div class="step-meta">Finish</div>
         <h2>Nice work</h2>
@@ -622,10 +1235,13 @@
     <div class="card">
       <h3>Now I...</h3>
       <div class="reflect-list">
-        <label class="reflect-item"><input type="checkbox" id="rf1"><span class="check-box"></span><span class="reflect-text">can ask past simple <i>Wh-</i> questions: <i>Where did you go?</i></span></label>
-        <label class="reflect-item"><input type="checkbox" id="rf2"><span class="check-box"></span><span class="reflect-text">know that after <i>did</i> the verb is in the base form (<i>go</i>, not <i>went</i>)</span></label>
-        <label class="reflect-item"><input type="checkbox" id="rf3"><span class="check-box"></span><span class="reflect-text">can help a friend who lost something</span></label>
-        <label class="reflect-item"><input type="checkbox" id="rf4"><span class="check-box"></span><span class="reflect-text">can use <i>Don't panic! Calm down. Gross! Let's think.</i></span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf1"><span class="check-box"></span><span class="reflect-text">can name twelve personal possessions</span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf2"><span class="check-box"></span><span class="reflect-text">can say why I used something: <i>I used it <b>to open</b> the door.</i></span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf3"><span class="check-box"></span><span class="reflect-text">can use photos to predict what I'm going to hear</span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf4"><span class="check-box"></span><span class="reflect-text">can ask past simple <i>Wh-</i> questions: <i>Where did you go?</i></span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf5"><span class="check-box"></span><span class="reflect-text">know that after <i>did</i> the verb is in the base form (<i>go</i>, not <i>went</i>)</span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf6"><span class="check-box"></span><span class="reflect-text">can help a friend who lost something</span></label>
+        <label class="reflect-item"><input type="checkbox" id="rf7"><span class="check-box"></span><span class="reflect-text">can use <i>Don't panic! Calm down. Gross! Let's think.</i></span></label>
       </div>
       <div class="btn-row">
         <button class="btn-accent" onclick="showPart('part-homework');window.scrollTo(0,0)">Go to homework →</button>
@@ -637,15 +1253,19 @@
 </div><!-- /part-speak -->
 
 <!-- ═════════════════════════════════════════════════════════════
-     HOMEWORK (Workbook p.68)
+     HOMEWORK — Workbook p.67 (TB p.100), Workbook p.68 + a text (TB p.101)
+     Every task has a "Hide task" button (lessons.js, body[data-hide-tools])
 ═════════════════════════════════════════════════════════════ -->
 <div class="lesson-part" id="part-homework">
 <nav class="chips">
   <div class="wrap">
-    <a href="#h1">1 · Question words</a>
-    <a href="#h2">2 · Write and match</a>
-    <a href="#h3">3 · Ana's baseball match</a>
-    <a href="#h4">4 · An event</a>
+    <a href="#h1">1 · Possessions</a>
+    <a href="#h2">2 · Sabina's tickets</a>
+    <a href="#h3">3 · Question words</a>
+    <a href="#h4">4 · Write and match</a>
+    <a href="#h5">5 · Ana's match</a>
+    <a href="#h6">6 · An event</a>
+    <a href="#h7">7 · A famous person</a>
   </div>
 </nav>
 
@@ -654,6 +1274,112 @@
   <section class="step" id="h1">
     <div class="step-head">
       <div class="step-num">1</div>
+      <div>
+        <div class="step-meta">Homework · Workbook p.67, tasks 1–2 (Teacher's Book p.100)</div>
+        <h2>Personal possessions</h2>
+      </div>
+    </div>
+    <div class="card" id="ex-hw6">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Complete the definitions with the words in the box.</h3>
+      <div class="word-bank-ref">
+        <span onclick="this.classList.toggle('crossed')">bus pass</span><span onclick="this.classList.toggle('crossed')">camera</span><span class="crossed" onclick="this.classList.toggle('crossed')">headphones</span><span onclick="this.classList.toggle('crossed')">ID card</span><span onclick="this.classList.toggle('crossed')">keys</span><span onclick="this.classList.toggle('crossed')">money</span><span onclick="this.classList.toggle('crossed')">passport</span><span onclick="this.classList.toggle('crossed')">phone</span><span onclick="this.classList.toggle('crossed')">portable charger</span>
+      </div>
+      <p style="font-weight:800;margin:10px 0 4px">We use …</p>
+      <p class="gap-line"><span class="num">1.</span> <span class="given">headphones</span> to listen to music.</p>
+      <p class="gap-line"><span class="num">2.</span> our <input class="blank" id="df2a" data-answer="passport|id card" placeholder="?"> and <input class="blank" id="df2b" data-answer="id card|passport" placeholder="?"> to show who we are.</p>
+      <p class="gap-line"><span class="num">3.</span> <input class="blank" id="df3" data-answer="money" placeholder="?"> to buy things.</p>
+      <p class="gap-line"><span class="num">4.</span> <input class="blank" id="df4" data-answer="keys" placeholder="?"> to open a door.</p>
+      <p class="gap-line"><span class="num">5.</span> a <input class="blank" id="df5" data-answer="bus pass" placeholder="?"> to travel on public transport.</p>
+      <p class="gap-line"><span class="num">6.</span> a <input class="blank" id="df6" data-answer="phone" placeholder="?"> to text or talk to someone.</p>
+      <p class="gap-line"><span class="num">7.</span> a <input class="blank" id="df7" data-answer="camera" placeholder="?"> to take photos or make videos.</p>
+      <p class="gap-line"><span class="num">8.</span> a <input class="blank" id="df8" data-answer="portable charger" placeholder="?"> to keep our phone, tablet or laptop working.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw6')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw6')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-blog">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>A bad day! Complete the blog post with words from the box above.</h3>
+      <img class="media-img" src="images/unit8-wb67-objects.jpg" alt="A camera, a phone, keys and headphones" style="max-width:380px;display:block;margin:0 auto 10px">
+      <div class="article-intro">
+        <p>I had a bad day on Tuesday. I couldn't take the bus home because I couldn't find my <span class="given">bus pass</span>. Then I couldn't get into our flat because I didn't have my
+          <input class="blank" id="bl2" data-answer="keys" placeholder="2">. I used my
+          <input class="blank" id="bl3" data-answer="phone" placeholder="3"> to text my mum, but she was at the doctor's! I went to the library to do some homework on my laptop, but it had no battery and the
+          <input class="blank" id="bl4" data-answer="portable charger|charger" placeholder="4"> was at home. I had some
+          <input class="blank" id="bl5" data-answer="money" placeholder="5"> in my pocket, so I bought a drink at the café.</p>
+        <p>My sister loses things, too. Last July, she lost her
+          <input class="blank" id="bl6" data-answer="camera" placeholder="6"> on holiday and couldn't take any photos. Then she left her
+          <input class="blank" id="bl7" data-answer="headphones" placeholder="7"> on a bus, so she couldn't listen to music on her phone. What a family!</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-blog')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-blog')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" id="h2">
+    <div class="step-head">
+      <div class="step-num">2</div>
+      <div>
+        <div class="step-meta">Homework · Workbook p.67, tasks 3–5 · Audio</div>
+        <h2>Sabina's lost tickets</h2>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-sab1">
+      <div class="exercise-label">Listen</div>
+      <img class="media-img" src="images/unit8-wb67-sabina.jpg" alt="A birthday card, two concert tickets and a grey hoodie" style="max-width:360px;display:block;margin:0 auto 10px">
+      <h3>Look at the photos and guess. Then listen to the radio interview and check.</h3>
+      <div class="audio-wrap">
+        <audio controls>
+          <source src="audio/unit8-wb67-track1.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </div>
+      <p style="font-weight:700;margin:14px 0 4px">1. What did Sabina lose?</p>
+      <div class="mc-options" data-correct="b">
+        <label class="mc-option"><input type="radio" name="mc6" value="a"><span class="mc-bullet">A</span> a birthday card</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="b"><span class="mc-bullet">B</span> two concert tickets</label>
+        <label class="mc-option"><input type="radio" name="mc6" value="c"><span class="mc-bullet">C</span> her hoodie</label>
+      </div>
+      <p style="font-weight:700;margin:14px 0 4px">2. Where did she find them?</p>
+      <div class="mc-options" data-correct="c">
+        <label class="mc-option"><input type="radio" name="mc7" value="a"><span class="mc-bullet">A</span> in the envelope</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="b"><span class="mc-bullet">B</span> in the bin</label>
+        <label class="mc-option"><input type="radio" name="mc7" value="c"><span class="mc-bullet">C</span> in the pocket of her hoodie</label>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkMC('ex-hw-sab1')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetMC('ex-hw-sab1')">Try again</button>
+      </div>
+    </div>
+
+    <div class="card" id="ex-hw-sab2">
+      <div class="exercise-label">Fill in the Blanks</div>
+      <h3>Listen again. There is one mistake in each sentence. Write the correct word.</h3>
+      <div class="example-row"><span class="ex-tag">Example</span> <span>The tickets <s>weren't</s> Sabina's birthday present. → <b>were</b></span></div>
+      <p class="gap-line" style="margin-top:14px"><span class="num">2.</span> Sabina asked her <u>mum</u> for help. → her <input class="blank" id="sb2" data-answer="best friend|friend" placeholder="?"></p>
+      <p class="gap-line"><span class="num">3.</span> Sabina's <u>friend</u> put the envelope in the bin. → <input class="blank" id="sb3" data-answer="sabina|she" placeholder="?"></p>
+      <p class="gap-line"><span class="num">4.</span> Sabina's hoodie <u>wasn't</u> in her room. → <input class="blank" id="sb4" data-answer="was" placeholder="?"></p>
+      <p class="gap-line"><span class="num">5.</span> She <u>didn't</u> go to the concert. → <input class="blank" id="sb5" data-answer="did|went" placeholder="?"></p>
+      <h3 style="margin-top:18px">Complete the sentences.</h3>
+      <p class="gap-line"><span class="num">1.</span> The radio programme today is about things that are <input class="blank" id="sc1" data-answer="lost and found" placeholder="? and ?">.</p>
+      <p class="gap-line"><span class="num">2.</span> Sabina's best friend never <input class="blank" id="sc2" data-answer="loses things|loses anything" placeholder="?">.</p>
+      <p class="gap-line"><span class="num">3.</span> The questions helped Sabina <input class="blank" id="sc3" data-answer="remember" placeholder="?">.</p>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="checkBlanks('ex-hw-sab2')">Check ✓</button>
+        <button class="btn-ghost" onclick="resetBlanks('ex-hw-sab2')">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" id="h3">
+    <div class="step-head">
+      <div class="step-num">3</div>
       <div>
         <div class="step-meta">Homework · Workbook p.68, task 1</div>
         <h2>Question words</h2>
@@ -684,10 +1410,9 @@
       </div>
     </div>
   </section>
-
-  <section class="step" id="h2">
+  <section class="step" id="h4">
     <div class="step-head">
-      <div class="step-num">2</div>
+      <div class="step-num">4</div>
       <div>
         <div class="step-meta">Homework · Workbook p.68, task 2</div>
         <h2>Write the questions, then match</h2>
@@ -732,10 +1457,9 @@
       </div>
     </div>
   </section>
-
-  <section class="step" id="h3">
+  <section class="step" id="h5">
     <div class="step-head">
-      <div class="step-num">3</div>
+      <div class="step-num">5</div>
       <div>
         <div class="step-meta">Homework · Workbook p.68, task 3</div>
         <h2>Ana's baseball match</h2>
@@ -767,10 +1491,9 @@
     </div>
     <div class="tip">Look at the verb in the answer and change it back: <i>I <b>sat</b></i> → <i>did you <b>sit</b></i> · <i>I <b>ate</b></i> → <i>did you <b>eat</b></i> · <i>we <b>got</b> home</i> → <i>did you <b>get</b> home</i>.</div>
   </section>
-
-  <section class="step" id="h4">
+  <section class="step" id="h6">
     <div class="step-head">
-      <div class="step-num">4</div>
+      <div class="step-num">6</div>
       <div>
         <div class="step-meta">Homework · Workbook p.68, task 4</div>
         <h2>An interesting event</h2>
@@ -791,9 +1514,31 @@
       <div class="char-count" id="cc-fw-event">0 characters</div>
     </div>
   </section>
+  <section class="step" id="h7">
+    <div class="step-head">
+      <div class="step-num">7</div>
+      <div>
+        <div class="step-meta">Homework · Teacher's Book p.101</div>
+        <h2>A famous person from the past</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="exercise-label">Free Writing</div>
+      <h3>Write a text of about <b>50 words</b> about a famous person from the past. Use the past simple.</h3>
+      <div class="pic-row">
+        <figure><img src="images/unit8-wb66-shakespeare.jpg" alt="A portrait of William Shakespeare" style="object-fit:contain;background:#fff"><figcaption>William Shakespeare</figcaption></figure>
+        <figure><img src="images/unit8-web-curie.jpg" alt="A black and white photo of Marie Curie" style="object-fit:contain;background:#fff"><figcaption>Marie Curie</figcaption></figure>
+        <figure><img src="images/unit8-web-monalisa.jpg" alt="The Mona Lisa painting" style="object-fit:contain;background:#fff"><figcaption>Leonardo da Vinci</figcaption></figure>
+      </div>
+      <p class="frame"><b>Name</b> was a famous … from … . He/She lived in … (when?). He/She <b>wrote</b> / <b>painted</b> / <b>discovered</b> / <b>won</b> … . People remember him/her because … .</p>
+      <textarea class="free-write" id="fw-famous" placeholder="Marie Curie was a famous scientist. She lived in …" rows="6"></textarea>
+      <div class="char-count" id="cc-fw-famous">0 characters</div>
+      <div class="char-count" id="wc-fw-famous">0 words</div>
+    </div>
+  </section>
 
   <div class="btn-row" style="justify-content:flex-start;margin:10px 0 30px">
-    <button class="btn-ghost" onclick="showPart('part-grammar');window.scrollTo(0,0)">← Back to the lesson</button>
+    <button class="btn-ghost" onclick="showPart('part-vocab');window.scrollTo(0,0)">← Back to the lesson</button>
   </div>
 
 </div><!-- /wrap -->
@@ -807,6 +1552,15 @@
   </div>
 </div>
 
+<script>
+function sayWord(w){ new Audio('audio/words/' + w + '.m4a').play().catch(function(){}); }
+document.addEventListener('DOMContentLoaded', function(){
+  var t = document.getElementById('fw-famous'), o = document.getElementById('wc-fw-famous');
+  if (!t || !o) return;
+  var upd = function(){ var n = (t.value.trim().match(/\S+/g) || []).length; o.textContent = n + (n === 1 ? ' word' : ' words') + ' (aim: about 50)'; };
+  t.addEventListener('input', upd); setTimeout(upd, 0);
+});
+</script>
 <script src="../assets/sync.js"></script>
 <script src="../assets/lessons.js"></script>
 <script src="../assets/dictionary.js"></script>

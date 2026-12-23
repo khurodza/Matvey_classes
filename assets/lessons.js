@@ -356,20 +356,21 @@ function setupCrossword() {
    how many are answered / correct so far.
    ============================================================ */
 function updateScoreBar() {
+  applyHiding();
   const bar = document.getElementById('scoreBar');
   if (!bar) return;
 
   let total = 0, done = 0, correct = 0;
 
   document.querySelectorAll('.blank[data-answer]').forEach(inp => {
-    if (inp.closest('[data-extra]:not(.unlocked)')) return;   // hidden from the student
+    if (inp.closest('[data-extra]:not(.unlocked)') || isHiddenBlock(inp)) return;   // hidden from the student
     total++;
     if (inp.value.trim()) done++;
     if (inp.classList.contains('correct')) correct++;
   });
 
   document.querySelectorAll('.mc-options[data-correct]').forEach(group => {
-    if (group.closest('[data-extra]:not(.unlocked)')) return;   // hidden from the student
+    if (group.closest('[data-extra]:not(.unlocked)') || isHiddenBlock(group)) return;   // hidden from the student
     total++;
     const selected = group.querySelector('.mc-option.selected');
     if (selected) done++;
@@ -581,7 +582,139 @@ function restoreRate() {
 /* ============================================================
    INIT — runs on every lesson page
    ============================================================ */
+
+/* ============================================================
+   HIDE EXTRAS AND HOMEWORK TASKS
+   Turn it on with <body data-hide-tools>. Then:
+   • every block with class "xtra" (a section.step or a .card,
+     give it an id) gets a "★ Extra" label and a Hide button;
+   • every section.step in #part-homework gets a "Hide task" button;
+   • a "★ Extras" switch in the tab bar hides or shows all extras.
+   Where the choice is kept:
+   • normal page — on this device (localStorage "hidden-<page>"),
+     with "Show them again" at the bottom of the tab;
+   • teacher's live view (teacher.html, ?watch=) — in Firebase,
+     through the existing extras list (keys "hide-<id>" and
+     "hide-extras"), so the student's open page follows at once
+     and the student cannot show those again.
+   Hidden questions are left out of the score bar.
+   ============================================================ */
+const HIDE_KEY = 'hidden-' + LESSON_KEY;
+const HIDE_WATCH = new URLSearchParams(location.search).get('watch');
+const HIDE_PAGE = LESSON_KEY.replace(/^answers-/, '');
+let hideLocal = {}; try { hideLocal = JSON.parse(localStorage.getItem(HIDE_KEY)) || {}; } catch (e) {}
+let hideRemoteMap = null;                       // live view: the map teacher.html sends
+if (HIDE_WATCH && window.__watch && window.__watch.setExtras) {
+  const orig = window.__watch.setExtras;
+  window.__watch.setExtras = m => { hideRemoteMap = m || {}; orig(m); };
+}
+function hideRemote() {
+  if (HIDE_WATCH) return hideRemoteMap || {};
+  try { return JSON.parse(localStorage.getItem('extras-' + HIDE_PAGE)) || {}; } catch (e) { return {}; }
+}
+const hideOn = () => !!document.body && document.body.hasAttribute('data-hide-tools');
+function hideState(key) {                      // 'remote' / 'local' / ''
+  if (hideRemote()['hide-' + key]) return 'remote';
+  if (!HIDE_WATCH && hideLocal[key]) return 'local';
+  return '';
+}
+function isHiddenBlock(el) {
+  if (!hideOn()) return false;
+  const b = el.closest('[data-hide-key]');
+  if (b && hideState(b.dataset.hideKey)) return true;
+  const x = el.closest('.xtra');
+  return !!(x && hideState('extras'));
+}
+function setHidden(key, on) {
+  if (HIDE_WATCH) {
+    let t = null; try { t = window.parent.__teacher; } catch (e) {}
+    if (t && t.setExtra) t.setExtra('hide-' + key, on);
+    else toast('Reload the teacher page first');
+    return;
+  }
+  if (on) hideLocal[key] = 1; else delete hideLocal[key];
+  localStorage.setItem(HIDE_KEY, JSON.stringify(hideLocal));
+  updateScoreBar();
+}
+function initHiding() {
+  if (!hideOn()) return;
+  const blocks = [...document.querySelectorAll('.xtra'), ...document.querySelectorAll('#part-homework section.step')];
+  blocks.forEach((el, i) => {
+    if (el.dataset.hideKey) return;
+    el.dataset.hideKey = el.id || 'block-' + (i + 1);
+    const bar = document.createElement('div');
+    bar.className = 'hide-bar';
+    const isX = el.classList.contains('xtra');
+    bar.innerHTML = (isX ? '<span class="xtra-tag">★ Extra' + (el.dataset.xtra ? ' · ' + el.dataset.xtra : '') + '</span>' : '') +
+      '<span class="hide-note"></span><button type="button" class="hide-btn"></button>';
+    bar.querySelector('button').addEventListener('click', () => setHidden(el.dataset.hideKey, !hideState(el.dataset.hideKey)));
+    el.prepend(bar);
+  });
+  // ★ Extras switch in the tab bar
+  const tabs = document.querySelector('nav.parts .wrap');
+  if (tabs && document.querySelector('.xtra') && !document.getElementById('xtraSwitch')) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.id = 'xtraSwitch'; b.className = 'xtra-switch';
+    b.addEventListener('click', () => setHidden('extras', !hideState('extras')));
+    tabs.appendChild(b);
+  }
+  // "Show them again" line at the end of every tab
+  document.querySelectorAll('.lesson-part').forEach(part => {
+    const box = part.querySelector(':scope > .wrap') || part;
+    const line = document.createElement('div');
+    line.className = 'hide-restore';
+    line.innerHTML = '<span></span><button type="button">Show them again</button>';
+    line.querySelector('button').addEventListener('click', () => {
+      part.querySelectorAll('[data-hide-key]').forEach(el => delete hideLocal[el.dataset.hideKey]);
+      if (part.querySelector('.xtra')) delete hideLocal.extras;
+      localStorage.setItem(HIDE_KEY, JSON.stringify(hideLocal));
+      updateScoreBar();
+    });
+    box.appendChild(line);
+  });
+}
+function applyHiding() {
+  if (!hideOn() || !document.querySelector('[data-hide-key]')) return;
+  const allX = hideState('extras');
+  document.documentElement.classList.toggle('hide-watch', !!HIDE_WATCH);
+  document.querySelectorAll('[data-hide-key]').forEach(el => {
+    const st = hideState(el.dataset.hideKey) || (el.classList.contains('xtra') ? allX : '');
+    el.classList.toggle('user-hidden', !!st);
+    const note = el.querySelector(':scope > .hide-bar .hide-note'), btn = el.querySelector(':scope > .hide-bar .hide-btn');
+    const own = hideState(el.dataset.hideKey);
+    const isHw = !el.classList.contains('xtra');
+    if (note) note.textContent = st ? (HIDE_WATCH ? '🙈 Hidden from the student' : '🙈 Hidden') : '';
+    if (btn) {
+      btn.textContent = own ? (HIDE_WATCH ? 'Show to the student' : 'Show') : (isHw ? 'Hide task' : 'Hide');
+      btn.hidden = own === 'remote' && !HIDE_WATCH;
+    }
+  });
+  const sw = document.getElementById('xtraSwitch');
+  if (sw) {
+    sw.textContent = allX ? '★ Extras: hidden' : '★ Extras: shown';
+    sw.classList.toggle('off', !!allX);
+    sw.hidden = allX === 'remote' && !HIDE_WATCH;
+  }
+  // chips that point to hidden blocks
+  document.querySelectorAll('nav.chips a[href^="#"]').forEach(a => {
+    let t = null; try { t = document.querySelector(a.getAttribute('href')); } catch (e) {}
+    a.classList.toggle('user-hidden-chip', !!(t && t.closest('.user-hidden')));
+  });
+  // "n hidden · Show them again" — only for what this device hid
+  document.querySelectorAll('.lesson-part').forEach(part => {
+    const line = part.querySelector('.hide-restore');
+    if (!line) return;
+    const n = [...part.querySelectorAll('[data-hide-key].user-hidden')].filter(el => {
+      const st = hideState(el.dataset.hideKey) || (el.classList.contains('xtra') ? allX : '');
+      return st === 'local';
+    }).length;
+    line.hidden = HIDE_WATCH || !n;
+    line.querySelector('span').textContent = '🙈 ' + n + (n === 1 ? ' task is' : ' tasks are') + ' hidden on this tab.';
+  });
+}
+
 function initLesson() {
+  initHiding();
   initParts();
   setupBlanks();
   setupCrossword();

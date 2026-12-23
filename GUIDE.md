@@ -207,6 +207,26 @@ step numbering starting from 1. The open tab is remembered per lesson.
   with `lessons/lesson-NN.html#part-homework` instead of a separate
   `homework/homework-NN.html` file.
 
+### Extras and hiding tasks (Lesson 14 does this)
+
+Put `data-hide-tools` on `<body>` to switch it on. Then:
+
+- Give any extra block (a `section.step` or a `.card`) the class `xtra`,
+  an `id`, and optionally `data-xtra="Grammar tutor"` (shown on its label).
+  It gets a lilac **★ Extra** label and a **Hide** button. A **★ Extras**
+  switch is added to the tab bar to hide or show every extra at once.
+- Every `section.step` inside `#part-homework` gets a **Hide task** button.
+- On a normal page the choice is kept on that device, and the bottom of the
+  tab offers **Show them again**.
+- In the teacher's live view (teacher.html) the buttons write to Firebase
+  through the extras list (keys `hide-<id>` and `hide-extras`), so the
+  student's page follows at once and the student can't show them again.
+  (teacher.html's message then says "Opened for …": that is expected.)
+- Hidden questions are not counted in the score bar.
+
+This is different from `data-extra` (Lesson 9): `data-extra` blocks are
+hidden until the teacher opens them; `xtra` blocks are shown until hidden.
+
 ### Tap to underline (find the phrases in a text)
 
 ```html
