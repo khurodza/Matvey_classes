@@ -567,10 +567,67 @@
       return [...keys];
     }
 
+    // tasks without a field of their own (matching, underlining, word order, sorting …): draw the saved state
+    // on the open page. true = done, false = this one needs a reload, undefined = not one of these tasks
+    function applyTask(k, v) {
+      const on = (el, cls, yes) => el.classList.toggle(cls, yes);
+      let m = /^match-(.+)$/.exec(k), box = m && document.getElementById(m[1]);
+      if (box && box.querySelector('.match-item[data-pair]')) {
+        const pairs = new Set((Array.isArray(v) ? v : []).map(String));
+        box.querySelectorAll('.match-item').forEach(i => { const yes = pairs.has(i.dataset.pair); on(i, 'matched', yes); on(i, 'locked', yes); i.classList.remove('selected', 'shake'); });
+        const right = box.querySelector('.match-col[data-side="right"]');
+        if (right && box._origRight) box._origRight.forEach(i => right.appendChild(i));
+        if (typeof alignMatches === 'function') alignMatches(box);       // pairs side by side, where the site does that
+        const grid = box.querySelector('.match-grid[data-align]');       // Polina, lessons 5 and 6: the same, another way
+        if (grid && right && typeof alignPair === 'function') {
+          [...right.children].sort((x, y) => x.dataset.orig - y.dataset.orig).forEach(i => right.appendChild(i));
+          pairs.forEach(p => { const l = grid.querySelector('.match-col[data-side="left"] .match-item[data-pair="' + cssId(p) + '"]'), r = right.querySelector('.match-item[data-pair="' + cssId(p) + '"]'); if (l && r) alignPair(l, r); });
+        }
+        return true;
+      }
+      m = /^match_(.+)$/.exec(k); box = m && document.querySelector('.match-grid[data-match-id="' + cssId(m[1]) + '"]');
+      if (box) {                                                         // Ksyusha: a pair moves to the list above the columns
+        const wrap = box.parentElement, has = p => wrap.querySelector('.match-pair[data-match="' + cssId(p) + '"]') && !box.querySelector('.match-item[data-match="' + cssId(p) + '"]');
+        const list = (Array.isArray(v) ? v : []).map(String), list0 = ((shown || {})[k] || []).map(String);
+        if (list0.some(p => !list.includes(p)) || box.querySelector('.match-item.selected')) return false;
+        return list.every(p => { if (!has(p)) box.querySelectorAll('.match-item[data-match="' + cssId(p) + '"]').forEach(i => i.click()); return has(p); });
+      }
+      m = /^tap-(.+)-(\d+)$/.exec(k); box = m && document.getElementById(m[1]);
+      const tap = box && box.querySelectorAll('.tap')[+m[2]];
+      if (tap) { on(tap, 'ul', !!v); tap.classList.remove('correct', 'wrong'); return true; }
+      m = /^cross-.+-(\d+)-(\d+)$/.exec(k);
+      const word = m && document.querySelectorAll('.word-row')[+m[1]] && document.querySelectorAll('.word-row')[+m[1]].querySelectorAll('.key')[+m[2]];
+      if (word) { on(word, 'crossed', !!v); return true; }
+      m = /^(.+)-cells$/.exec(k); box = m && document.getElementById(m[1]);
+      if (box && box.matches('.ws-grid[data-rows]')) {
+        const set = new Set(String(v == null ? '' : v).split(','));
+        [...box.children].forEach((b, i) => on(b, 'on', set.has(String(i)))); return true;
+      }
+      box = document.getElementById(k);
+      if (!box) return undefined;
+      if (box.matches('.rate')) { box.querySelectorAll('.rate-btn').forEach(b => on(b, 'selected', b.dataset.v === String(v))); return true; }
+      if (box.matches('.wo-q') && box._start) {
+        const order = v ? String(v).split(',') : box._start.map((t, i) => i);
+        order.forEach(i => box._start[i] && box.appendChild(box._start[i])); box.classList.remove('correct', 'wrong'); return true;
+      }
+      const card = box.matches('.sc-bank') && box.closest('.card');
+      if (card && card._tiles) {
+        card._tiles.forEach((t, i) => {
+          const col = v && v[i] != null && card.querySelector('.sc-col[data-col="' + cssId(v[i]) + '"] .sc-drop'), to = col || box;
+          if (t.parentElement !== to) to.appendChild(t);
+          t.classList.remove('correct', 'wrong');
+        });
+        return true;
+      }
+      return undefined;
+    }
+
     // set one saved answer on the page the way the site itself restores it; false = unknown kind of answer
     function applyKey(k, v) {
       const val = v == null ? '' : v;
       if (k === 'activeTab' || k.startsWith('chk-')) return true;   // only which tab is open / that Check was pressed: nothing to show
+      const task = applyTask(k, v);
+      if (task !== undefined) return task;
       const fire = el => { el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };
       const el = document.getElementById(k);
       if (el) {
@@ -618,6 +675,7 @@
         for (const k of diff) if (!applyKey(k, next[k])) return false;
         shown = next;
         try { if (typeof data === 'object' && data) { Object.keys(data).forEach(k => delete data[k]); Object.assign(data, next); } } catch (e) {}   // the page's own copy
+        try { if (typeof updateScoreBar === 'function') updateScoreBar(); } catch (e) {}
         if (params.get('check') === '1') showRightWrong();
         return true;
       },

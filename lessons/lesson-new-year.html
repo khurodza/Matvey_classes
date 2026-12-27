@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Year special – The Missing Hours</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/newyear.css">
+</head>
+<body>
+<!-- New Year special lesson (a detective story). The page is built by assets/newyear.js from the story below.
+     Add ?teacher to the address to see the notes, the role cards and every scene.
+     day = the day of the class: all dates in the story follow it (last night = the day before). -->
+<script src="../assets/sync.js"></script>
+<script src="../assets/lessons.js"></script>
+<script src="../assets/newyear-art.js"></script>
+<script src="../assets/newyear.js"></script>
+<script>
+const CLASS_DAY = '2026-12-27';
+
+/* ---------------- evidence ---------------- */
+const today = () => NY.day(0), lastNight = () => NY.day(-1);
+const mini = (t, c) => () => `<i class="mini ${c || ''}">${t}</i>`;
+const EVIDENCE = [
+  { id: 'programme', at: 's1:0', name: 'Programme of the show', when: 'tonight', mini: mini('20:00', 'dark'),
+    html: () => `<div class="pp pp-show"><small>Town Square · ${today()}</small><h4>New Year Show</h4><ul><li><b>20:00</b>The Town Choir</li><li><b>20:20</b>The Great Marvin, magician</li><li><b>20:35</b>The Silver Skater, on the ice next to the stage <em>(Who is it? It’s a secret.)</em></li><li><b>20:50</b>DJ Frost</li><li><b>21:00</b>Countdown and fireworks</li></ul><p><b>Performers!</b> Please leave your costumes in the lockers behind the stage before 12:00 today.</p></div>` },
+  { id: 'pass', at: 's2:1', name: 'Max’s bus pass', when: 'from his jacket', mini: mini('17', 'blue'),
+    html: () => `<div class="pp pp-pass"><div><small>City Buses</small><b>Bus pass</b><span>Max Reed</span></div><table><caption>Last trips · ${lastNight()}</caption><tr><td>18:42</td><td><b>17</b></td><td>from Town Square</td></tr><tr><td>23:06</td><td><b>N4</b></td><td>from the Ice Rink</td></tr></table></div>` },
+  { id: 'ticket', at: 's2:1', name: 'Concert ticket', when: 'from his jacket', mini: mini('F24', 'pink'),
+    html: () => `<div class="pp pp-ticket"><div><small>Sports Centre · ${lastNight()}</small><h4>Loud Neighbours</h4><p>The Winter Concert</p></div><dl><dt>Start</dt><dd>19:00</dd><dt>End</dt><dd>21:00</dd><dt>Row</dt><dd>F</dd><dt>Seat</dt><dd>24</dd></dl></div>` },
+  { id: 'receipt', at: 's2:1', name: 'Café receipt', when: 'from his jacket', mini: mini('×3', 'white'),
+    html: () => `<div class="pp pp-receipt"><h4>MIDNIGHT CAFÉ</h4><p>12 Mill Street</p><p>${NY.day(-1, 'dots')} &nbsp; 21:24</p><hr><p class="r"><span>3 × coffee, LARGE</span><span>10.50</span></p><p class="r"><span>1 × leftover cake −50%</span><span>1.90</span></p><hr><p class="r"><b>TOTAL</b><b>12.40</b></p><p>Your waiter was Leo.<br>He was very happy to help you.</p></div>` },
+  { id: 'photo', at: 's3:1', name: 'Zoe’s photo', when: '20:34', mini: () => NYArt.concert(''), html: () => NYArt.concert(NY.day(-1, 'dots') + ' 20:34') },
+  { id: 'phone', at: 's4:2', name: 'Messages on Max’s phone', when: '21:41', mini: mini('21:41', 'dark'),
+    html: () => `<div class="pp pp-phone"><small>Rosa, ice rink · ${lastNight()}</small><p>Hi Max. The ice rink closes at ten. You can test your lights for the skater on our ice after that. Come to the side door and knock. <time>21:41</time></p><p class="me">OK! I had two coffees. I can hear colours. <time>21:43</time></p></div>` },
+  { id: 'cam1', at: 's5:1', name: 'Camera, side door', when: '22:47', mini: () => NYArt.camera('dan', ''), html: () => NYArt.camera('dan', NY.day(-1, 'cam') + ' 22:47') },
+  { id: 'cam2', at: 's5:1', name: 'Camera, side door', when: '22:58', mini: () => NYArt.camera('max', ''), html: () => NYArt.camera('max', NY.day(-1, 'cam') + ' 22:58') },
+  { id: 'team', at: 's5:1', name: 'Hockey team list', when: 'from the ice rink', mini: mini('№', 'white'),
+    html: () => `<div class="pp pp-team"><h4>Ice Bears · hockey team</h4><table><tr><td>4</td><td>Kit Brown</td><td></td></tr><tr><td>9</td><td>Dan Cole</td><td>captain, “the Bulldozer”</td></tr><tr><td>12</td><td>Sam Stone</td><td></td></tr><tr><td>21</td><td>Alex Young</td><td>brings the oranges</td></tr></table><p>Training on ${lastNight()}: 19:00–20:30</p></div>` },
+  { id: 'locker', at: 's8:2', name: 'Locker 4', when: 'tonight, 19:10', mini: () => NYArt.locker(), html: () => NYArt.locker() }
+];
+
+NY.start({
+  day: CLASS_DAY,
+  title: 'The Missing Hours',
+  sub: 'The New Year show starts at 20:00. The laptop is gone, and the only man who can explain it slept through half of the night.',
+  evidence: EVIDENCE,
+  cast: {
+    nina: { name: 'Nina Brooks', job: 'director of the show' }, max: { name: 'Max Reed', job: 'technician, 24' }, zoe: { name: 'Zoe Hart', job: 'school photographer, 16' },
+    leo: { name: 'Leo Grant', job: 'waiter, 19' }, rosa: { name: 'Rosa Bell', job: 'manager of the ice rink' }, dan: { name: 'Dan Cole', job: 'hockey captain, 17' }
+  },
+  teacher: `<p><b>The truth (don’t tell Matvey!):</b> nobody stole the laptop. Max fell asleep in the dark changing room of the ice rink. Dan, the tough hockey captain, was there too: at night he secretly practises figure skating to piano music, because he is the Silver Skater in tonight’s show. He took the wrong black backpack (Max’s, with a white star) and left his own (no star, his shiny costume inside). This morning he put “his costume” in locker 4 behind the stage. So the laptop was ten metres from Nina all day.</p>
+<table><tr><th>Scene</th><th>Min</th><th>What Matvey does</th><th>Main language</th></tr>
+<tr><td>1 The call</td><td>0–8</td><td>chat, 14 New Year words, pairs, notes</td><td>vocabulary, past simple</td></tr>
+<tr><td>2 Max’s pockets</td><td>8–14</td><td>voice message, three papers</td><td>listening for detail, times</td></tr>
+<tr><td>3 The concert</td><td>14–19</td><td>makes five questions, studies a photo</td><td>Wh- and Did questions</td></tr>
+<tr><td>4 The café</td><td>19–25</td><td>reads a statement, unlocks the phone</td><td>reading, true / false</td></tr>
+<tr><td>5 The ice rink</td><td>25–34</td><td><b>you are Rosa: Matvey questions you</b></td><td>speaking (8 min)</td></tr>
+<tr><td>6 The lie</td><td>34–40</td><td>finds the false sentence, <b>talks to Dan (you)</b></td><td>speaking (3 min)</td></tr>
+<tr><td>7 The car park</td><td>40–44</td><td>reads the confession, compares two pictures</td><td>drawing conclusions</td></tr>
+<tr><td>8 The truth</td><td>44–52</td><td>timeline, locker puzzle, <b>tells the story</b></td><td>speaking (4 min)</td></tr>
+<tr><td>9 The show</td><td>52–60</td><td>countdown, group chat, <b>Matvey’s own New Year</b></td><td>speaking (6–7 min)</td></tr></table>
+<ul><li><b>Speaking:</b> about 20 minutes in scenes 5, 6, 8 and 9. If you are late, shorten scenes 1 and 4, not these.</li>
+<li><b>Short of time?</b> Give the pairs in scene 1 as homework and use “Skip this scene” for scene 3 (say: “Max slept at the concert. His backpack had a white star.”).</li>
+<li><b>If Matvey guesses early</b> that the bags were swapped: “Interesting theory. Prove it.” The who, why and where are still missing.</li>
+<li><b>Finished early?</b> Bonus tasks (last button on the path) are hidden from Matvey. In your live view press “Open for the student” on the one you want.</li>
+<li><b>Перевод</b> buttons show the Russian. Try without them first.</li>
+<li><b>Class on another day?</b> Change CLASS_DAY at the top of the file. Every date in the evidence follows.</li></ul>`,
+  scenes: [
+    /* ---------------- 1 ---------------- */
+    { id: 's1', short: 'The call', place: 'Town square', time: '15:00', left: '5 hours to the show', min: 8, img: 'square.jpg', hours: [18],
+      title: 'Somebody has got our laptop',
+      blocks: [
+        { b: 'chat', who: 'nina', title: 'Nina Brooks', sub: 'director of the New Year show', h: 'Read the messages. What’s the problem?', ru: 'Прочитай сообщения. Что случилось?', msgs: [
+          { time: 'Today, 15:00' },
+          { who: 'nina', t: 'Hello, Detective. The New Year show starts tonight at eight, here in the town square. Three thousand people want to see it.', ru: 'Здравствуйте, детектив. Новогоднее шоу начинается сегодня в восемь, здесь, на городской площади. Его хотят увидеть три тысячи человек.' },
+          { who: 'nina', t: 'And our laptop is gone. It controls everything: the music, the lights and the fireworks.', ru: 'А наш ноутбук пропал. Он управляет всем: музыкой, светом и фейерверком.' },
+          { who: 'you', t: 'Who had it last?', ru: 'У кого он был последним?' },
+          { who: 'nina', t: 'Max, our technician. It snowed last night and the stage was wet, so I told him to take the laptop home. He put it in his backpack and left at about twenty to seven.', ru: 'У Макса, нашего техника. Вчера вечером шёл снег, сцена была мокрая, и я сказала ему взять ноутбук домой. Он положил его в рюкзак и ушёл примерно без двадцати семь.' },
+          { who: 'you', t: 'What does Max say?', ru: 'Что говорит Макс?' },
+          { who: 'nina', t: 'He remembers loud music and coffee. That’s all. He worked for two days and didn’t sleep.', ru: 'Он помнит громкую музыку и кофе. Это всё. Он работал два дня и не спал.' },
+          { who: 'you', t: 'Have you got a copy of the files?', ru: 'У вас есть копия файлов?' },
+          { who: 'nina', t: 'Of course we have. It’s on the laptop.', ru: 'Конечно, есть. Она на ноутбуке.' },
+          { who: 'nina', t: 'Please find out where he went, what he did and who he met. Here is the programme. And don’t tell the mayor!', ru: 'Пожалуйста, узнайте, куда он ходил, что делал и кого встретил. Вот программа. И не говорите мэру!' },
+          { ev: 'programme' }] },
+        { b: 'words', h: 'You need these words tonight. Look at the picture, tap to hear the word, then say it.', ru: 'Эти слова понадобятся сегодня. Посмотри на картинку, нажми, чтобы услышать слово, и произнеси его.', items: [
+          { w: 'fireworks', img: 'fireworks', d: 'light and noise in the night sky', ru: 'фейерверк, салют' }, { w: 'countdown', img: 'countdown', d: 'ten, nine, eight, seven …', ru: 'обратный отсчёт' }, { w: 'midnight', img: 'midnight', d: '12 o’clock at night', ru: 'полночь' },
+          { w: 'crowd', img: 'crowd', d: 'a lot of people in one place', ru: 'толпа' }, { w: 'stage', img: 'stage', d: 'the place where singers stand', ru: 'сцена' }, { w: 'costume', img: 'costume', d: 'special clothes for a show', ru: 'костюм (для шоу)' },
+          { w: 'leftovers', img: 'leftovers', d: 'food from yesterday', ru: 'остатки еды' }, { w: 'resolution', img: 'resolution', d: 'a promise for the new year', ru: 'обещание себе на новый год' }, { w: 'celebrate', img: 'celebrate', d: 'have a party for a special day', ru: 'праздновать' },
+          { w: 'decorate', img: 'decorate', d: 'make a place look beautiful', ru: 'украшать' }, { w: 'wrap', img: 'wrap', d: 'put paper around a present', ru: 'заворачивать (подарок)' }, { w: 'make a wish', img: 'wish', d: 'ask for something in your head', ru: 'загадать желание' },
+          { w: 'stay up late', img: 'late', d: 'not go to bed early', ru: 'поздно лечь спать' }, { w: 'look forward to', img: 'forward', d: 'feel happy about something in the future', ru: 'ждать с нетерпением' }] },
+        { b: 'match', h: 'Find the pairs. Tap a word, then its meaning.', ru: 'Найди пары. Нажми на слово, потом на его значение.', pairs: [
+          ['leftovers', 'You eat this on 1 January. And on 2 January.'], ['resolution', '“This year I want to do more sport.”'], ['crowd', 'three thousand people in the town square'], ['countdown', '“Three! Two! One!”'], ['stay up late', 'go to bed at two in the morning'], ['costume', 'A performer wears it on the stage.']] },
+        { b: 'lines', h: 'Nina’s notes about the last few days. Write the verbs in the past simple.', ru: 'Заметки Нины о последних днях. Поставь глаголы в прошедшее время.', items: [
+          { t: 'We (decorate)[[decorated]] the town square and tested the lights.', tip: 'It ends in -e, so add only -d.' }, { t: 'The choir (stay)[[stayed]] up late and practised until midnight.', tip: 'Vowel + y: just add -ed.' },
+          { t: 'We (wrap)[[wrapped]] two hundred presents. One of them is a potato. Nobody knows why.', tip: 'Short verb: double the last letter.' }, { t: 'The mayor (make)[[made]] a wish: “No problems this year.”', tip: 'It’s irregular: make → m _ d _.' }] }],
+      clue: 'Max left the town square at about 18:40. The laptop was in his backpack.', clueRu: 'Макс ушёл с площади примерно в 18:40. Ноутбук был у него в рюкзаке.',
+      teacher: '<p><b>Start (1 min):</b> “When did you last lose something? Where did you find it?” Then read the chat together: you are Nina, Matvey reads the detective’s questions aloud.</p><p><b>Words:</b> tap, listen, repeat. Then say a definition, and Matvey says the word. Quick check: “Do you stay up late? What do you look forward to?”</p><p><b>Answers:</b> decorated · stayed · wrapped · made.</p><p><b>Hidden clue</b> for later: the note about the lockers at the end of the programme, and the secret Silver Skater. Don’t point at it.</p>' },
+    /* ---------------- 2 ---------------- */
+    { id: 's2', short: 'Max’s pockets', place: 'Max’s flat', time: '15:30', left: '4½ hours to the show', min: 6, img: 'flat.jpg', hours: [19, 23],
+      title: 'A man with no phone and no memory',
+      blocks: [
+        { b: 'voice', who: 'max', h: 'Max left you three voice messages. Listen twice. Don’t open the text yet.', ru: 'Макс оставил три голосовых сообщения. Послушай два раза. Текст пока не открывай.', parts: [
+          { t: 'Hi. It’s Max. This is my neighbour’s phone, because I can’t find my phone either. I’m sorry, I’m very tired. I worked on the stage for two days, and I slept for three hours.', ru: 'Привет. Это Макс. Это телефон моего соседа, потому что свой я тоже не могу найти. Извините, я очень устал. Я работал на сцене два дня, а спал три часа.' },
+          { t: 'Last night I had the laptop in my black backpack. I remember loud music. Then I remember coffee. And after that I was cold, very cold. This morning I woke up on my kitchen floor.', ru: 'Вчера вечером ноутбук был в моём чёрном рюкзаке. Помню громкую музыку. Потом помню кофе. А потом мне было холодно, очень холодно. Сегодня утром я проснулся на полу в кухне.' },
+          { t: 'There was a black backpack next to me, so I opened it. No laptop! Only some clothes. Shiny clothes. I don’t remember any shiny clothes. Then I looked in my jacket and I found three things. Please help me. And please don’t shout.', ru: 'Рядом со мной был чёрный рюкзак, и я открыл его. Ноутбука нет! Только какая-то одежда. Блестящая. Не помню никакой блестящей одежды. Потом я посмотрел в куртке и нашёл три вещи. Пожалуйста, помогите. И, пожалуйста, не кричите.' }] },
+        { b: 'lines', h: 'What did you hear? Choose.', ru: 'Что ты услышал? Выбери ответ. (shiny = блестящий)', items: [
+          { t: 'Max can’t find his laptop and his {keys|phone*|passport}.', tip: 'Listen to message 1 again.' }, { t: 'He slept for {two days|ten hours|three hours*}.', tip: 'Listen to message 1 again.' }, { t: 'This morning he woke up {in bed|on the kitchen floor*|on a bus}.', tip: 'Listen to message 2 again.' }, { t: 'In the backpack he found {nothing|the laptop|some shiny clothes*}.', tip: 'Listen to message 3 again.' }] },
+        { b: 'show', wait: true, h: 'These three things were in his jacket.', ru: 'Эти три вещи были у него в куртке.', ids: ['pass', 'ticket', 'receipt'] },
+        { b: 'lines', wait: true, h: 'Read the evidence and write short answers.', ru: 'Изучи улики и напиши короткие ответы.', items: [
+          { t: 'Which bus did he take to the concert? Bus [[17|number 17]]', tip: 'Look at the bus pass, 18:42.' }, { t: 'What was his seat number at the concert? [[24|number 24|seat 24|f24|f 24]]', tip: 'Row is the letter. Seat is the number.' }, { t: 'How many coffees did he buy? [[three|3]]', tip: 'Look at the café receipt.' },
+          { t: 'Where did he take the last bus? From the {Town Square|Sports Centre|Ice Rink*}.', tip: 'Look at the bus pass, 23:06.' }, { t: 'Which part of the night is a complete mystery? {19:00–21:00|21:24–23:06*}', tip: 'For which hours have we got no evidence?' }] }],
+      clue: 'At 23:06 Max took bus N4 home from the ice rink. What did he do there?', clueRu: 'В 23:06 Макс уехал домой от катка на автобусе N4. Что он там делал?',
+      teacher: '<p><b>Listening:</b> first time only: “What are his two problems?” Second time: the four questions. “Slower” helps. “Show the text” only after the four answers.</p><p><b>Answers:</b> phone · three hours · kitchen floor · shiny clothes. Evidence: 17 · 24 · 3 · Ice Rink · 21:24–23:06.</p><p>Ask: “Where did Max go first? What time did the concert finish? Who drinks three large coffees at half past nine?” The shiny clothes are a real clue. If Matvey asks about them, say: “Good question. Write it down.”</p>' },
+    /* ---------------- 3 ---------------- */
+    { id: 's3', short: 'The concert', place: 'Sports centre', time: '16:00', left: '4 hours to the show', min: 5, img: 'concert.jpg', hours: [20],
+      title: 'The girl in seat 25', intro: 'Zoe Hart took photos at the concert last night. Max sat next to her.',
+      blocks: [
+        { b: 'order', who: 'zoe', h: 'Question the witness. Put the words in order, ask the question aloud, then read Zoe’s answer.', ru: 'Допроси свидетеля. Составь вопрос, задай его вслух, потом прочитай ответ Зои.', items: [
+          { s: 'Where did you sit ?', a: 'In row F, seat 25. A man with a black backpack sat next to me.', ru: 'Ряд F, место 25. Рядом со мной был мужчина с чёрным рюкзаком.' },
+          { s: 'What did he do ?', a: 'He slept. It was a rock concert, and he slept for two hours.', ru: 'Он спал. Это был рок-концерт, а он спал два часа.' },
+          { s: 'When did he wake up ?', a: 'At nine, when the crowd stopped shouting. He asked me: “Is it breakfast?”', ru: 'В девять, когда толпа перестала кричать. Он спросил меня: «Это завтрак?»' },
+          { s: 'Did he talk to anyone ?', a: 'No, he didn’t. Only to me, and only about breakfast.', ru: 'Нет. Только со мной, и только о завтраке.' },
+          { s: 'Where did he go after that ?', a: 'To the café on Mill Street. He said the word “coffee” four times.', ru: 'В кафе на Милл-стрит. Он сказал слово «кофе» четыре раза.' }] },
+        { b: 'show', wait: true, h: 'Zoe’s photo from last night.', ru: 'Фотография Зои со вчерашнего вечера.', ids: ['photo'] },
+        { b: 'lines', wait: true, h: 'Look closely and complete your report.', ru: 'Посмотри внимательно и закончи отчёт.', items: [
+          { t: 'The crowd stood up. Max {danced|was asleep*|took photos}.' }, { t: 'His backpack was {on his knees*|under the seat|on the stage}.' }, { t: 'It was black, with {nothing on it|a red line|a white star*} on it.', tip: 'Tap the photo to make it bigger.' }, { t: 'So at 20:34 the laptop was probably {still with Max*|in the café|with Zoe}.', tip: 'Where did Max put the laptop? Look at “What we know”.' }] }],
+      clue: 'At 20:34 Max was asleep at the concert. His black backpack has got a white star on it.', clueRu: 'В 20:34 Макс спал на концерте. На его чёрном рюкзаке белая звезда.',
+      teacher: '<p>Matvey says every question aloud before looking at the answer. Voice: down ↘ on Wh- questions, up ↗ on “Did he talk to anyone?”</p><p><b>Answers:</b> Where did you sit? · What did he do? · When did he wake up? · Did he talk to anyone? · Where did he go after that? Photo: was asleep · on his knees · a white star · still with Max.</p><p><b>The white star is the key</b> to the whole case. Make sure Matvey says it aloud, but don’t explain why.</p>' },
+    /* ---------------- 4 ---------------- */
+    { id: 's4', short: 'The café', place: 'Midnight Café', time: '16:30', left: '3½ hours to the show', min: 6, img: 'cafe.jpg', hours: [21],
+      title: 'Three large coffees and a napkin',
+      blocks: [
+        { b: 'statement', who: 'leo', h: 'Read what the waiter says.', ru: 'Прочитай, что говорит официант.', lines: [
+          { t: 'Max came in at about twenty past nine. He bought three large coffees and drank two of them.', ru: 'Макс пришёл примерно в двадцать минут десятого. Он купил три больших кофе и выпил два.' },
+          { t: 'It was a slow evening. I wrapped presents behind the bar, and I was very bored. Sorry, I mean I was very busy. I love my job.', ru: 'Вечер был спокойный. Я заворачивал подарки за стойкой, и мне было очень скучно. Извините, то есть я был очень занят. Я люблю свою работу.' },
+          { t: 'He wrote his New Year resolutions on a napkin and read them to the sugar.', ru: 'Он написал свои новогодние обещания на салфетке и прочитал их сахару.' },
+          { t: 'At ten to ten he took his black backpack, the one with the star, and left. But he forgot his phone and the napkin.', ru: 'Без десяти десять он взял свой чёрный рюкзак, тот, со звездой, и ушёл. Но забыл телефон и салфетку.' },
+          { t: 'And I drank the third coffee. That was a mistake. I stayed up until five.', ru: 'А третий кофе выпил я. Это была ошибка. Я не спал до пяти.' }] },
+        { b: 'lines', h: 'True or false?', ru: 'Верно или неверно?', items: [
+          { t: 'Max arrived at the café after the concert. {True*|False}' }, { t: 'Max drank three coffees. {True|False*}', tip: 'Who drank the third one?' }, { t: 'He left the café before ten o’clock. {True*|False}' }, { t: 'He left his backpack in the café. {True|False*}', tip: 'What did he forget?' }] },
+        { b: 'lock', wait: true, h: 'Max’s phone is locked. He changed the code last night, and he doesn’t remember it. Read the napkin.', ru: 'Телефон Макса заблокирован. Вчера вечером он поменял код и не помнит его. Прочитай салфетку.', code: '1724', clock: '16:41', help: 'First the bus, then the seat. Look in the case file.',
+          note: '<b>My New Year resolutions</b><ol><li>Sleep.</li><li>Drink less coffee.</li><li>New phone code!!! It’s the number of my bus to the concert + my seat.</li></ol><span>DON’T FORGET!!!</span>', after: `<div class="scr">${EVIDENCE.find(e => e.id === 'phone').html()}</div>` },
+        { b: 'lines', wait: true, h: 'What do the messages tell you?', ru: 'Что ты узнал из сообщений?', items: [
+          { t: 'Where did Max want to go after the café? {home|to the ice rink*|back to the stage}' }, { t: 'Why? He wanted to {skate|test the lights*|sleep there}.' }, { t: 'Who did he want to meet there? {Rosa*|Nina|Zoe}' }] }],
+      clue: 'Max left the café at 21:50 with his backpack and without his phone. He went to the ice rink to test the lights.', clueRu: 'Макс вышел из кафе в 21:50 с рюкзаком, но без телефона. Он пошёл на каток проверить свет.',
+      teacher: '<p>Matvey reads aloud, or you read Leo and Matvey stops you when something isn’t clear. Ask: “What did Leo say by mistake?” (He was bored.)</p><p><b>Answers:</b> True · False (he drank two, Leo drank the third) · True · False. <b>Code: 1724</b> (bus 17 + seat 24). After two wrong tries the phone gives a hint. Then: to the ice rink · test the lights · Rosa.</p>' },
+    /* ---------------- 5 ---------------- */
+    { id: 's5', short: 'The ice rink', place: 'Ice rink', time: '17:00', left: '3 hours to the show', min: 9, img: 'rink.jpg',
+      title: 'Piano music in the dark', intro: 'Rosa Bell opened the side door for Max last night.',
+      blocks: [
+        { b: 'interview', who: 'rosa', h: 'Your teacher is Rosa. Ask full questions in the past simple and write down the answers.', ru: 'Твой учитель — Роза. Задавай полные вопросы в прошедшем времени и записывай ответы.', intro: 'Rosa answers only the question you ask. Say hello first, and be polite.',
+          items: [
+            { p: 'When / Max / arrive?', full: 'When did Max arrive?', n: 'He arrived at [[22:05|10:05|five past ten|22.05|10.05|5 past 10|22:05 pm|10:05 pm]]' },
+            { p: 'What / he / want to do?', full: 'What did he want to do?', n: 'He wanted to test the [[lights|light]]' },
+            { p: 'Where / you / go after that?', full: 'Where did you go after that?', n: 'Rosa went to her {car|office*|café}.' },
+            { p: 'What / you / hear?', full: 'What did you hear?', n: 'She heard {rock music|nothing|piano music*}.' },
+            { p: 'What time / you / hear it?', full: 'What time did you hear it?', n: 'At [[22:30|10:30|half past ten|22.30|10.30|half past 10|10:30 pm]]' },
+            { p: 'Who / have got / a key? (now, not past!)', full: 'Who has got a key?', n: 'Rosa and the hockey {captain*|doctor|team}.' },
+            { p: 'When / you / go back to the ice?', full: 'When did you go back to the ice?', n: 'At [[23:00|11:00|eleven|eleven o\'clock|11|23.00|11.00|11 pm|11 o\'clock]]' },
+            { p: 'Who / you / see there?', full: 'Who did you see there?', n: 'She saw {Max|a hockey player|nobody*}.' }],
+          role: `<p><b>You are Rosa Bell</b>, 55, manager of the ice rink. You are proud of your ice and a little angry about the lights. Answer <b>only</b> the question. If the question has a mistake, say “Sorry, what?” and wait for a better one.</p>
+<table><tr><td>When did Max arrive?</td><td><b>At five past ten.</b> He knocked, I opened the side door, and then I locked it again.</td></tr>
+<tr><td>What did he want to do?</td><td><b>He wanted to test the lights</b> for the show. He said hello to my plant.</td></tr>
+<tr><td>Where did you go after that?</td><td><b>To my office.</b> I had to decorate the New Year tree. Alone. As always.</td></tr>
+<tr><td>What did you hear?</td><td><b>Piano music!</b> In a hockey rink! In twenty years I never heard piano music here.</td></tr>
+<tr><td>What time did you hear it?</td><td><b>At half past ten.</b></td></tr>
+<tr><td>Who has got a key?</td><td><b>Only me and the captain</b> of the hockey team. (If Matvey asks for the name: “It’s on the team list.”)</td></tr>
+<tr><td>When did you go back to the ice?</td><td><b>At eleven o’clock.</b></td></tr>
+<tr><td>Who did you see there?</td><td><b>Nobody.</b> The lights were on, and it was very quiet.</td></tr></table>
+<p><b>If Matvey asks more:</b> Did you see Max leave? “No, I didn’t. But we’ve got a camera at the side door.” · Did Max have a bag? “Yes, he did. A black one.” · Is there a changing room? “Yes. It was dark, so I didn’t go in.” · Did you see the laptop? “No, I didn’t.” · Did you take it? “Detective, I can’t turn on my own TV.”</p>` },
+        { b: 'show', wait: true, h: 'Rosa gives you two pictures from the security camera and a list from the wall.', ru: 'Роза даёт тебе два снимка с камеры и список со стены.', ids: ['cam1', 'cam2', 'team'] },
+        { b: 'lines', wait: true, h: 'Compare the pictures with the list.', ru: 'Сравни снимки со списком.', items: [
+          { t: 'Two people left by the side door. The first one left at {22:30|22:47*|22:58}.' }, { t: 'What number was on this person’s jacket? [[9|nine|number 9]]' }, { t: 'So who was it? {Kit Brown|Dan Cole*|Sam Stone}', tip: 'Find the number on the team list.' }, { t: 'How many minutes later did Max leave? [[11|eleven|11 minutes|eleven minutes]]', tip: '22:58 minus 22:47.' }] }],
+      clue: 'Dan Cole, the hockey captain, left the ice rink at 22:47. Max left at 22:58.', clueRu: 'Дэн Коул, капитан хоккейной команды, вышел с катка в 22:47. Макс вышел в 22:58.',
+      teacher: '<p><b>The main speaking task (8 min).</b> Your secret role card is under the questions. Matvey looks at the key words and says the full question. “Help” shows it. After the eight questions, ask Matvey for two more questions.</p><p><b>Watch for:</b> did + base form (<i>When did Max <u>arrive</u>?</i>, not <i>arrived</i>).</p><p><b>Answers:</b> 22:05 · lights · office · piano music · 22:30 · captain · 23:00 · nobody. Pictures: 22:47 · 9 · Dan Cole · 11 minutes.</p><p>If Matvey already sees that the star is on the wrong man’s bag, listen, but don’t confirm it. These pictures come back in scene 7.</p>' },
+    /* ---------------- 6 ---------------- */
+    { id: 's6', short: 'The lie', place: 'Bowling alley', time: '17:45', left: '2 hours 15 minutes to the show', min: 6, img: 'bowling.jpg',
+      title: 'One sentence is not true', intro: 'You find Dan at the bowling alley with his hockey team. He talks very loudly.',
+      blocks: [
+        { b: 'lie', h: 'Read the three statements and check every sentence in the case file. One sentence can’t be true. Tap it.', ru: 'Прочитай показания и проверь каждое предложение по материалам дела. Одно не может быть правдой. Нажми на него.', people: [
+          { who: 'zoe', s: [{ t: 'I sat next to Max at the concert.', ru: 'Я сидела рядом с Максом на концерте.', why: 'Zoe had seat 25, and Max had seat 24. This is true.' }, { t: 'He slept, and I took a photo of him.', ru: 'Он спал, и я его сфотографировала.', why: 'You’ve got the photo: 20:34. This is true.' }] },
+          { who: 'leo', s: [{ t: 'Max bought three coffees.', ru: 'Макс купил три кофе.', why: 'Look at the receipt: 3 × coffee. This is true.' }, { t: 'He left the café at ten to ten.', ru: 'Он ушёл из кафе без десяти десять.', why: 'At 22:05 he was at the door of the ice rink. This is true.' }] },
+          { who: 'dan', s: [{ t: 'Our training finished at half past eight.', ru: 'Наша тренировка закончилась в половине девятого.', why: 'The team list says 19:00–20:30. This is true.' }, { t: 'After that I went home, and I stayed there all night.', ru: 'После этого я пошёл домой и был там всю ночь.', lie: 1, why: 'Dan wasn’t at home all night. So where is the proof?' },
+            { t: 'Yes, I’ve got a black backpack. Half the town has got one.', ru: 'Да, у меня чёрный рюкзак. Он есть у половины города.', why: 'That’s true. A black backpack isn’t a crime.' }, { t: 'And I hate piano music, OK?', ru: 'И я ненавижу фортепианную музыку, ясно?', why: 'You can’t check this. But who asked him about piano music?' }] }] },
+        { b: 'proof', wait: true, h: 'Which piece of evidence shows that Dan lied?', ru: 'Какая улика доказывает, что Дэн солгал?', ids: ['receipt', 'photo', 'cam1', 'pass'], a: 'cam1', win: 'Yes. At 22:47 number 9 wasn’t at home. He was at the side door of the ice rink.', no: 'This doesn’t show where Dan was. Try again.' },
+        { b: 'talk', wait: true, h: 'Now talk to Dan. Your teacher is Dan. Say or ask all four things.', ru: 'Теперь поговори с Дэном. Твой учитель — Дэн. Скажи и спроси всё, что на карточках.', cards: [
+          { tag: 'What he said', q: 'You said: “I went home …”', s: 'You said: “I …”', ru: 'Вы сказали: «Я пошёл домой …»' }, { tag: 'What you know', q: 'At 22:47 you weren’t …, you were …', s: 'We’ve got a …', ru: 'В 22:47 вы были не …, вы были …' }, { tag: 'Your question', q: 'What … do there?', s: 'What did you …?', ru: 'Что вы там делали?' }, { tag: 'Your question', q: 'Why … lie?', s: 'Why did you …?', ru: 'Почему вы солгали?' }],
+          role: `<p><b>You are Dan Cole</b>, 17, captain of the Ice Bears. Everybody calls you the Bulldozer. Your team is at the next table, so you are nervous.</p><ol><li>First you deny it: “I was at home. Ask my grandmother.”</li><li>When Matvey says the camera / 22:47 / number 9: “Hm. A lot of people like number nine.”</li><li>When Matvey asks what you did there: “Shhh! Not so loud. My team is over there.”</li><li>When Matvey asks why you lied: “OK, OK. Let’s talk outside. In the car park.” (This opens scene 7. <b>Don’t say anything about skating!</b>)</li></ol>` }],
+      clue: 'Dan lied. He was at the ice rink at 22:47, and he doesn’t want his team to know why.', clueRu: 'Дэн солгал. В 22:47 он был на катке и не хочет, чтобы команда знала почему.',
+      teacher: '<p>Ask Matvey to say <b>why</b> each sentence is true before tapping. A wrong tap gives a short explanation.</p><p><b>Answer:</b> “After that I went home, and I stayed there all night.” <b>Proof:</b> the camera picture, 22:47.</p><p><b>Target sentences:</b> You said: “I went home.” · At 22:47 you weren’t at home, you were at the ice rink. · What did you do there? · Why did you lie?</p>' },
+    /* ---------------- 7 ---------------- */
+    { id: 's7', short: 'The car park', place: 'Car park', time: '18:20', left: '1 hour 40 minutes to the show', min: 4, img: 'carpark.jpg', hours: [22],
+      title: '“Please don’t tell my team”',
+      blocks: [
+        { b: 'statement', who: 'dan', h: 'Read what really happened to Dan last night.', ru: 'Прочитай, что на самом деле случилось с Дэном вчера вечером.', lines: [
+          { t: 'OK. I’m the captain. They call me the Bulldozer. But at night, when the ice rink is empty, I practise figure skating. To piano music.', ru: 'Ладно. Я капитан. Меня называют Бульдозер. Но по ночам, когда каток пустой, я занимаюсь фигурным катанием. Под фортепианную музыку.' },
+          { t: 'Tonight I’m the Silver Skater. My grandmother made my costume. It’s very shiny.', ru: 'Сегодня я — Серебряный фигурист. Костюм сделала моя бабушка. Он очень блестящий.' },
+          { t: 'Last night the lights on the ice were beautiful. I thought, wow, are they for me?', ru: 'Вчера вечером свет на льду был очень красивый. Я подумал: ого, это для меня?' },
+          { t: 'Then I went to the changing room. It was dark, and a man was asleep on the bench. I didn’t turn on the light, because I didn’t want to wake him up. I took my black backpack and left very quietly.', ru: 'Потом я пошёл в раздевалку. Было темно, а на скамейке спал мужчина. Я не включил свет, потому что не хотел его разбудить. Я взял свой чёрный рюкзак и очень тихо ушёл.' },
+          { t: 'This morning at half past nine I put my costume in the right place for the show. I didn’t open the backpack. I wore sunglasses and a big hat, and I ran.', ru: 'Сегодня утром, в половине десятого, я отнёс костюм туда, куда нужно для шоу. Рюкзак я не открывал. Я был в тёмных очках и большой шапке, и я бежал.' }] },
+        { b: 'show', h: 'Dan thinks he took his own backpack. Look at the two pictures again.', ru: 'Дэн думает, что взял свой рюкзак. Посмотри на снимки ещё раз.', ids: ['cam1', 'cam2'] },
+        { b: 'lines', h: 'What really happened? Choose.', ru: 'Что произошло на самом деле? Выбери ответ.', items: [
+          { t: 'At 22:47 Dan had a backpack with {a white star*|nothing} on it.', tip: 'Tap the first picture.' }, { t: 'At 22:58 Max had a backpack with {a white star|nothing*} on it.', tip: 'Tap the second picture.' }, { t: 'So Dan took {his own|Max’s*} backpack.', tip: 'Whose backpack has got a white star? Look at Zoe’s photo.' },
+          { t: 'The shiny clothes in Max’s kitchen are {Max’s pyjamas|Zoe’s jacket|Dan’s costume*}.', tip: 'Who has got something very shiny?' }, { t: 'Did somebody steal the laptop? {Yes, Dan did.|Yes, Max did.|No, nobody did.*}', tip: 'Did Dan know about the laptop?' }] }],
+      clue: 'Dan took the wrong backpack in the dark. He thinks his costume is “in the right place for the show”.', clueRu: 'В темноте Дэн взял не тот рюкзак. Он думает, что его костюм лежит «там, где нужно для шоу».',
+      teacher: '<p>First silent reading, then ask: “Why did Dan lie? Is that a good reason? Why didn’t he turn on the light?”</p><p><b>Answers:</b> a white star · nothing · Max’s · Dan’s costume · No, nobody did.</p><p>Don’t say where “the right place” is. If Matvey asks, say: “Where do the performers put their costumes? Did you read that somewhere?” (The programme, scene 1.)</p>' },
+    /* ---------------- 8 ---------------- */
+    { id: 's8', short: 'The truth', place: 'Behind the stage', time: '19:00', left: '1 hour to the show', min: 8, img: 'lockers.jpg',
+      title: 'Where is the laptop?',
+      blocks: [
+        { b: 'lines', h: 'You know enough now. Name the place.', ru: 'Теперь ты знаешь достаточно. Назови место.', items: [
+          { t: 'Where is Max’s backpack now? {in Dan’s house|at the ice rink|in the lockers behind the stage*|in the Midnight Café}', tip: 'Performers have to leave their costumes somewhere. Read the last lines of the programme.' }] },
+        { b: 'lockers', wait: true, h: 'There are four lockers and four performers. Nina lost the list, but she remembers four facts. Who has got which locker?', ru: 'Четыре шкафчика и четыре артиста. Нина потеряла список, но помнит четыре факта. Чей какой шкафчик?', clues: ['The choir has got locker 1.', 'The Silver Skater’s locker isn’t next to the choir’s locker.', 'The magician’s locker is next to DJ Frost’s locker.', 'The magician hasn’t got locker 2.'],
+          names: ['DJ Frost', 'skater', 'choir', 'magician'], a: ['choir', 'DJ Frost', 'magician', 'skater'], open: 4, next: 'The list is right. Which locker do you want to open?', inside: ['Forty red scarves. This is the choir’s locker.', 'Eleven cables and a banana. This is the DJ’s locker.', 'It’s empty. Of course. It’s the magician’s locker.', ''],
+          win: 'A black backpack with a white star. Inside: the laptop, a cable and a very old sandwich. Gross! But the laptop works.' },
+        { b: 'timeline', wait: true, h: 'Build the timeline. What happened at each time?', ru: 'Восстанови ход событий. Что произошло в это время?', rows: [
+          { time: '18:42', t: 'Max took bus 17 to the sports centre.', tip: 'Look at the bus pass.' }, { time: '20:34', t: 'Max slept at a rock concert.', tip: 'Look at Zoe’s photo.' }, { time: '21:24', t: 'Max bought three large coffees.', tip: 'Look at the receipt.' }, { time: '22:05', t: 'Rosa opened the side door for Max.', tip: 'Remember your interview.' },
+          { time: '22:30', t: 'Dan skated to piano music.', tip: 'What did Rosa hear?' }, { time: '22:47', t: 'Dan left with Max’s backpack.', tip: 'Look at the first camera picture.' }, { time: '23:06', t: 'Max took the last bus home with Dan’s backpack.', tip: 'Look at the bus pass.' }, { time: '09:30', t: 'Dan put the wrong backpack in locker 4.', tip: 'This was this morning.' }] },
+        { b: 'tell', wait: true, h: 'Nina wants to hear everything. Tell her the story of the night. Tap a verb when you use it in the past.', ru: 'Нина хочет услышать всё. Расскажи ей историю этой ночи. Нажимай на глагол, когда используешь его в прошедшем времени.', need: 8, starters: ['First, Max …', 'After that, …', 'At half past ten …', 'It was dark, so …', 'Nobody …', 'In the end, …'], verbs: ['take', 'go', 'sleep', 'buy', 'drink', 'forget', 'test', 'skate', 'leave', 'wake up', 'put', 'find'] }],
+      clue: 'The laptop was in locker 4 behind the stage, ten metres from Nina. All day.', clueRu: 'Ноутбук был в шкафчике 4 за сценой, в десяти метрах от Нины. Весь день.',
+      teacher: `<p><b>Lockers:</b> 1 the choir · 2 DJ Frost · 3 the magician · 4 the Silver Skater. Why: the skater isn’t next to locker 1, so it’s 3 or 4. If it’s 3, the magician and the DJ have got 2 and 4, and they aren’t neighbours. So it’s 4. Ask Matvey to explain it: “It can’t be 3, because …”</p><p><b>Timeline:</b> bus 17 → concert → coffees → side door → piano → Dan leaves → last bus → locker 4.</p><p><b>The story (4 min):</b> you are Nina. Don’t interrupt, write down mistakes and correct two or three at the end. Then ask: “Why did Max sleep in the changing room?” · “Why did Dan lie?” · “Who is guilty?”</p><p><b>Past forms:</b> took · went · slept · bought · drank · forgot · tested · skated · left · woke up · put · found.</p>` },
+    /* ---------------- 9 ---------------- */
+    { id: 's9', short: 'The show', place: 'Town square', time: '21:00', left: 'The show is on', min: 8, img: 'fireworks.jpg',
+      title: 'Ten, nine, eight …',
+      blocks: [
+        { b: 'countdown', h: 'The crowd is ready, and the laptop is on. Count down together.', ru: 'Толпа готова, ноутбук включён. Считайте вместе.', end: 'Happy New Year!' },
+        { b: 'chat', wait: true, group: true, title: 'New Year Show', sub: 'Nina, Max, Rosa, Leo, Zoe, Dan, you', h: 'Read the last messages. Who has got the best news?', ru: 'Прочитай последние сообщения. У кого самые хорошие новости?', msgs: [
+          { time: '21:40' },
+          { who: 'nina', t: 'The fireworks were perfect. The mayor cried. He said it was the snow.', ru: 'Фейерверк был идеальный. Мэр плакал. Он сказал, что это снег.' },
+          { who: 'max', t: 'How were the fireworks? I brought Dan his costume, sat down for a minute and fell asleep.', ru: 'Как был фейерверк? Я привёз Дэну костюм, присел на минуту и уснул.' },
+          { who: 'zoe', t: 'We know, Max. I’ve got a photo.', ru: 'Мы знаем, Макс. У меня есть фото.' },
+          { who: 'dan', t: 'My team saw everything. The costume, the piano, everything. They didn’t say a word for five minutes.', ru: 'Моя команда видела всё. Костюм, пианино, всё. Они молчали пять минут.' },
+          { who: 'dan', t: 'Then six of them asked me for lessons.', ru: 'Потом шестеро из них попросили у меня уроки.' },
+          { who: 'rosa', t: 'Not on my ice after ten o’clock. OK, on my ice after ten o’clock. But no piano before midnight!', ru: 'Только не на моём льду после десяти. Ладно, на моём льду после десяти. Но никакого пианино до полуночи!' },
+          { who: 'leo', t: 'Free coffee for the detective. Max, you can have water.', ru: 'Детективу — бесплатный кофе. Макс, тебе можно воду.' }] },
+        { b: 'closed', wait: true, title: 'The Missing Hours', rows: [['Missing', 'one laptop'], ['Who had it', 'Dan Cole, and he didn’t know'], ['Where', 'locker 4, behind the stage'], ['The lie', '“I stayed at home all night.”'], ['The reason', 'figure skating'], ['Stolen', 'nothing']] },
+        { b: 'talk', h: 'Now it’s about you. Answer with two or three sentences, then ask your teacher the same question.', ru: 'Теперь о тебе. Отвечай двумя-тремя предложениями, потом задай тот же вопрос учителю.', need: 6, cards: [
+          { tag: 'Last New Year', q: 'Where did you celebrate, and who did you celebrate with?', s: 'I celebrated … with …', ru: 'Где и с кем ты праздновал?' }, { tag: 'Last New Year', q: 'Did you stay up late? What did you do at midnight?', s: 'Yes, I did. At midnight we …', ru: 'Ты поздно лёг спать? Что ты делал в полночь?' }, { tag: 'Last New Year', q: 'What was the best present? Who wrapped it?', s: 'The best present was …', ru: 'Какой подарок был самым лучшим? Кто его завернул?' }, { tag: 'Last New Year', q: 'How many days did you eat leftovers?', s: 'We ate … for … days.', ru: 'Сколько дней вы доедали остатки?' },
+          { tag: 'This New Year', q: 'What are you looking forward to?', s: 'I’m looking forward to …', ru: 'Чего ты ждёшь с нетерпением?' }, { tag: 'This New Year', q: 'What do you want to do on 31 December?', s: 'I want to … in the evening. At midnight I …', ru: 'Что ты хочешь делать 31 декабря?' }, { tag: '2027', q: 'What is your resolution for 2027? Is it realistic?', s: 'I want to … more / less.', ru: 'Какое твоё обещание себе на 2027 год? Оно реальное?' }, { tag: 'Your opinion', q: 'Dan lied to a detective. Was it a big lie or a small lie? Why?', s: 'I think … because …', ru: 'Дэн солгал детективу. Это большая ложь или маленькая? Почему?' }] }],
+      teacher: '<p>Count down loudly together. In the group chat take two roles each and read it like a play.</p><p><b>Matvey’s own New Year (6–7 min):</b> Matvey answers, then asks you the same question, so prepare your own true answers. Push for a second sentence: “Why? What happened then?” Six cards are enough, the other two are extra.</p><p><b>Homework idea:</b> write the story of your own “missing hours”: six sentences about last night, one of them is a lie. You find it next lesson.</p>' }
+  ],
+  /* ---------------- hidden from him until you press “Open for the student” in the live view ---------------- */
+  bonus: [
+    { title: 'Max wrote this half asleep', min: 3, blocks: [{ b: 'lines', h: 'He didn’t type the vowels (a, e, i, o, u). What did he want to write?', ru: 'Он не напечатал гласные. Что он хотел написать?', items: [
+      { t: '“I love the <b>frwrks</b>.” [[fireworks]]' }, { t: '“Where is my <b>cstm</b>?” [[costume]]' }, { t: '“Is it <b>mdnght</b>?” [[midnight]]' }, { t: '“I ate the <b>lftvrs</b>. All of them.” [[leftovers]]' }, { t: '“There’s a big <b>crwd</b> in my kitchen.” [[crowd]]' }, { t: '“My <b>rsltn</b> is to sleep.” [[resolution]]' }] }],
+      teacher: '<p><b>Answers:</b> fireworks · costume · midnight · leftovers · crowd · resolution. Then Matvey writes two words without vowels for you.</p>' },
+    { title: 'Whose resolution is it?', min: 4, blocks: [{ b: 'lines', h: 'Six people wrote their resolutions on one napkin. Who wrote each one?', ru: 'Шесть человек написали обещания на одной салфетке. Кто что написал?', items: [
+      { t: '“Sleep in a bed. Not on a floor, not on a bench.” {Leo|Max*|Rosa}' }, { t: '“Buy a red backpack. Tell the truth.” {Dan*|Max|Zoe}' }, { t: '“Write a list of the lockers. Don’t lose it.” {Rosa|Zoe|Nina*}' }, { t: '“Don’t drink the customers’ coffee.” {Leo*|Max|Dan}' }, { t: '“Take photos of people who are awake.” {Nina|Zoe*|Rosa}' }, { t: '“Listen to more piano music. Tell nobody.” {Rosa*|Leo|Nina}' }] },
+      { b: 'write', h: 'Now write two resolutions: one for you and one for your teacher.', ru: 'Напиши два обещания: одно для себя, одно для своего учителя.', starters: ['Sleep more …', 'Don’t …', 'Learn to …'], ph: 'Me: …\nMy teacher: …', min: 6, rows: 4 }],
+      teacher: '<p><b>Answers:</b> Max · Dan · Nina · Leo · Zoe · Rosa. (Number 6: Dan already listens to it, and he isn’t an option there. Rosa changed her mind.) Ask “How do you know?” each time.</p>' },
+    { title: 'Who ate the mayor’s cake?', min: 5, blocks: [{ b: 'lines', h: 'A new case. The mayor’s cake disappeared behind the stage between 19:30 and 19:45. Read the notes and find out who ate it.', ru: 'Новое дело. Торт мэра исчез за сценой между 19:30 и 19:45. Прочитай заметки и узнай, кто его съел.', read: ['<b>Zoe</b> took photos of the choir on the stage from 19:25 to 19:50. There are 64 photos.', '<b>Leo</b> arrived with hot coffee at 19:55. He has got a bus ticket from 19:48.', '<b>Rosa</b> phoned the mayor at 19:28 and they talked for half an hour. She stood next to Zoe.', '<b>Max</b> says: “I was asleep behind the stage from 19:20.” There is cream on his pillow, and nobody saw him.'], items: [
+      { t: 'Zoe was on {the stage*|the bus|the phone} at 19:35.' }, { t: 'Leo wasn’t there. He arrived {before|after*} the cake disappeared.' }, { t: 'Rosa finished her phone call at about {19:35|19:45|19:58*}.', tip: 'Half an hour = 30 minutes.' }, { t: 'So who ate the cake? {Zoe|Leo|Rosa|Max*}', tip: 'Three people have got an alibi.' }] },
+      { b: 'talk', h: 'Explain it aloud.', ru: 'Объясни вслух.', cards: [{ q: 'It wasn’t Zoe, because … It wasn’t Leo, because …', ru: 'Это не Зоя, потому что … Это не Лео, потому что …' }, { q: 'Did Max know that he ate the cake? What do you think?', ru: 'Макс знал, что съел торт? Как ты думаешь?' }] }],
+      teacher: '<p><b>Answers:</b> the stage · after · 19:58 · Max. He probably ate it in his sleep. His next resolution: “Don’t sleep next to cakes.”</p>' },
+    { title: 'Have you got an alibi?', min: 5, blocks: [{ b: 'talk', h: 'Somebody ate your teacher’s leftovers last night between 19:00 and 21:00. You are the suspect! Answer the questions. Then you are the detective.', ru: 'Вчера вечером между 19:00 и 21:00 кто-то съел остатки еды твоего учителя. Ты подозреваемый! Ответь на вопросы. Потом детективом будешь ты.', cards: [
+      { q: 'Where were you at seven o’clock?', s: 'I was at …', ru: 'Где ты был в семь часов?' }, { q: 'Who were you with? What did you do together?', s: 'I was with … We …', ru: 'С кем ты был? Что вы делали вместе?' }, { q: 'What did you eat for dinner? When did you finish?', s: 'I ate … I finished at …', ru: 'Что ты ел на ужин? Когда закончил?' }, { q: 'Did anybody see you? Can they help you?', s: 'Yes, … saw me.', ru: 'Кто-нибудь тебя видел? Он может это подтвердить?' }] }],
+      teacher: '<p>Ask the same thing twice in different words and try to catch Matvey: “So you ate at seven. And at seven you were in the park?” Then swap roles. Make one mistake in your alibi and see if Matvey finds it.</p>' },
+    { title: 'Two truths and a lie', min: 5, blocks: [{ b: 'write', h: 'Write three sentences about last winter: two are true and one is a lie. Make the lie believable.', ru: 'Напиши три предложения о прошлой зиме: два правдивых и одно ложное. Ложь должна быть похожа на правду.', starters: ['Last New Year I …', 'My friend and I …', 'On 1 January we …'], ph: '1. …\n2. …\n3. …', min: 15, rows: 5 }, { b: 'talk', h: 'Your teacher asks three questions and finds the lie. Then swap.', ru: 'Учитель задаёт три вопроса и находит ложь. Потом поменяйтесь.', cards: [{ q: 'When did it happen? Who was with you?', ru: 'Когда это случилось? Кто был с тобой?' }, { q: 'What did you do after that?', ru: 'Что ты делал после этого?' }] }],
+      teacher: '<p>Your three sentences, ready to use: “Last New Year I wrapped a present in a pizza box. I stayed up until four. I forgot my own phone number.” Decide which one is the lie before you start.</p>' },
+    { title: 'Sixty seconds on the radio', min: 6, blocks: [{ b: 'write', h: 'Write a short radio report about the case. Use at least five of these words.', ru: 'Напиши короткий репортаж об этом деле для радио. Используй минимум пять слов.', starters: ['fireworks', 'stage', 'crowd', 'costume', 'countdown', 'celebrate', 'midnight', 'decorate'], ph: 'Good evening. This is Town Radio. Last night …', min: 30, rows: 7 }, { b: 'talk', h: 'Read it like a journalist. Your teacher asks two questions from the studio.', ru: 'Прочитай как журналист. Учитель задаст два вопроса из студии.', cards: [{ q: 'Read your report in sixty seconds.', ru: 'Прочитай репортаж за шестьдесят секунд.' }, { q: 'Answer the questions from the studio.', ru: 'Ответь на вопросы из студии.' }] }],
+      teacher: '<p>Studio questions: “So where was the laptop all day?” · “How did the people in the square celebrate?” Correct the past forms after the report.</p>' }
+  ],
+  credits: "Photos from Wikimedia Commons, cropped and darkened. square: “Cluj Christmas Market (31828705881)”, Nuță Lucian from Cluj-Napoca, Romania (CC BY 2.0) · flat: “Saint Sacrement, Quebec city in winter, after a snow storm 09”, Wilfredo Rodríguez (Wilfredor) (CC0) · concert: “Lights on the Lawn 2015”, Shane Selig (CC BY-SA 4.0) · café: “Restaurant - Sofia (4759727866)”, Esther Westerveld from Haarlemmermeer, Nederland (CC BY 2.0) · ice rink: “AZ Ice Arcadia Interior”, Kyvuh (CC0) · bowling alley: “5-pin bowling pins (4177654894)”, Benjamin J. DeLong (CC BY 2.0) · car park: “Night snowy street scene - geograph.org.uk - 5695202”, derek dye (CC BY-SA 2.0) · lockers: “Corridor in Robert E. Bell school, 1990s”, Htetrasme (CC BY-SA 4.0) · fireworks: “2019 New Year fireworks, Taipei City; January 2019 (03)”, wongwt (CC BY-SA 2.0). Word cards: midnight: “It's Midnight, Go Home! (4899622002)”, cogdogblog (CC BY 2.0) · crowd: “DFC 2865 A bustling night market fills the street with crowds food stalls and decorative lights creating a festive atmosphere”, PattayaPatrol (CC BY-SA 4.0) · leftovers: “Food Safety - Cut Waste in Refrigerators (20200608-FSIS-LSC-0179)”, USDAgov (Public domain) · stage: “Empty stage at SXSW 2014 (13223501694)”, Daniel Benavides from Austin, TX (CC BY 2.0) · decorate: “California Military Department service member on ladder decorates a Christmas tree”, California National Guard (CC BY 2.0) · wrap: “Gift wrapping in a jewellery shop 5”, W.carter (CC BY-SA 4.0) · stay up late: “Una luz entre las sombras... (7878279184)”, Andrés Nieto Porras from Palma de Mallorca, España (CC BY-SA 2.0) · celebrate: “Jamie Street 2016-11-04 (Unsplash)”, Jamie Street jamie452 (CC0). Drawings made for this lesson. Font: Barlow Condensed (OFL)."
+});
+</script>
+<script src="../assets/dictionary.js"></script>
+</body>
+</html>

@@ -375,6 +375,34 @@ Russian translation, an optional note, and a 🔊 button. Every page that loads
 
 ---
 
+## New Year special (The Missing Hours)
+
+`lessons/lesson-new-year.html` is a detective story in nine scenes, not a
+numbered lesson. The next normal lesson is still lesson 16.
+
+- **Files:** the story, tasks, answers and teacher notes are in the lesson file.
+  `assets/newyear.js` runs the tasks, `newyear.css` is the look,
+  `newyear-art.js` has the drawings. Photos: `lessons/images/newyear/`
+  (credits are at the bottom of the page). Word-card pictures: `words/`
+  there, named by `img:` in the word list; each card has its own Перевод button. Fonts: `assets/fonts/`.
+- **Day of the class:** `CLASS_DAY` at the top of the story script. All dates in
+  the evidence follow it (the missing night is the evening before).
+- **Teacher notes:** open the page with `?teacher` at the end of the address.
+  You see the lesson plan, answers and the secret role cards (Rosa, Dan), and
+  every scene is open. The notes are also in the live view. Matvey never sees them.
+- **Writing sentences:** `{a|b*|c}` = choose (the star marks the right one),
+  `[[answer|also right]]` = type, `(verb)[[answer]]` = the given word on a label
+  above the box. `wait: true` = the task appears after the one before it.
+- **Bonus tasks:** six, `data-extra="x-ny-1"` … `x-ny-6`. Hidden until you open
+  each one in the live view. The Bonus tab appears with the first one.
+- **Voices:** Kokoro. Nina, Zoe, Rosa and the words: `af_heart`, speed 0.92.
+  Max: `bm_george`. Leo and Dan: `am_michael`. Clips are in
+  `lessons/audio/newyear/`, and the file name is made from the speaker and the
+  text, so **if you change a sentence, it needs a new clip**
+  (`NY.clips` in the browser console lists every file the page needs).
+
+---
+
 ## Publishing to GitHub Pages
 
 1. Upload the whole `website` folder to a GitHub repository.
